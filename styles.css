@@ -30,3 +30,37 @@ button{font:inherit;cursor:pointer}.app{max-width:1440px;margin:auto;padding:28p
 .hand .card-desc{font-size:9px;line-height:1.45}
 .hand .card-cost{font-size:10px}
 @media(max-width:700px){.hand-dock{padding:11px}.hand-dock-heading{align-items:flex-start;flex-direction:column;gap:5px}.hand{gap:7px;justify-content:flex-start;overflow-x:auto;padding-bottom:5px}.hand .card{width:min(29vw,132px);min-width:104px;min-height:174px;flex:0 0 min(29vw,132px);padding:9px 7px}.hand .card-icon{font-size:25px}.hand .card-name{font-size:10px}.hand .card-desc{font-size:8px}}
+
+
+/* Keep the active player's hand docked to the bottom of the match viewport */
+@media (min-width: 1px) {
+  body:has(#battle-view:not(.hidden)) .app { padding-bottom: 245px; }
+  #battle-view:not(.hidden) .hand-dock {
+    position: fixed;
+    z-index: 20;
+    left: 50%;
+    bottom: 12px;
+    transform: translateX(-50%);
+    width: min(calc(100% - 32px), 1372px);
+    max-height: 225px;
+    margin: 0;
+    box-shadow: 0 -12px 40px #0008, 0 8px 30px #0006;
+    backdrop-filter: blur(16px);
+  }
+  #battle-view:not(.hidden) .hand {
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #786b4d #111a2b;
+  }
+}
+@media (max-width: 700px) {
+  body:has(#battle-view:not(.hidden)) .app { padding-bottom: 220px; }
+  #battle-view:not(.hidden) .hand-dock {
+    bottom: 6px;
+    width: calc(100% - 12px);
+    max-height: 205px;
+    padding: 9px;
+  }
+}
