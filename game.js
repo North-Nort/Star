@@ -2,22 +2,22 @@
   const SIZE=10, CORE_CELLS=new Set([4*SIZE+4]);
   const CLASSES={
     warrior:{name:"Воин",weapon:"Меч",icon:"⚔️",attack:3,cards:[
-      {id:"guard",name:"Клятвенный щитоносец",type:"creature",creatureType:"Защитник",icon:"🛡️",cost:2,speed:1,hp:5,attack:2,desc:"Защитник воинского ордена. 5 HP, 2 урона."},
+      {id:"guard",name:"Клятвенный щитоносец",type:"creature",creatureType:"Зверь",icon:"🛡️",cost:2,speed:1,hp:5,attack:2,desc:"Защитник воинского ордена. 5 HP, 2 урона."},
       {id:"cleave",name:"Рассекающий удар",type:"spell",icon:"🗡️",cost:2,damage:4,desc:"Классовая техника: 4 урона Сердцу."}
     ]},
     mage:{name:"Маг",weapon:"Посох",icon:"🪄",attack:2,cards:[
-      {id:"familiar",name:"Астральный фамильяр",type:"creature",creatureType:"Магический спутник",icon:"🔮",cost:2,speed:1,hp:3,attack:2,desc:"Магический спутник. 3 HP, 2 урона."},
+      {id:"familiar",name:"Астральный фамильяр",type:"creature",creatureType:"Элементаль",icon:"🔮",cost:2,speed:1,hp:3,attack:2,desc:"Магический спутник. 3 HP, 2 урона."},
       {id:"starbolt",name:"Звёздный разряд",type:"spell",icon:"🌠",cost:2,damage:5,desc:"Классовое заклинание: 5 урона Сердцу."}
     ]},
     ranger:{name:"Следопыт",weapon:"Лук",icon:"🏹",attack:2,cards:[
-      {id:"hawk",name:"Дух-хранитель",type:"creature",creatureType:"Дух-зверь",icon:"🦅",cost:2,speed:1,hp:3,attack:2,desc:"Верный спутник. 3 HP, 2 урона."},
+      {id:"hawk",name:"Дух-хранитель",type:"creature",creatureType:"Зверь",icon:"🦅",cost:2,speed:1,hp:3,attack:2,desc:"Верный спутник. 3 HP, 2 урона."},
       {id:"arrow",name:"Стрела рассвета",type:"spell",icon:"✨",cost:1,damage:4,desc:"Классовый выстрел: 4 урона Сердцу."}
     ]}
   };
   const COMMON=[
-    {id:"sentinel",name:"Звёздный страж",type:"creature",creatureType:"Страж",icon:"🛡️",cost:2,speed:1,hp:4,attack:2,desc:"Крепкий защитник. 4 HP, 2 урона."},
-    {id:"wisp",name:"Эфирный огонёк",type:"creature",creatureType:"Дух",icon:"🧚",cost:1,speed:1,hp:2,attack:1,desc:"Быстрый дух. 2 HP, 1 урон."},
-    {id:"golem",name:"Рунный голем",type:"creature",creatureType:"Голем",icon:"🗿",cost:3,speed:1,hp:6,attack:3,desc:"Тяжёлый боец. 6 HP, 3 урона."},
+    {id:"sentinel",name:"Звёздный страж",type:"creature",creatureType:"Элементаль",icon:"🛡️",cost:2,speed:1,hp:4,attack:2,desc:"Крепкий защитник. 4 HP, 2 урона."},
+    {id:"wisp",name:"Эфирный огонёк",type:"creature",creatureType:"Элементаль",icon:"🧚",cost:1,speed:1,hp:2,attack:1,desc:"Быстрый дух. 2 HP, 1 урон."},
+    {id:"golem",name:"Рунный голем",type:"creature",creatureType:"Элементаль",icon:"🗿",cost:3,speed:1,hp:6,attack:3,desc:"Тяжёлый боец. 6 HP, 3 урона."},
     {id:"comet",name:"Падающая звезда",type:"spell",icon:"☄️",cost:2,damage:5,desc:"Общее заклинание: 5 урона Сердцу."},
     {id:"arc",name:"Дуга мироздания",type:"spell",icon:"⚡",cost:1,damage:3,desc:"Общее заклинание: 3 урона Сердцу."}
   ];
@@ -72,24 +72,19 @@
     hand.innerHTML="";
     state.hands[state.active].forEach((card,index)=>{
       const b=document.createElement("button");b.type="button";b.className="card "+(card.type==="spell"?"spell ":"creature ")+(state.selectedCard===index?"selected":"");
-      b.innerHTML='<span class="card-frame-corner corner-tl"></span><span class="card-frame-corner corner-tr"></span><span class="card-frame-corner corner-bl"></span><span class="card-frame-corner corner-br"></span><span class="card-topline"><span class="card-series">ХРОНИКИ МИРОЗДАНИЯ</span><span class="card-rarity"></span></span><span class="card-art"><span class="card-art-halo"></span><span class="card-art-sigil"></span><span class="card-icon"></span><span class="card-art-caption"></span></span><span class="card-type"></span><span class="card-subtype"></span><span class="card-name"></span><span class="card-desc"></span><span class="card-divider"><i></i><b>✧</b><i></i></span><span class="card-stats"></span><span class="card-bottom"><span class="card-number"></span><span class="card-cost"><span class="cost-label">СТОИМОСТЬ</span><span class="cost-gem">✦</span><span class="cost-value"></span><span class="cost-unit">МАНЫ</span></span></span>';
+      b.innerHTML='<span class="card-art"><span class="card-art-halo"></span><span class="card-icon"></span></span><span class="card-name"></span><span class="card-subtype"></span><span class="card-stats"></span>';
       const common=["sentinel","wisp","golem","comet","arc"].includes(card.id);
-      b.querySelector(".card-rarity").textContent=common?"ОБЩАЯ":"КЛАССОВАЯ";
       b.querySelector(".card-icon").textContent=card.icon;
-      b.querySelector(".card-art-sigil").textContent=card.type==="spell"?"✧":"✥";
-      b.querySelector(".card-art-caption").textContent=card.type==="spell"?"ARCANA · SPELLCRAFT":"BESTIARY · SUMMONED";
       b.querySelector(".card-name").textContent=card.name;
-      b.querySelector(".card-type").textContent=card.type==="spell"?"✦ ЗАКЛИНАНИЕ ✦":"✦ СУЩЕСТВО ✦";
-      b.querySelector(".card-subtype").textContent=card.type==="creature"?"ТИП СУЩЕСТВА · "+(card.creatureType||"Не определён"):"АРКАНА · МАГИЧЕСКИЙ ЭФФЕКТ";
-      b.querySelector(".card-desc").textContent=card.desc;
-      b.querySelector(".card-number").textContent="КОД · "+card.id.toUpperCase();
-      b.querySelector(".cost-value").textContent=card.cost;
-      const stats=b.querySelector(".card-stats");
       if(card.type==="creature"){
+        b.querySelector(".card-subtype").textContent=card.creatureType||"Зверь";
+        const stats=b.querySelector(".card-stats");
         stats.classList.add("creature-corner-stats");
         stats.innerHTML='<span class="corner-stat stat-cost" title="Стоимость маны">✦ <b>'+card.cost+'</b></span><span class="corner-stat stat-speed" title="Скорость">➤ <b>'+(card.speed??1)+'</b></span><span class="corner-stat stat-attack" title="Атака">⚔ <b>'+card.attack+'</b></span><span class="corner-stat stat-health" title="Здоровье">♥ <b>'+card.hp+'</b></span>';
       }else{
-        stats.innerHTML='<span class="mini-stat spell-stat"><b>✧</b><strong>'+card.damage+'</strong><small>УРОН</small></span><span class="mini-stat spell-stat"><b>◎</b><strong>ЦЕЛЬ</strong><small>СЕРДЦЕ</small></span>';
+        b.classList.add("spell");
+        b.querySelector(".card-subtype").textContent="";
+        b.querySelector(".card-stats").innerHTML='<span class="spell-value"><small>ДАЛЬНОСТЬ</small><b>'+(card.range||"Всё поле")+'</b></span><span class="spell-value spell-cost"><small>МАНА</small><b>✦ '+card.cost+'</b></span>';
       }
       b.disabled=card.cost>state.mana||state.over;
       b.addEventListener("click",()=>{if(b.disabled)return;state.selectedUnit=null;if(card.type==="spell"){castSpell(index);return;}state.selectedCard=state.selectedCard===index?null:index;render();});hand.append(b);
