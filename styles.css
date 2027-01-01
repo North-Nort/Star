@@ -21,13 +21,13 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .art-caption{position:absolute;left:0;right:0;bottom:8px;text-align:center;color:#e8d5a5;font-size:7px;letter-spacing:.28em}
 .creature-kind{position:absolute;z-index:4;top:20px;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;text-align:center;color:#9ce4dc;font-size:9px;font-weight:800;letter-spacing:.16em;text-shadow:0 1px 5px #07111f}
 .creature-name{margin:7px 0 0;text-align:center;color:#f5e7c2;font-size:18px;font-weight:600;line-height:1.2}
-.corner-stat{position:absolute;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:48px;height:48px;padding:4px;border:1px solid currentColor;border-radius:8px;background:#111d2d;font-size:8px;font-weight:700;letter-spacing:.08em}
+.corner-stat{position:absolute;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:48px;height:48px;padding:4px;border:1px solid currentColor;border-radius:8px;background:#111d2d;font-size:8px;font-weight:700;letter-spacing:.08em}
 .corner-stat strong{font-family:Cinzel,Georgia,serif;font-size:19px;line-height:1;color:#f5eee0;text-shadow:none}
 .stat-label{font-size:7px;line-height:1;text-transform:uppercase}
-.mana{top:11px;left:11px;color:#e4c879;border-radius:10px;background:#302a20}
-.speed{top:11px;right:11px;color:#8fcbd0;border-radius:24px;background:#192d35}
-.attack{bottom:11px;left:11px;color:#e39a78;border-radius:5px 12px 5px 12px;background:#352321}
-.health{bottom:11px;right:11px;color:#c5a0d0;border-radius:12px 12px 18px 18px;background:#2c2436}
+.mana{top:-8px;left:-8px;color:#e4c879;border-radius:10px;background:#302a20}
+.speed{top:-8px;right:-8px;color:#8fcbd0;border-radius:24px;background:#192d35}
+.attack{bottom:-8px;left:-8px;color:#e39a78;border-radius:5px 12px 5px 12px;background:#352321}
+.health{bottom:-8px;right:-8px;color:#c5a0d0;border-radius:12px 12px 18px 18px;background:#2c2436}
 .prototype-caption{max-width:330px}
 .caption-mark{color:var(--gold);font-size:26px}
 .prototype-caption h3{margin:10px 0 12px;font-size:23px;font-weight:500}
