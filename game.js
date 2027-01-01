@@ -56,11 +56,24 @@
   function renderHand(){
     hand.innerHTML="";
     state.hands[state.active].forEach((card,index)=>{
-      const b=document.createElement("button");b.type="button";b.className="card "+(card.type==="spell"?"spell ":"")+(state.selectedCard===index?"selected":"");
-      b.innerHTML='<span class="card-icon"></span><span class="card-name"></span><span class="card-type"></span><span class="card-desc"></span><span class="card-cost"></span>';
-      b.querySelector(".card-icon").textContent=card.icon;b.querySelector(".card-name").textContent=card.name;
-      b.querySelector(".card-type").textContent=card.type==="spell"?"ЗАКЛИНАНИЕ":(card.id==="sentinel"||card.id==="wisp"||card.id==="golem"?"ОБЩЕЕ · СУЩЕСТВО":"КЛАССОВОЕ · СУЩЕСТВО");
-      b.querySelector(".card-desc").textContent=card.desc;b.querySelector(".card-cost").textContent="✦ "+card.cost+" маны";
+      const b=document.createElement("button");b.type="button";b.className="card "+(card.type==="spell"?"spell ":"creature ")+(state.selectedCard===index?"selected":"");
+      b.innerHTML='<span class="card-frame-corner corner-tl"></span><span class="card-frame-corner corner-tr"></span><span class="card-frame-corner corner-bl"></span><span class="card-frame-corner corner-br"></span><span class="card-topline"><span class="card-series">ХРОНИКИ МИРОЗДАНИЯ</span><span class="card-rarity"></span></span><span class="card-art"><span class="card-art-halo"></span><span class="card-art-sigil"></span><span class="card-icon"></span><span class="card-art-caption"></span></span><span class="card-type"></span><span class="card-name"></span><span class="card-desc"></span><span class="card-divider"><i></i><b>✧</b><i></i></span><span class="card-stats"></span><span class="card-bottom"><span class="card-number"></span><span class="card-cost"><span class="cost-gem">✦</span><span class="cost-value"></span></span></span>';
+      const common=["sentinel","wisp","golem","comet","arc"].includes(card.id);
+      b.querySelector(".card-rarity").textContent=common?"ОБЩАЯ":"КЛАССОВАЯ";
+      b.querySelector(".card-icon").textContent=card.icon;
+      b.querySelector(".card-art-sigil").textContent=card.type==="spell"?"✧":"✥";
+      b.querySelector(".card-art-caption").textContent=card.type==="spell"?"ARCANA · SPELLCRAFT":"BESTIARY · SUMMONED";
+      b.querySelector(".card-name").textContent=card.name;
+      b.querySelector(".card-type").textContent=card.type==="spell"?"✦ ЗАКЛИНАНИЕ ✦":"✦ СУЩЕСТВО ✦";
+      b.querySelector(".card-desc").textContent=card.desc;
+      b.querySelector(".card-number").textContent="КОД · "+card.id.toUpperCase();
+      b.querySelector(".cost-value").textContent=card.cost;
+      const stats=b.querySelector(".card-stats");
+      if(card.type==="creature"){
+        stats.innerHTML='<span class="mini-stat"><b>♥</b><strong>'+card.hp+'</strong><small>ЗДОРОВЬЕ</small></span><span class="mini-stat"><b>⚔</b><strong>'+card.attack+'</strong><small>АТАКА</small></span>';
+      }else{
+        stats.innerHTML='<span class="mini-stat spell-stat"><b>✧</b><strong>'+card.damage+'</strong><small>УРОН</small></span><span class="mini-stat spell-stat"><b>◎</b><strong>ЦЕЛЬ</strong><small>СЕРДЦЕ</small></span>';
+      }
       b.disabled=card.cost>state.mana||state.over;
       b.addEventListener("click",()=>{if(b.disabled)return;state.selectedUnit=null;if(card.type==="spell"){castSpell(index);return;}state.selectedCard=state.selectedCard===index?null:index;render();});hand.append(b);
     });
