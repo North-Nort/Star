@@ -11,7 +11,7 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .prototype-stage{display:flex;align-items:center;justify-content:center;gap:clamp(42px,8vw,100px);margin:54px auto 0}
 .creature-card{position:relative;isolation:isolate;width:310px;height:490px;flex:none;padding:17px 17px 16px;border:1px solid #d5bd7c;background:linear-gradient(145deg,#293b50 0%,#17283d 40%,#101a2b 100%);border-radius:17px;box-shadow:0 24px 70px #000b,inset 0 0 0 4px #0b1422,inset 0 0 0 5px #b69a6255}
 .creature-card:before{content:"";position:absolute;inset:8px;border:1px solid #d2b87955;border-radius:11px;pointer-events:none;z-index:-1}
-.art-frame{position:relative;width:100%;aspect-ratio:1/1;overflow:hidden;border:1px solid #d9c18a;border-radius:8px;background:radial-gradient(circle at 50% 48%,#6a5360 0%,#26374b 48%,#111d30 78%);box-shadow:inset 0 0 35px #070d18}
+.art-frame{position:relative;width:100%;margin-top:34px;aspect-ratio:1/1;overflow:hidden;border:1px solid #d9c18a;border-radius:8px;background:radial-gradient(circle at 50% 48%,#6a5360 0%,#26374b 48%,#111d30 78%);box-shadow:inset 0 0 35px #070d18}
 .art-stars{position:absolute;inset:0;background-image:radial-gradient(#fff4d5 1px,transparent 1.5px),radial-gradient(#8ce8e1 1px,transparent 1.5px);background-size:39px 43px,57px 61px;background-position:4px 8px,20px 25px;opacity:.65}
 .art-ring{position:absolute;left:50%;top:50%;width:72%;height:72%;border:1px solid #e6c77e88;border-radius:50%;transform:translate(-50%,-50%) rotate(-24deg)}
 .ring-back{width:85%;height:42%;border-color:#9ee5df99;transform:translate(-50%,-50%) rotate(54deg)}
@@ -19,7 +19,7 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .elemental-aura{position:absolute;width:72%;height:72%;left:14%;top:14%;border-radius:50%;background:#ffad5c33;filter:blur(22px)}
 .elemental-art{position:absolute;width:92%;height:92%;left:4%;top:4%;filter:drop-shadow(0 0 12px #ffb56b99)}
 .art-caption{position:absolute;left:0;right:0;bottom:8px;text-align:center;color:#e8d5a5;font-size:7px;letter-spacing:.28em}
-.creature-kind{position:absolute;z-index:4;top:21px;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;text-align:center;color:#9ce4dc;font-size:9px;font-weight:800;letter-spacing:.16em;text-shadow:0 1px 5px #07111f}
+.creature-kind{position:absolute;z-index:4;top:20px;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;text-align:center;color:#9ce4dc;font-size:9px;font-weight:800;letter-spacing:.16em;text-shadow:0 1px 5px #07111f}
 .creature-name{margin:7px 0 0;text-align:center;color:#f5e7c2;font-size:18px;font-weight:600;line-height:1.2}
 .corner-stat{position:absolute;z-index:3;display:flex;align-items:center;justify-content:center;gap:5px;min-width:45px;height:34px;padding:3px 8px;border:1px solid currentColor;border-radius:8px;box-shadow:0 3px 12px #0009;font-size:13px;text-shadow:0 1px 3px #000}
 .corner-stat strong{font-family:Cinzel,Georgia,serif;font-size:17px;color:#fff}
