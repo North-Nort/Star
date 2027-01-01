@@ -272,3 +272,106 @@ body:has(#battle-view:not(.hidden)) .app{padding-bottom:350px}
  #battle-view .hand .card-subtype{font-size:6px;min-height:16px}
  #battle-view .hand .mini-stat>small{font-size:4px!important}
 }
+
+
+/* Readability correction: reserve real space for every card information block */
+#battle-view:not(.hidden) .hand-dock{
+  max-height:390px!important;
+  height:370px;
+  padding:12px 18px 14px!important;
+  overflow:hidden;
+}
+#battle-view:not(.hidden) .hand-dock-heading{height:36px;overflow:hidden}
+#battle-view:not(.hidden) .hand-dock-heading .panel-heading{font-size:10px}
+#battle-view:not(.hidden) .hand-help{font-size:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#battle-view:not(.hidden) .hand{
+  height:300px;align-items:flex-start!important;overflow-x:auto!important;overflow-y:hidden!important;
+  justify-content:flex-start!important;gap:14px!important;padding:5px 5px 8px!important;
+}
+#battle-view:not(.hidden) .hand .card{
+  display:grid!important;
+  grid-template-rows:15px 86px 15px 20px 30px 28px 10px 49px 27px!important;
+  align-content:start!important;
+  align-items:stretch!important;
+  gap:0!important;
+  width:202px!important;min-width:202px!important;max-width:202px!important;
+  height:294px!important;min-height:294px!important;max-height:294px!important;
+  flex:0 0 202px!important;
+  padding:10px 11px 9px!important;
+  overflow:hidden!important;
+}
+#battle-view:not(.hidden) .hand .card-topline{height:15px!important;min-height:15px!important}
+#battle-view:not(.hidden) .hand .card-art{height:86px!important;min-height:86px!important;max-height:86px!important;flex:none!important;margin:0 0 3px!important}
+#battle-view:not(.hidden) .hand .card-art-halo{width:72px!important;height:72px!important}
+#battle-view:not(.hidden) .hand .card-icon{font-size:49px!important;line-height:1!important}
+#battle-view:not(.hidden) .hand .card-art-caption{font-size:5px!important}
+#battle-view:not(.hidden) .hand .card-type{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  height:15px!important;min-height:15px!important;margin:0!important;
+  font-size:7px!important;line-height:1!important;
+}
+#battle-view:not(.hidden) .hand .card-subtype{
+  height:20px!important;min-height:20px!important;margin:0 2px 2px!important;padding:4px 2px!important;
+  font-size:7px!important;line-height:1.2!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+#battle-view:not(.hidden) .hand .card-name{
+  min-height:30px!important;height:30px!important;max-height:30px!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  font-size:13px!important;line-height:1.12!important;overflow:hidden;
+}
+#battle-view:not(.hidden) .hand .card-desc{
+  min-height:28px!important;height:28px!important;max-height:28px!important;
+  display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+  overflow:hidden!important;font-size:8px!important;line-height:1.35!important;margin:0!important;
+}
+#battle-view:not(.hidden) .hand .card-divider{height:10px!important;min-height:10px!important;margin:0!important}
+#battle-view:not(.hidden) .hand .card-divider b{font-size:8px!important;line-height:10px}
+#battle-view:not(.hidden) .hand .card-stats{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  height:49px!important;min-height:49px!important;max-height:49px!important;
+  gap:4px!important;overflow:visible!important;
+}
+#battle-view:not(.hidden) .hand .mini-stat{
+  display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;
+  min-width:0!important;width:100%!important;height:47px!important;min-height:47px!important;
+  padding:3px 1px!important;gap:1px!important;border:1px solid #b69a62!important;
+  border-radius:6px!important;background:linear-gradient(180deg,#263a50,#101b2c)!important;
+  overflow:visible!important;
+}
+#battle-view:not(.hidden) .hand .mini-stat>b{display:block!important;grid-row:auto!important;font-size:11px!important;line-height:11px!important}
+#battle-view:not(.hidden) .hand .mini-stat>strong{display:block!important;font:700 15px Cinzel,Georgia,serif!important;line-height:16px!important;color:#fff0c7!important}
+#battle-view:not(.hidden) .hand .mini-stat>small{
+  display:block!important;font:800 6px Manrope,sans-serif!important;line-height:8px!important;
+  letter-spacing:.02em!important;color:#d4dced!important;white-space:nowrap!important;
+}
+#battle-view:not(.hidden) .hand .speed-stat{border-color:#65c9c1!important;background:linear-gradient(180deg,#194653,#102532)!important}
+#battle-view:not(.hidden) .hand .speed-stat>b,#battle-view:not(.hidden) .hand .speed-stat>strong{color:#8ce8df!important}
+#battle-view:not(.hidden) .hand .card-bottom{
+  height:27px!important;min-height:27px!important;max-height:27px!important;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  margin:0!important;padding:3px 0 0!important;border-top:1px solid #a68e5a88!important;
+}
+#battle-view:not(.hidden) .hand .card-cost{
+  display:flex!important;align-items:center!important;gap:4px!important;
+  height:23px!important;margin:0!important;padding:2px 8px!important;
+}
+#battle-view:not(.hidden) .hand .cost-label{font-size:6px!important}
+#battle-view:not(.hidden) .hand .cost-value{font-size:14px!important}
+#battle-view:not(.hidden) .hand .cost-unit{font-size:6px!important}
+#battle-view:not(.hidden) .hand .card.spell .card-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+body:has(#battle-view:not(.hidden)) .app{padding-bottom:410px!important}
+@media(max-width:700px){
+ body:has(#battle-view:not(.hidden)) .app{padding-bottom:350px!important}
+ #battle-view:not(.hidden) .hand-dock{height:330px;max-height:340px!important;padding:8px!important}
+ #battle-view:not(.hidden) .hand-dock-heading{height:34px}
+ #battle-view:not(.hidden) .hand{height:275px!important;gap:9px!important}
+ #battle-view:not(.hidden) .hand .card{
+  width:190px!important;min-width:190px!important;max-width:190px!important;
+  height:264px!important;min-height:264px!important;max-height:264px!important;flex-basis:190px!important;
+  grid-template-rows:14px 74px 14px 18px 28px 24px 8px 46px 25px!important;padding:8px!important;
+ }
+ #battle-view:not(.hidden) .hand .card-art{height:74px!important;min-height:74px!important;max-height:74px!important}
+ #battle-view:not(.hidden) .hand .card-icon{font-size:43px!important}
+ #battle-view:not(.hidden) .hand .card-stats{height:46px!important;min-height:46px!important;max-height:46px!important}
+ #battle-view:not(.hidden) .hand .mini-stat{height:44px!important;min-height:44px!important}
+}
