@@ -157,7 +157,7 @@
     if(state.selectedUnit!==null){
       const unit=state.units.find(u=>u.pos===state.selectedUnit);
       if(unit&&ownsTurn(unit)){
-        if(clicked&&clicked.owner!==state.active&&neighbors(unit.pos).includes(index)){
+        if(!unit.attacked&&clicked&&clicked.owner!==state.active&&neighbors(unit.pos).includes(index)){
           clicked.hp-=unit.attack;unit.attacked=true;
           log(playerName(state.active)+" атакует существо противника ("+unit.attack+" урона).");
           if(clicked.hp<=0){state.units=state.units.filter(u=>u.id!==clicked.id);log("Существо противника повержено.");}
