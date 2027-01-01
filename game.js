@@ -101,7 +101,7 @@
     [1,2].forEach(p=>{const c=CLASSES[state.heroes[p]];$("p"+p+"-class").textContent=c.name+" · "+c.weapon;});
   }
   function finishGame(){
-    state.over=true;const winner=state.damage[1]===state.damage[2]?0:(state.damage[1]>state.damage[2]?1:2);
+    state.over=true;$("hand").closest(".hand-dock").classList.add("hidden");const winner=state.damage[1]===state.damage[2]?0:(state.damage[1]>state.damage[2]?1:2);
     $("result-title").textContent=winner?playerName(winner)+" побеждает":"Ничья";
     $("result-copy").textContent="Сердце разрушено. Урон: Игрок 1 — "+state.damage[1]+", Игрок 2 — "+state.damage[2]+".";
     $("modal").classList.remove("hidden");render();
@@ -152,13 +152,14 @@
     drawHand(state.active);log("Начинает ход "+playerName(state.active)+". Раунд "+state.round+".");render();
   }
   function startGame(){
+    $("hand").closest(".hand-dock").classList.remove("hidden");
     state.heroes={1:$("class-p1").value,2:$("class-p2").value};
     state.coreHp=45;state.active=1;state.mana=3;state.damage={1:0,2:0};state.units=[];state.selectedCard=null;state.selectedUnit=null;
     state.nextUnitId=1;state.over=false;state.round=1;state.decks={1:buildDeck(1),2:buildDeck(2)};
     addHero(1);addHero(2);drawHand(1);drawHand(2);$("log").innerHTML="";$("modal").classList.add("hidden");$("setup-modal").classList.add("hidden");
     log("Матч начался. Герои вышли на поле. Игрок 1 делает первый ход.");render();
   }
-  function reset(){ $("setup-modal").classList.remove("hidden"); }
+  function reset(){ $("hand").closest(".hand-dock").classList.add("hidden"); $("setup-modal").classList.remove("hidden"); }
   $("start-game").addEventListener("click",startGame);$("end-turn").addEventListener("click",endTurn);
   $("reset").addEventListener("click",reset);$("play-again").addEventListener("click",reset);
   const battleView=$("battle-view"),libraryView=$("library-view");
