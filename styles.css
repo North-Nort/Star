@@ -437,3 +437,62 @@ body:has(#battle-view:not(.hidden)) .app{
  #battle-view .hand .card .creature-corner-stats .corner-stat{height:26px!important;min-width:34px!important;padding:2px 5px!important;font-size:11px!important}
  #battle-view .hand .card .creature-corner-stats .corner-stat b{font-size:12px!important}
 }
+
+
+/* Clean card face: square artwork, minimal creature data, distinct spell silhouette. */
+#battle-view .hand .card{
+  position:relative!important;min-height:0!important;height:220px!important;
+  padding:10px!important;gap:5px!important;overflow:hidden!important;
+}
+#battle-view .hand .card .card-art{
+  position:relative!important;display:grid!important;place-items:center!important;
+  width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+  aspect-ratio:1/1!important;flex:0 0 auto!important;margin:0 auto 3px!important;
+  overflow:hidden!important;border:1px solid #d5bd7c99!important;border-radius:8px!important;
+}
+#battle-view .hand .card .card-icon{font-size:clamp(34px,4vw,54px)!important;z-index:2!important}
+#battle-view .hand .card .card-name{font-size:11px!important;line-height:1.2!important;margin:0!important}
+#battle-view .hand .card .card-subtype{
+  display:block!important;min-height:0!important;margin:0!important;padding:0!important;
+  border:0!important;background:none!important;text-align:center!important;
+  font-size:9px!important;letter-spacing:.08em!important;color:#e8d49a!important;
+}
+#battle-view .hand .card .card-type,
+#battle-view .hand .card .card-desc,
+#battle-view .hand .card .card-topline,
+#battle-view .hand .card .card-divider,
+#battle-view .hand .card .card-bottom,
+#battle-view .hand .card .card-number{display:none!important}
+#battle-view .hand .card .card-stats{margin:0!important}
+#battle-view .hand .card.spell{
+  border-radius:28px 28px 12px 12px!important;
+  border:1px solid #c5a1ef!important;
+  background:linear-gradient(155deg,#493765,#211a3a 75%)!important;
+  padding:17px 11px 12px!important;
+}
+#battle-view .hand .card.spell .card-art{
+  aspect-ratio:1/1!important;border-radius:50%!important;
+  border-color:#d6b7ff!important;background:radial-gradient(circle,#b69ad8,#554075 58%,#211a3a)!important;
+}
+#battle-view .hand .card.spell .card-icon{font-size:42px!important}
+#battle-view .hand .card.spell .card-subtype{display:none!important}
+#battle-view .hand .card.spell .card-stats{
+  display:flex!important;justify-content:space-around!important;align-items:center!important;
+  gap:5px!important;min-height:32px!important;
+}
+#battle-view .hand .card.spell .spell-value{
+  display:flex!important;flex-direction:column!important;align-items:center!important;gap:3px!important;
+  color:#e4ccff!important;font-size:10px!important;
+}
+#battle-view .hand .card.spell .spell-value small{font-size:7px!important;letter-spacing:.1em!important;color:#c5b0e8!important}
+#battle-view .hand .card.spell .spell-value b{font-size:12px!important;color:#fff!important}
+#battle-view .hand .card .creature-corner-stats{position:absolute!important;inset:0!important;pointer-events:none!important}
+#battle-view .hand .card .creature-corner-stats .corner-stat{position:absolute!important}
+#battle-view .hand .card .stat-cost{top:7px!important;left:7px!important}
+#battle-view .hand .card .stat-speed{top:7px!important;right:7px!important}
+#battle-view .hand .card .stat-attack{bottom:7px!important;left:7px!important}
+#battle-view .hand .card .stat-health{bottom:7px!important;right:7px!important}
+@media(max-width:700px){
+ #battle-view .hand .card{height:190px!important;width:min(29vw,132px)!important;min-width:104px!important;flex:0 0 min(29vw,132px)!important;padding:8px!important}
+ #battle-view .hand .card.spell{padding:13px 8px 9px!important}
+}
