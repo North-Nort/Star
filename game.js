@@ -86,7 +86,8 @@
       b.querySelector(".cost-value").textContent=card.cost;
       const stats=b.querySelector(".card-stats");
       if(card.type==="creature"){
-        stats.innerHTML='<span class="mini-stat"><b>♥</b><strong>'+card.hp+'</strong><small>ЗДОРОВЬЕ</small></span><span class="mini-stat"><b>⚔</b><strong>'+card.attack+'</strong><small>АТАКА</small></span><span class="mini-stat speed-stat"><b>➤</b><strong>'+(card.speed??1)+'</strong><small>СКОРОСТЬ · КЛЕТ/ХОД</small></span>';
+        stats.classList.add("creature-corner-stats");
+        stats.innerHTML='<span class="corner-stat stat-cost" title="Стоимость маны">✦ <b>'+card.cost+'</b></span><span class="corner-stat stat-speed" title="Скорость">➤ <b>'+(card.speed??1)+'</b></span><span class="corner-stat stat-attack" title="Атака">⚔ <b>'+card.attack+'</b></span><span class="corner-stat stat-health" title="Здоровье">♥ <b>'+card.hp+'</b></span>';
       }else{
         stats.innerHTML='<span class="mini-stat spell-stat"><b>✧</b><strong>'+card.damage+'</strong><small>УРОН</small></span><span class="mini-stat spell-stat"><b>◎</b><strong>ЦЕЛЬ</strong><small>СЕРДЦЕ</small></span>';
       }
