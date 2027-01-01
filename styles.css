@@ -21,14 +21,13 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .art-caption{position:absolute;left:0;right:0;bottom:8px;text-align:center;color:#e8d5a5;font-size:7px;letter-spacing:.28em}
 .creature-kind{position:absolute;z-index:4;top:20px;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;text-align:center;color:#9ce4dc;font-size:9px;font-weight:800;letter-spacing:.16em;text-shadow:0 1px 5px #07111f}
 .creature-name{margin:7px 0 0;text-align:center;color:#f5e7c2;font-size:18px;font-weight:600;line-height:1.2}
-.corner-stat{position:absolute;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;width:42px;height:42px;padding:3px;border:1px solid currentColor;clip-path:polygon(13% 0,87% 0,100% 15%,100% 85%,87% 100%,13% 100%,0 85%,0 15%);box-shadow:0 4px 14px #000b;font-size:12px;text-shadow:0 1px 3px #000}
-.corner-stat:before{content:"";position:absolute;inset:3px;border:1px solid currentColor;opacity:.38;pointer-events:none}
-.corner-stat strong{position:relative;font-family:Cinzel,Georgia,serif;font-size:18px;line-height:1.05;color:#fff;text-shadow:0 1px 5px #000b}
-.stat-symbol{position:relative;font-size:12px;line-height:1.1;margin-bottom:1px}
-.mana{top:11px;left:11px;color:#ffe08b;background:linear-gradient(145deg,#80652d 0%,#302817 100%);filter:drop-shadow(0 0 5px #f4c96b66)}
-.speed{top:11px;right:11px;color:#9de8f4;background:linear-gradient(145deg,#28758a 0%,#142c3d 100%);filter:drop-shadow(0 0 5px #63d9ef66)}
-.attack{bottom:11px;left:11px;color:#ffb08d;background:linear-gradient(145deg,#a44e36 0%,#3b1d20 100%);filter:drop-shadow(0 0 5px #ff805966)}
-.health{bottom:11px;right:11px;color:#ff9fb9;background:linear-gradient(145deg,#9b3c58 0%,#381b32 100%);filter:drop-shadow(0 0 5px #ff719966)}
+.corner-stat{position:absolute;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;padding:4px;border:1px solid currentColor;box-shadow:0 4px 14px #000b;font-size:8px;font-weight:800;letter-spacing:.08em;text-shadow:0 1px 3px #000}
+.corner-stat strong{font-family:Cinzel,Georgia,serif;font-size:18px;line-height:1;color:#fff;text-shadow:0 1px 5px #000b}
+.stat-label{font-size:7px;line-height:1;text-transform:uppercase}
+.mana{top:11px;left:11px;color:#ffe08b;background:linear-gradient(145deg,#80652d 0%,#302817 100%);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);padding:7px 4px 6px;filter:drop-shadow(0 0 5px #f4c96b66)}
+.speed{top:11px;right:11px;color:#9de8f4;background:linear-gradient(145deg,#28758a 0%,#142c3d 100%);clip-path:polygon(12% 0,100% 0,88% 100%,0 100%);padding:6px 5px 5px;filter:drop-shadow(0 0 5px #63d9ef66)}
+.attack{bottom:11px;left:11px;color:#ffb08d;background:linear-gradient(145deg,#a44e36 0%,#3b1d20 100%);clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);padding:6px 4px 5px;filter:drop-shadow(0 0 5px #ff805966)}
+.health{bottom:11px;right:11px;color:#ff9fb9;background:linear-gradient(145deg,#9b3c58 0%,#381b32 100%);clip-path:polygon(10% 0,90% 0,100% 14%,100% 65%,50% 100%,0 65%,0 14%);padding:5px 4px 7px;filter:drop-shadow(0 0 5px #ff719966)}
 .prototype-caption{max-width:330px}
 .caption-mark{color:var(--gold);font-size:26px}
 .prototype-caption h3{margin:10px 0 12px;font-size:23px;font-weight:500}
