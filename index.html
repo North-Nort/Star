@@ -4,31 +4,72 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10172b">
-  <title>Создание карты</title>
-  <link rel="stylesheet" href="styles.css?v=studio-01">
+  <title>Прототип карты существа</title>
+  <link rel="stylesheet" href="styles.css?v=creature-prototype-02">
 </head>
 <body>
   <main class="workspace">
     <header class="workspace-header">
-      <p class="eyebrow">СЕРДЦЕ МИРОЗДАНИЯ · РЕДАКТОР</p>
-      <h1>Создание карты</h1>
-      <p class="intro">Матч временно отключён. Старая библиотека очищена.</p>
+      <p class="eyebrow">СЕРДЦЕ МИРОЗДАНИЯ · РЕДАКТОР КАРТ</p>
+      <h1>Карта существа</h1>
+      <p class="intro">Первый визуальный прототип. Матч пока отключён.</p>
     </header>
-    <section class="editor-area" aria-label="Рабочая область создания карты">
-      <div class="empty-card" aria-label="Пустой шаблон карты">
-        <div class="art-placeholder"><span>✧</span></div>
-        <div class="placeholder-line name-line"></div>
-        <div class="placeholder-line type-line"></div>
-        <div class="placeholder-divider"></div>
-        <div class="placeholder-stats">
-          <span></span><span></span><span></span><span></span>
+
+    <section class="prototype-stage" aria-label="Прототип коллекционной карты существа">
+      <article class="creature-card">
+        <div class="art-frame" role="img" aria-label="Стилизованный огненный элементаль в звёздном вихре">
+          <div class="art-stars"></div>
+          <div class="art-ring ring-back"></div>
+          <div class="art-ring ring-front"></div>
+          <div class="elemental-aura"></div>
+          <svg class="elemental-art" viewBox="0 0 240 240" aria-hidden="true">
+            <defs>
+              <linearGradient id="flame" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#f17b42"/>
+                <stop offset=".48" stop-color="#ffd27b"/>
+                <stop offset="1" stop-color="#eaffef"/>
+              </linearGradient>
+              <radialGradient id="core"><stop stop-color="#fffbd0"/><stop offset=".42" stop-color="#ffd27b"/><stop offset="1" stop-color="#f17b42" stop-opacity="0"/></radialGradient>
+              <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+            </defs>
+            <circle cx="120" cy="122" r="66" fill="url(#core)" opacity=".8" filter="url(#glow)"/>
+            <path d="M119 205c-34-18-48-45-32-74 7-14 21-24 23-48 18 14 24 31 22 47 17-13 25-32 21-53 34 31 43 63 26 94-13 24-34 34-60 34Z" fill="url(#flame)" stroke="#ffe8aa" stroke-width="2"/>
+            <path d="M119 181c-18-11-23-27-13-43 5-8 12-15 14-27 12 12 17 24 13 36 11-7 15-17 14-27 17 20 18 39 5 53-8 9-19 12-33 8Z" fill="#fff5c9"/>
+            <path d="M79 153c-22-9-33-26-29-47 3-13 12-22 11-38 19 14 27 31 23 48m77 39c25-8 38-25 35-48-2-12-10-22-8-37-19 15-25 32-19 50" fill="none" stroke="#f5a85f" stroke-width="7" stroke-linecap="round"/>
+            <path d="M120 32v24m-12-12h24M42 117h19m118 0h19M120 188v20" stroke="#fff0bd" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+            <circle cx="120" cy="117" r="8" fill="#fffde8"/>
+          </svg>
+          <span class="art-caption">IGNIS · PRIMORDIAL</span>
         </div>
-      </div>
-      <div class="editor-note">
-        <span class="note-mark">✦</span>
-        <h2>Чистый лист</h2>
-        <p>Начинаем проектирование карты с нуля. Пока здесь нет старых карт, характеристик и игровых правил.</p>
-      </div>
+
+        <div class="creature-kind">ЭЛЕМЕНТАЛЬ</div>
+        <h2 class="creature-name">Пепельный элементаль</h2>
+
+        <div class="corner-stat mana" aria-label="Стоимость маны 3">
+          <span class="stat-symbol">✦</span><strong>3</strong>
+        </div>
+        <div class="corner-stat speed" aria-label="Скорость передвижения 2">
+          <span class="stat-symbol">➤</span><strong>2</strong>
+        </div>
+        <div class="corner-stat attack" aria-label="Атака 4">
+          <span class="stat-symbol">⚔</span><strong>4</strong>
+        </div>
+        <div class="corner-stat health" aria-label="Здоровье 6">
+          <span class="stat-symbol">♥</span><strong>6</strong>
+        </div>
+        <div class="card-number">СУЩЕСТВО · 001</div>
+      </article>
+      <aside class="prototype-caption">
+        <span class="caption-mark">✧</span>
+        <h3>Структура карты</h3>
+        <p>Четыре характеристики закреплены по углам всей карты. Иллюстрация квадратная, а тип существа расположен сразу под ней.</p>
+        <ul>
+          <li><span>Верхний левый</span><b>Стоимость маны</b></li>
+          <li><span>Верхний правый</span><b>Скорость</b></li>
+          <li><span>Нижний левый</span><b>Атака</b></li>
+          <li><span>Нижний правый</span><b>Здоровье</b></li>
+        </ul>
+      </aside>
     </section>
   </main>
 </body>
