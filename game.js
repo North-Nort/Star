@@ -132,5 +132,11 @@
   function reset(){ $("setup-modal").classList.remove("hidden"); }
   $("start-game").addEventListener("click",startGame);$("end-turn").addEventListener("click",endTurn);
   $("reset").addEventListener("click",reset);$("play-again").addEventListener("click",reset);
+  const battleView=$("battle-view"),libraryView=$("library-view");
+  document.querySelectorAll(".main-tab").forEach(tab=>tab.addEventListener("click",()=>{
+    const library=tab.dataset.tab==="library";
+    document.querySelectorAll(".main-tab").forEach(item=>item.classList.toggle("active",item===tab));
+    battleView.classList.toggle("hidden",library);libraryView.classList.toggle("hidden",!library);
+  }));
   render();
 })();
