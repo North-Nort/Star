@@ -36,6 +36,8 @@
   function addHero(p){const c=CLASSES[state.heroes[p]];state.units.push({id:state.nextUnitId++,owner:p,pos:p===1?87:12,hp:0,attack:c.attack,icon:c.icon,hero:true,moved:false,attacked:false});}
   function renderBoard(){
     board.innerHTML="";
+    board.style.gridTemplateColumns="repeat(10, minmax(0, 1fr))";
+    board.style.gridTemplateRows="repeat(10, minmax(0, 1fr))";
     for(let i=0;i<SIZE*SIZE;i++){
       const cell=document.createElement("button");cell.type="button";cell.className="cell";cell.setAttribute("role","gridcell");
       if(isCore(i))cell.classList.add("core");
@@ -50,6 +52,7 @@
         const selected=unitAt(state.selectedUnit);
         if(selected&&ownsTurn(selected)&&neighbors(state.selectedUnit).includes(i)&&!isCore(i))cell.classList.add("move-target");
       }
+      cell.dataset.row=Math.floor(i/SIZE)+1;cell.dataset.column=(i%SIZE)+1;
       cell.addEventListener("click",()=>onCellClick(i));board.append(cell);
     }
   }
