@@ -73,7 +73,6 @@
     state.hands[state.active].forEach((card,index)=>{
       const b=document.createElement("button");b.type="button";b.className="card "+(card.type==="spell"?"spell ":"creature ")+(state.selectedCard===index?"selected":"");
       b.innerHTML='<span class="card-art"><span class="card-art-halo"></span><span class="card-icon"></span></span><span class="card-name"></span><span class="card-subtype"></span><span class="card-stats"></span>';
-      const common=["sentinel","wisp","golem","comet","arc"].includes(card.id);
       b.querySelector(".card-icon").textContent=card.icon;
       b.querySelector(".card-name").textContent=card.name;
       if(card.type==="creature"){
