@@ -1,6 +1,5 @@
 (() => {
-  const SIZE=10, CORE_CELLS=new Set();
-  for(let y=4;y<=6;y++)for(let x=4;x<=6;x++)CORE_CELLS.add(y*SIZE+x);
+  const SIZE=10, CORE_CELLS=new Set([4*SIZE+4]);
   const CLASSES={
     warrior:{name:"Воин",weapon:"Меч",icon:"⚔️",attack:3,cards:[
       {id:"guard",name:"Клятвенный щитоносец",type:"creature",creatureType:"Защитник",icon:"🛡️",cost:2,speed:1,hp:5,attack:2,desc:"Защитник воинского ордена. 5 HP, 2 урона."},
@@ -50,6 +49,7 @@
     board.innerHTML="";
     board.style.gridTemplateColumns="repeat(10, minmax(0, 1fr))";
     board.style.gridTemplateRows="repeat(10, minmax(0, 1fr))";
+    board.setAttribute("aria-label","Игровое поле 10 на 10. Сердце Мироздания занимает одну центральную клетку.");
     for(let i=0;i<SIZE*SIZE;i++){
       const cell=document.createElement("button");cell.type="button";cell.className="cell";cell.setAttribute("role","gridcell");
       if(isCore(i))cell.classList.add("core");
@@ -101,7 +101,7 @@
     [1,2].forEach(p=>{const c=CLASSES[state.heroes[p]];$("p"+p+"-class").textContent=c.name+" · "+c.weapon;});
   }
   function finishGame(){
-    state.over=true;$("hand").closest(".hand-dock").classList.add("hidden");const winner=state.damage[1]===state.damage[2]?0:(state.damage[1]>state.damage[2]?1:2);
+    state.over=true;hand.closest(".hand-dock").classList.add("hidden");const winner=state.damage[1]===state.damage[2]?0:(state.damage[1]>state.damage[2]?1:2);
     $("result-title").textContent=winner?playerName(winner)+" побеждает":"Ничья";
     $("result-copy").textContent="Сердце разрушено. Урон: Игрок 1 — "+state.damage[1]+", Игрок 2 — "+state.damage[2]+".";
     $("modal").classList.remove("hidden");render();
@@ -152,14 +152,14 @@
     drawHand(state.active);log("Начинает ход "+playerName(state.active)+". Раунд "+state.round+".");render();
   }
   function startGame(){
-    $("hand").closest(".hand-dock").classList.remove("hidden");
+    hand.closest(".hand-dock").classList.remove("hidden");
     state.heroes={1:$("class-p1").value,2:$("class-p2").value};
     state.coreHp=45;state.active=1;state.mana=3;state.damage={1:0,2:0};state.units=[];state.selectedCard=null;state.selectedUnit=null;
     state.nextUnitId=1;state.over=false;state.round=1;state.decks={1:buildDeck(1),2:buildDeck(2)};
     addHero(1);addHero(2);drawHand(1);drawHand(2);$("log").innerHTML="";$("modal").classList.add("hidden");$("setup-modal").classList.add("hidden");
     log("Матч начался. Герои вышли на поле. Игрок 1 делает первый ход.");render();
   }
-  function reset(){ $("hand").closest(".hand-dock").classList.add("hidden"); $("setup-modal").classList.remove("hidden"); }
+  function reset(){ hand.closest(".hand-dock").classList.add("hidden"); $("setup-modal").classList.remove("hidden"); }
   $("start-game").addEventListener("click",startGame);$("end-turn").addEventListener("click",endTurn);
   $("reset").addEventListener("click",reset);$("play-again").addEventListener("click",reset);
   const battleView=$("battle-view"),libraryView=$("library-view");
