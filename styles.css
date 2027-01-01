@@ -408,3 +408,32 @@ body:has(#battle-view:not(.hidden)) .app{
 #battle-view .hand-dock.hidden{display:none!important}
 #battle-view:not(.hidden) .hand-dock:not(.hidden){display:block!important;position:fixed!important;z-index:4!important;left:50%!important;bottom:12px!important;transform:translateX(-50%)!important;width:min(calc(100% - 32px),1372px)!important;}
 #setup-modal{z-index:10!important}
+
+
+/* Four color-coded creature stats: cost TL, speed TR, attack BL, health BR */
+#battle-view .hand .card{position:relative!important}
+#battle-view .hand .card .creature-corner-stats{
+  position:absolute!important;inset:0!important;display:block!important;
+  height:auto!important;min-height:0!important;max-height:none!important;
+  pointer-events:none!important;z-index:5!important;
+}
+#battle-view .hand .card .creature-corner-stats .corner-stat{
+  position:absolute!important;display:flex!important;align-items:center!important;justify-content:center!important;
+  gap:4px!important;min-width:37px!important;height:29px!important;padding:3px 7px!important;
+  border:1px solid currentColor!important;border-radius:7px!important;
+  box-shadow:0 2px 8px #0009!important;font:800 12px Manrope,sans-serif!important;
+  line-height:1!important;text-shadow:0 1px 3px #000!important;
+}
+#battle-view .hand .card .creature-corner-stats .corner-stat b{font:800 14px Cinzel,Georgia,serif!important;color:#fff!important}
+#battle-view .hand .card .stat-cost{top:8px!important;left:8px!important;color:#ffe08a!important;background:#624719ee!important}
+#battle-view .hand .card .stat-speed{top:8px!important;right:8px!important;color:#8ce8ff!important;background:#124b62ee!important}
+#battle-view .hand .card .stat-attack{bottom:8px!important;left:8px!important;color:#ffad83!important;background:#71351fee!important}
+#battle-view .hand .card .stat-health{bottom:8px!important;right:8px!important;color:#ff9eb7!important;background:#70253fee!important}
+#battle-view .hand .card .creature-corner-stats .corner-stat{font-size:12px!important}
+#battle-view .hand .card .card-bottom{border-top:0!important}
+#battle-view .hand .card .card-cost{display:none!important}
+#battle-view .hand .card.spell .card-cost{display:flex!important}
+@media(max-width:700px){
+ #battle-view .hand .card .creature-corner-stats .corner-stat{height:26px!important;min-width:34px!important;padding:2px 5px!important;font-size:11px!important}
+ #battle-view .hand .card .creature-corner-stats .corner-stat b{font-size:12px!important}
+}
