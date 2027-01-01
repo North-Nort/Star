@@ -1,6 +1,6 @@
 (() => {
-  const SIZE=9, CORE_CELLS=new Set();
-  for(let y=3;y<=5;y++)for(let x=3;x<=5;x++)CORE_CELLS.add(y*SIZE+x);
+  const SIZE=10, CORE_CELLS=new Set();
+  for(let y=4;y<=6;y++)for(let x=4;x<=6;x++)CORE_CELLS.add(y*SIZE+x);
   const CLASSES={
     warrior:{name:"Воин",weapon:"Меч",icon:"⚔️",attack:3,cards:[
       {id:"guard",name:"Клятвенный щитоносец",type:"creature",icon:"🛡️",cost:2,hp:5,attack:2,desc:"Защитник воинского ордена. 5 HP, 2 урона."},
@@ -33,7 +33,7 @@
   function unitAt(i){return state.units.find(u=>u.pos===i);}
   function ownsTurn(u){return u&&u.owner===state.active;}
   function playerName(p){return "Игрок "+p;}
-  function addHero(p){const c=CLASSES[state.heroes[p]];state.units.push({id:state.nextUnitId++,owner:p,pos:p===1?67:13,hp:0,attack:c.attack,icon:c.icon,hero:true,moved:false,attacked:false});}
+  function addHero(p){const c=CLASSES[state.heroes[p]];state.units.push({id:state.nextUnitId++,owner:p,pos:p===1?87:12,hp:0,attack:c.attack,icon:c.icon,hero:true,moved:false,attacked:false});}
   function renderBoard(){
     board.innerHTML="";
     for(let i=0;i<SIZE*SIZE;i++){
@@ -89,7 +89,7 @@
     if(state.over)return;const clicked=unitAt(index);
     if(state.selectedCard!==null){
       const card=state.hands[state.active][state.selectedCard];if(!card||card.type!=="creature")return;
-      const row=Math.floor(index/SIZE),validSide=state.active===1?row>=6:row<=2;
+      const row=Math.floor(index/SIZE),validSide=state.active===1?row>=7:row<=2;
       if(isCore(index)||clicked||!validSide){log("Призывать можно на свободные клетки своей половины.");return;}
       if(card.cost>state.mana)return;
       state.units.push({id:state.nextUnitId++,owner:state.active,pos:index,hp:card.hp,attack:card.attack,icon:card.icon,moved:false,attacked:false});
