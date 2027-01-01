@@ -21,6 +21,9 @@
       </div>
     </header>
 
+    <nav class="main-tabs" aria-label="Разделы игры"><button class="main-tab active" data-tab="battle">⚔ Поле боя</button><button class="main-tab" data-tab="library">✧ Библиотека карт <span class="tab-count">2</span></button></nav>
+
+    <section id="battle-view">
     <section class="status-row" aria-label="Состояние матча">
       <div class="player-card player-one">
         <span class="player-dot"></span>
@@ -57,6 +60,16 @@
           <ol id="log" class="log"></ol>
         </section>
       </aside>
+    </section>
+    </section>
+    <section id="library-view" class="library-view hidden">
+      <div class="library-header"><div><p class="eyebrow">АРХИВ СОЗДАНИЙ</p><h2>Библиотека карт</h2><p class="library-subtitle">Существа, рождённые магией и древними силами. Здесь начинается формирование твоей коллекции.</p></div><div class="library-total"><strong>02</strong><span>КАРТЫ В АРХИВЕ</span></div></div>
+      <div class="library-toolbar"><div><span class="toolbar-kicker">КОЛЛЕКЦИЯ</span><strong>Существа</strong></div><span class="toolbar-note">ШАБЛОН КАРТЫ · V.01</span></div>
+      <div class="creature-library">
+        <article class="creature-card sentinel-card"><div class="creature-art art-sentinel"><span class="art-sigil">✧</span><span class="art-figure">♜</span><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-caption">ASTRAL GUARDIAN</span></div><div class="creature-info"><div class="creature-overline"><span>ОБЩАЯ КАРТА</span><span class="rarity"><i></i> НЕОБЫЧНОЕ</span></div><h3>Звёздный страж</h3><p class="creature-lore">Страж древних врат, чья броня выкована из осколков упавших звёзд.</p><div class="creature-stats"><div><span>HP</span><strong>6</strong></div><div><span>АТАКА</span><strong>3</strong></div><div><span>СКОРОСТЬ</span><strong>1</strong></div><div class="cost-stat"><span>СТОИМОСТЬ</span><strong>3 <small>✦</small></strong></div></div><div class="creature-footer"><span>ТИП · СУЩЕСТВО</span><span>№ 001</span></div></div></article>
+        <article class="creature-card wisp-card"><div class="creature-art art-wisp"><span class="art-sigil">✧</span><span class="art-figure">✺</span><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-caption">ETHER WILDLING</span></div><div class="creature-info"><div class="creature-overline"><span>ОБЩАЯ КАРТА</span><span class="rarity rarity-rare"><i></i> РЕДКОЕ</span></div><h3>Астральный зверь</h3><p class="creature-lore">Неуловимый дух межзвёздных троп. Его сияние мерцает быстрее мысли.</p><div class="creature-stats"><div><span>HP</span><strong>3</strong></div><div><span>АТАКА</span><strong>2</strong></div><div><span>СКОРОСТЬ</span><strong>3</strong></div><div class="cost-stat"><span>СТОИМОСТЬ</span><strong>2 <small>✦</small></strong></div></div><div class="creature-footer"><span>ТИП · СУЩЕСТВО</span><span>№ 002</span></div></div></article>
+      </div>
+      <div class="template-note"><span class="note-icon">✧</span><div><strong>Шаблон существа</strong><p>Каждая карта существа использует единый набор характеристик: здоровье, атаку, скорость и стоимость призыва. Скорость пока описана в библиотеке и ещё не влияет на перемещение в матче.</p></div></div>
     </section>
     <footer>Прототип • Локальная игра на одном устройстве • Ходы по очереди</footer>
   </main>
