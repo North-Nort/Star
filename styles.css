@@ -247,3 +247,28 @@ body:has(#battle-view:not(.hidden)) .app{padding-bottom:350px}
  #battle-view .hand .card-art{height:105px!important;flex-basis:105px!important}
  #battle-view .hand .card-icon{font-size:58px!important}
 }
+
+
+/* Creature taxonomy and movement stat hierarchy on collectible cards */
+#battle-view .hand .card-subtype{
+ display:block;min-height:17px;margin:0 2px 3px;padding:4px 5px 3px;
+ border-top:1px solid #c6aa6a66;border-bottom:1px solid #c6aa6a66;
+ color:#f0d99c;background:linear-gradient(90deg,transparent,#b79b5a18,transparent);
+ font-size:7px;line-height:1.2;font-weight:800;letter-spacing:.11em;text-align:center;text-transform:uppercase;
+}
+#battle-view .hand .card-stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px!important;min-height:39px!important}
+#battle-view .hand .mini-stat{min-width:0!important;grid-template-columns:1fr!important;grid-template-rows:13px 13px 8px!important;justify-items:center;align-content:center;padding:2px 2px!important;text-align:center!important;gap:0!important}
+#battle-view .hand .mini-stat>b{grid-row:auto!important;font-size:10px!important;line-height:12px}
+#battle-view .hand .mini-stat>strong{font-size:12px!important;line-height:13px!important}
+#battle-view .hand .mini-stat>small{font-size:5px!important;letter-spacing:.015em!important;line-height:7px!important;white-space:normal!important}
+#battle-view .hand .speed-stat{border-color:#5b9b9b!important;background:linear-gradient(145deg,#193c49,#0c1d2c)!important}
+#battle-view .hand .speed-stat>b,#battle-view .hand .speed-stat>strong{color:#8ce8df!important}
+#battle-view .hand .card-cost{gap:4px!important}
+#battle-view .hand .cost-label{font-size:5px;letter-spacing:.1em;color:#a8dcd7}
+#battle-view .hand .cost-unit{font-size:6px;letter-spacing:.06em;color:#a8dcd7}
+#battle-view .hand .card.spell .card-subtype{color:#d9bdff;border-color:#c5a1ef66;background:linear-gradient(90deg,transparent,#a77bdc18,transparent)}
+#battle-view .hand .card.spell .card-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media(max-width:700px){
+ #battle-view .hand .card-subtype{font-size:6px;min-height:16px}
+ #battle-view .hand .mini-stat>small{font-size:4px!important}
+}
