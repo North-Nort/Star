@@ -24,7 +24,7 @@
     <section class="status-row" aria-label="Состояние матча">
       <div class="player-card player-one">
         <span class="player-dot"></span>
-        <div><strong>Игрок 1</strong><small>Сторона света</small></div>
+        <div><strong>Игрок 1</strong><small id="p1-class">Воин · Меч</small></div>
         <b id="p1-damage">0 урона</b>
       </div>
       <div class="core-status">
@@ -34,7 +34,7 @@
       </div>
       <div class="player-card player-two">
         <b id="p2-damage">0 урона</b>
-        <div><strong>Игрок 2</strong><small>Сторона сумрака</small></div>
+        <div><strong>Игрок 2</strong><small id="p2-class">Маг · Посох</small></div>
         <span class="player-dot"></span>
       </div>
     </section>
@@ -43,7 +43,7 @@
       <aside class="side-panel">
         <div class="panel-heading"><span>ПОЛЕ БОЯ</span><span class="muted">9 × 9</span></div>
         <div id="board" class="board" role="grid" aria-label="Игровое поле 9 на 9"></div>
-        <p class="hint">Выбери своё существо, затем свободную соседнюю клетку для перемещения. Существа могут атаковать Сердце, если стоят рядом с его областью.</p>
+        <p class="hint">Герои стоят на поле с начала матча. Они неуязвимы, но занимают клетку и могут блокировать путь. Выбери героя или существо, чтобы переместить его либо атаковать соседнюю цель или Сердце.</p>
       </aside>
 
       <aside class="right-column">
@@ -60,7 +60,7 @@
     </section>
     <footer>Прототип • Локальная игра на одном устройстве • Ходы по очереди</footer>
   </main>
-  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div id="setup-modal" class="modal" role="dialog" aria-modal="true"><div class="modal-card setup-card"><p class="eyebrow">ВЫБОР ПУТИ</p><h2>Выберите героев</h2><p>Каждый класс начинает матч со своим оружием и набором классовых карт. Общие карты доступны обоим игрокам.</p><div class="class-choices"><label>Игрок 1<select id="class-p1" class="class-select"><option value="warrior">Воин · Меч</option><option value="mage">Маг · Посох</option><option value="ranger">Следопыт · Лук</option></select></label><label>Игрок 2<select id="class-p2" class="class-select"><option value="mage">Маг · Посох</option><option value="warrior">Воин · Меч</option><option value="ranger">Следопыт · Лук</option></select></label></div><button id="start-game" class="button button-primary">Начать матч</button></div></div><div id="modal" class="modal hidden" role="dialog" aria-modal="true">
     <div class="modal-card">
       <p class="eyebrow">МАТЧ ЗАВЕРШЁН</p>
       <h2 id="result-title"></h2>
