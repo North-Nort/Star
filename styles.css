@@ -23,10 +23,10 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .creature-name{margin:7px 0 0;text-align:center;color:#f5e7c2;font-size:18px;font-weight:600;line-height:1.2}
 .corner-stat{position:absolute;z-index:5;display:flex;align-items:center;justify-content:center;width:49px;height:49px;padding:4px;border:1px solid currentColor;background:#111d2d;font-size:8px;font-weight:700;letter-spacing:0}
 .corner-stat strong{font-family:Cinzel,Georgia,serif;font-size:21px;line-height:1;color:#f5eee0;text-shadow:0}
-.mana{top:-9px;left:-9px;color:#e4c879;border-radius:15px 15px 15px 5px;background:linear-gradient(145deg,#49402b,#211f1a);box-shadow:inset 0 0 0 3px #e4c87912}
-.speed{top:-9px;right:-9px;color:#8fcbd0;border-radius:50% 50% 9px 50%;background:linear-gradient(145deg,#29434a,#17272e);box-shadow:inset 0 0 0 3px #8fcbd012}
-.attack{bottom:-9px;left:-9px;color:#e39a78;border-radius:6px 17px 6px 17px;background:linear-gradient(145deg,#503329,#291f1d);box-shadow:inset 0 0 0 3px #e39a7812}
-.health{bottom:-9px;right:-9px;color:#c5a0d0;border-radius:50% 50% 48% 48% / 34% 34% 66% 66%;background:linear-gradient(145deg,#403247,#241f2c);box-shadow:inset 0 0 0 3px #c5a0d012}
+.mana{top:-9px;left:-9px;color:#82b9f4;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:linear-gradient(145deg,#254f7b,#142b49);box-shadow:inset 0 0 0 2px #82b9f433,inset 0 0 14px #4c9be633}
+.speed{top:-9px;right:-9px;color:#f0d16c;clip-path:polygon(50% 0,88% 18%,88% 82%,50% 100%,12% 82%,12% 18%);background:linear-gradient(145deg,#655321,#302711);box-shadow:inset 0 0 0 2px #f0d16c44,inset 0 0 14px #e9bd3b33}
+.attack{bottom:-9px;left:-9px;color:#aeb4bd;clip-path:polygon(18% 0,82% 0,100% 18%,100% 82%,82% 100%,18% 100%,0 82%,0 18%);background:linear-gradient(145deg,#30343b,#101216);box-shadow:inset 0 0 0 2px #aeb4bd44,inset 0 0 14px #00000088}
+.health{bottom:-9px;right:-9px;color:#f08b91;border-radius:50% 50% 48% 48% / 34% 34% 66% 66%;background:linear-gradient(145deg,#873d49,#3c1b27);box-shadow:inset 0 0 0 2px #f08b9144,inset 0 0 14px #d83f5033}
 .prototype-caption{max-width:330px}
 .caption-mark{color:var(--gold);font-size:26px}
 .prototype-caption h3{margin:10px 0 12px;font-size:23px;font-weight:500}
