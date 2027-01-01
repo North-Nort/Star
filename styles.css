@@ -64,3 +64,97 @@ button{font:inherit;cursor:pointer}.app{max-width:1440px;margin:auto;padding:28p
     padding: 9px;
   }
 }
+
+
+/* Elaborate portrait collectible-card treatment */
+#battle-view:not(.hidden) .hand-dock{
+  max-height:330px;
+  padding:13px 20px 17px;
+  border:1px solid #8e784b;
+  background:
+    radial-gradient(ellipse at 50% -40%,#52608088,transparent 65%),
+    linear-gradient(160deg,#1b2942f5,#0b1426f7 72%);
+}
+#battle-view:not(.hidden) .hand{gap:15px;align-items:flex-end;padding:8px 4px 5px}
+#battle-view:not(.hidden) .hand .card{
+  position:relative;isolation:isolate;overflow:hidden;
+  width:184px;min-width:184px;max-width:184px;height:270px;min-height:270px;flex:0 0 184px;
+  display:flex;flex-direction:column;align-items:stretch;gap:0;
+  padding:10px 11px 9px;border-radius:13px;
+  color:#f7f0dc;text-align:center;
+  border:1px solid #c5a96c;
+  background:
+    linear-gradient(145deg,#34445d 0%,#1b2b42 28%,#101a2d 72%,#26364d 100%);
+  box-shadow:inset 0 0 0 3px #111a2b,inset 0 0 0 4px #a88b5366,0 8px 20px #0008;
+  transition:transform .18s ease,filter .18s ease,box-shadow .18s ease;
+}
+#battle-view:not(.hidden) .hand .card::before{
+  content:"";position:absolute;inset:7px;z-index:-1;pointer-events:none;
+  border:1px solid #d6bd8066;border-radius:8px;
+  background:linear-gradient(180deg,#ffffff08,transparent 35%,#00000012);
+}
+#battle-view:not(.hidden) .hand .card::after{
+  content:"✦";position:absolute;top:3px;left:50%;transform:translateX(-50%);
+  color:#e7ce8c;font-size:10px;text-shadow:0 0 9px #f4dca6;z-index:2;
+}
+#battle-view:not(.hidden) .hand .card:hover{transform:translateY(-9px);filter:brightness(1.12);border-color:#ffe2a0;box-shadow:inset 0 0 0 3px #111a2b,inset 0 0 0 4px #e9c879,0 16px 30px #000a,0 0 22px #e8c87935}
+#battle-view:not(.hidden) .hand .card.selected{transform:translateY(-13px);border:2px solid #ffe4a0;padding:9px 10px;box-shadow:inset 0 0 0 3px #111a2b,0 0 0 2px #e8c87988,0 16px 35px #000b,0 0 24px #e8c87955}
+#battle-view:not(.hidden) .hand .card:disabled{opacity:.62;filter:saturate(.65)}
+#battle-view:not(.hidden) .hand .card-topline{display:flex;justify-content:space-between;align-items:center;gap:4px;height:16px;color:#c5b68f;font-size:6px;letter-spacing:.13em;font-weight:800;white-space:nowrap}
+#battle-view:not(.hidden) .hand .card-rarity{color:#e5cb8b}
+#battle-view:not(.hidden) .hand .card-art{
+  position:relative;display:grid;place-items:center;height:112px;flex:0 0 112px;margin:7px 0 5px;overflow:hidden;
+  border:1px solid #bba16c;border-radius:7px;
+  background:radial-gradient(circle at 50% 45%,#75839a 0%,#354660 36%,#17253a 78%);
+  box-shadow:inset 0 0 25px #050b18a8,0 2px 6px #0006;
+}
+#battle-view:not(.hidden) .hand .card-art::before{content:"";position:absolute;inset:5px;border:1px solid #e6d39a55;pointer-events:none}
+#battle-view:not(.hidden) .hand .card-art-halo{position:absolute;width:92px;height:92px;border-radius:50%;border:1px solid #e6d39a55;box-shadow:0 0 22px #9dc8dc38,inset 0 0 20px #c5d5e522}
+#battle-view:not(.hidden) .hand .card-art-sigil{position:absolute;top:5px;left:8px;color:#f4dda1;font-size:12px;text-shadow:0 0 10px currentColor}
+#battle-view:not(.hidden) .hand .card-icon{position:relative;z-index:1;font-size:57px;line-height:1;margin:0;filter:drop-shadow(0 5px 7px #000b) drop-shadow(0 0 10px #d9c58b77)}
+#battle-view:not(.hidden) .hand .card-art-caption{position:absolute;bottom:5px;font-size:5px;letter-spacing:.22em;color:#e0d5b5b8}
+#battle-view:not(.hidden) .hand .card-type{font-size:7px;letter-spacing:.2em;color:#e8cc88;margin:0 0 4px}
+#battle-view:not(.hidden) .hand .card-name{font:600 14px Cinzel,Georgia,serif;line-height:1.2;color:#fff3d4;text-shadow:0 2px 5px #000;text-align:center;min-height:33px;display:grid;place-items:center}
+#battle-view:not(.hidden) .hand .card-desc{font-size:8px;line-height:1.45;color:#c3cce0;text-align:center;min-height:27px;margin:3px 1px 0}
+#battle-view:not(.hidden) .hand .card-divider{display:flex;align-items:center;gap:6px;margin:5px 2px 4px;color:#d9bd7a}
+#battle-view:not(.hidden) .hand .card-divider i{height:1px;flex:1;background:linear-gradient(90deg,transparent,#b99c62)}
+#battle-view:not(.hidden) .hand .card-divider i:last-child{transform:scaleX(-1)}
+#battle-view:not(.hidden) .hand .card-divider b{font-size:9px;font-weight:400}
+#battle-view:not(.hidden) .hand .card-stats{display:flex;justify-content:center;gap:8px;min-height:34px}
+#battle-view:not(.hidden) .hand .mini-stat{display:grid;grid-template-columns:16px auto;grid-template-rows:17px 9px;align-items:center;column-gap:3px;min-width:58px;padding:2px 6px;border:1px solid #68718a88;border-radius:5px;background:#0b1426a8;text-align:left}
+#battle-view:not(.hidden) .hand .mini-stat>b{grid-row:1/3;font-size:14px;color:#e7c879;text-align:center}
+#battle-view:not(.hidden) .hand .mini-stat>strong{font:600 13px Cinzel,serif;color:#fff0c7;line-height:1}
+#battle-view:not(.hidden) .hand .mini-stat>small{font-size:5px;letter-spacing:.08em;color:#aab8cf;white-space:nowrap}
+#battle-view:not(.hidden) .hand .card-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:5px;border-top:1px solid #a68e5a66}
+#battle-view:not(.hidden) .hand .card-number{font-size:5px;letter-spacing:.13em;color:#8796ae}
+#battle-view:not(.hidden) .hand .card-cost{display:flex;align-items:center;gap:5px;margin:0;padding:2px 8px;border:1px solid #65d9d288;border-radius:20px;background:linear-gradient(135deg,#164b53,#102d3a);color:#9df5e8;font-size:8px;font-weight:800}
+#battle-view:not(.hidden) .hand .cost-gem{font-size:12px;color:#8ef7e8;text-shadow:0 0 8px #61e6d9}
+#battle-view:not(.hidden) .hand .cost-value{font:700 15px Cinzel,serif}
+#battle-view:not(.hidden) .hand .card.spell{border-color:#a88bd5;background:linear-gradient(145deg,#45365e,#261f43 45%,#14162d)}
+#battle-view:not(.hidden) .hand .card.spell::before{border-color:#c3a2f077}
+#battle-view:not(.hidden) .hand .card.spell .card-art{border-color:#b99ce4;background:radial-gradient(circle at 50% 45%,#9274b7 0%,#493969 42%,#1c1c38 80%)}
+#battle-view:not(.hidden) .hand .card.spell .card-art-halo{border-color:#d6b7ff88;box-shadow:0 0 25px #b18bff66,inset 0 0 20px #d7baff33}
+#battle-view:not(.hidden) .hand .card.spell .card-art-sigil,#battle-view:not(.hidden) .hand .card.spell .card-type{color:#d9b8ff}
+#battle-view:not(.hidden) .hand .card.spell .card-name{color:#f3e5ff}
+#battle-view:not(.hidden) .hand .card.spell .mini-stat>b{color:#c9a8ff}
+#battle-view:not(.hidden) .hand .card.spell .card-cost{border-color:#b58bea88;background:linear-gradient(135deg,#49316c,#261e48);color:#e2c6ff}
+#battle-view:not(.hidden) .hand .card.spell .cost-gem{color:#d5aaff}
+#battle-view:not(.hidden) .hand .card-frame-corner{position:absolute;width:12px;height:12px;border-color:#e4c47d;border-style:solid;z-index:3;opacity:.9}
+#battle-view:not(.hidden) .hand .corner-tl{top:5px;left:5px;border-width:1px 0 0 1px}
+#battle-view:not(.hidden) .hand .corner-tr{top:5px;right:5px;border-width:1px 1px 0 0}
+#battle-view:not(.hidden) .hand .corner-bl{bottom:5px;left:5px;border-width:0 0 1px 1px}
+#battle-view:not(.hidden) .hand .corner-br{bottom:5px;right:5px;border-width:0 1px 1px 0}
+#battle-view:not(.hidden) .hand-dock-heading .panel-heading{font-size:10px}
+#battle-view:not(.hidden) .hand-help{font-size:9px}
+body:has(#battle-view:not(.hidden)) .app{padding-bottom:350px}
+@media(max-width:700px){
+ body:has(#battle-view:not(.hidden)) .app{padding-bottom:300px}
+ #battle-view:not(.hidden) .hand-dock{max-height:290px;padding:9px}
+ #battle-view:not(.hidden) .hand{gap:9px}
+ #battle-view:not(.hidden) .hand .card{width:160px;min-width:160px;max-width:160px;height:245px;min-height:245px;flex-basis:160px;padding:8px}
+ #battle-view:not(.hidden) .hand .card-art{height:94px;flex-basis:94px;margin:5px 0}
+ #battle-view:not(.hidden) .hand .card-icon{font-size:48px}
+ #battle-view:not(.hidden) .hand .card-name{font-size:12px;min-height:28px}
+ #battle-view:not(.hidden) .hand .card-desc{font-size:7px;min-height:23px}
+ #battle-view:not(.hidden) .hand .mini-stat{min-width:53px}
+}
