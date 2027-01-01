@@ -3,23 +3,23 @@
   const CLASSES={
     warrior:{name:"Воин",weapon:"Меч",icon:"⚔️",attack:3,cards:[
       {id:"guard",name:"Клятвенный щитоносец",type:"creature",creatureType:"Зверь",icon:"🛡️",cost:2,speed:1,hp:5,attack:2,desc:"Защитник воинского ордена. 5 HP, 2 урона."},
-      {id:"cleave",name:"Рассекающий удар",type:"spell",icon:"🗡️",cost:2,damage:4,desc:"Классовая техника: 4 урона Сердцу."}
+      {id:"cleave",name:"Рассекающий удар",type:"spell",icon:"🗡️",cost:2,damage:4,range:"Всё поле",desc:"Классовая техника: 4 урона Сердцу."}
     ]},
     mage:{name:"Маг",weapon:"Посох",icon:"🪄",attack:2,cards:[
       {id:"familiar",name:"Астральный фамильяр",type:"creature",creatureType:"Элементаль",icon:"🔮",cost:2,speed:1,hp:3,attack:2,desc:"Магический спутник. 3 HP, 2 урона."},
-      {id:"starbolt",name:"Звёздный разряд",type:"spell",icon:"🌠",cost:2,damage:5,desc:"Классовое заклинание: 5 урона Сердцу."}
+      {id:"starbolt",name:"Звёздный разряд",type:"spell",icon:"🌠",cost:2,damage:5,range:"Всё поле",desc:"Классовое заклинание: 5 урона Сердцу."}
     ]},
     ranger:{name:"Следопыт",weapon:"Лук",icon:"🏹",attack:2,cards:[
       {id:"hawk",name:"Дух-хранитель",type:"creature",creatureType:"Зверь",icon:"🦅",cost:2,speed:1,hp:3,attack:2,desc:"Верный спутник. 3 HP, 2 урона."},
-      {id:"arrow",name:"Стрела рассвета",type:"spell",icon:"✨",cost:1,damage:4,desc:"Классовый выстрел: 4 урона Сердцу."}
+      {id:"arrow",name:"Стрела рассвета",type:"spell",icon:"✨",cost:1,damage:4,range:"Всё поле",desc:"Классовый выстрел: 4 урона Сердцу."}
     ]}
   };
   const COMMON=[
     {id:"sentinel",name:"Звёздный страж",type:"creature",creatureType:"Элементаль",icon:"🛡️",cost:2,speed:1,hp:4,attack:2,desc:"Крепкий защитник. 4 HP, 2 урона."},
     {id:"wisp",name:"Эфирный огонёк",type:"creature",creatureType:"Элементаль",icon:"🧚",cost:1,speed:1,hp:2,attack:1,desc:"Быстрый дух. 2 HP, 1 урон."},
     {id:"golem",name:"Рунный голем",type:"creature",creatureType:"Элементаль",icon:"🗿",cost:3,speed:1,hp:6,attack:3,desc:"Тяжёлый боец. 6 HP, 3 урона."},
-    {id:"comet",name:"Падающая звезда",type:"spell",icon:"☄️",cost:2,damage:5,desc:"Общее заклинание: 5 урона Сердцу."},
-    {id:"arc",name:"Дуга мироздания",type:"spell",icon:"⚡",cost:1,damage:3,desc:"Общее заклинание: 3 урона Сердцу."}
+    {id:"comet",name:"Падающая звезда",type:"spell",icon:"☄️",cost:2,damage:5,range:"Всё поле",desc:"Общее заклинание: 5 урона Сердцу."},
+    {id:"arc",name:"Дуга мироздания",type:"spell",icon:"⚡",cost:1,damage:3,range:"Всё поле",desc:"Общее заклинание: 3 урона Сердцу."}
   ];
   const state={coreHp:45,active:1,mana:3,damage:{1:0,2:0},units:[],selectedCard:null,selectedUnit:null,nextUnitId:1,hands:{1:[],2:[]},decks:{1:[],2:[]},heroes:{1:"warrior",2:"mage"},over:false,round:1};
   const $=id=>document.getElementById(id),board=$("board"),hand=$("hand");
@@ -83,7 +83,7 @@
       }else{
         b.classList.add("spell");
         b.querySelector(".card-subtype").textContent="";
-        b.querySelector(".card-stats").innerHTML='<span class="spell-value"><small>ДАЛЬНОСТЬ</small><b>'+(card.range||"Всё поле")+'</b></span><span class="spell-value spell-cost"><small>МАНА</small><b>✦ '+card.cost+'</b></span>';
+        b.querySelector(".card-stats").innerHTML='<span class="spell-value spell-range">⌖ <b>'+(card.range||"Всё поле")+'</b></span><span class="spell-value spell-cost">✦ <b>'+card.cost+'</b></span>';
       }
       b.disabled=card.cost>state.mana||state.over;
       b.addEventListener("click",()=>{if(b.disabled)return;state.selectedUnit=null;if(card.type==="spell"){castSpell(index);return;}state.selectedCard=state.selectedCard===index?null:index;render();});hand.append(b);
