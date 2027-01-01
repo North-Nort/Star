@@ -3,22 +3,22 @@
   for(let y=4;y<=6;y++)for(let x=4;x<=6;x++)CORE_CELLS.add(y*SIZE+x);
   const CLASSES={
     warrior:{name:"Воин",weapon:"Меч",icon:"⚔️",attack:3,cards:[
-      {id:"guard",name:"Клятвенный щитоносец",type:"creature",icon:"🛡️",cost:2,hp:5,attack:2,desc:"Защитник воинского ордена. 5 HP, 2 урона."},
+      {id:"guard",name:"Клятвенный щитоносец",type:"creature",creatureType:"Защитник",icon:"🛡️",cost:2,speed:1,hp:5,attack:2,desc:"Защитник воинского ордена. 5 HP, 2 урона."},
       {id:"cleave",name:"Рассекающий удар",type:"spell",icon:"🗡️",cost:2,damage:4,desc:"Классовая техника: 4 урона Сердцу."}
     ]},
     mage:{name:"Маг",weapon:"Посох",icon:"🪄",attack:2,cards:[
-      {id:"familiar",name:"Астральный фамильяр",type:"creature",icon:"🔮",cost:2,hp:3,attack:2,desc:"Магический спутник. 3 HP, 2 урона."},
+      {id:"familiar",name:"Астральный фамильяр",type:"creature",creatureType:"Магический спутник",icon:"🔮",cost:2,speed:1,hp:3,attack:2,desc:"Магический спутник. 3 HP, 2 урона."},
       {id:"starbolt",name:"Звёздный разряд",type:"spell",icon:"🌠",cost:2,damage:5,desc:"Классовое заклинание: 5 урона Сердцу."}
     ]},
     ranger:{name:"Следопыт",weapon:"Лук",icon:"🏹",attack:2,cards:[
-      {id:"hawk",name:"Дух-хранитель",type:"creature",icon:"🦅",cost:2,hp:3,attack:2,desc:"Верный спутник. 3 HP, 2 урона."},
+      {id:"hawk",name:"Дух-хранитель",type:"creature",creatureType:"Дух-зверь",icon:"🦅",cost:2,speed:1,hp:3,attack:2,desc:"Верный спутник. 3 HP, 2 урона."},
       {id:"arrow",name:"Стрела рассвета",type:"spell",icon:"✨",cost:1,damage:4,desc:"Классовый выстрел: 4 урона Сердцу."}
     ]}
   };
   const COMMON=[
-    {id:"sentinel",name:"Звёздный страж",type:"creature",icon:"🛡️",cost:2,hp:4,attack:2,desc:"Крепкий защитник. 4 HP, 2 урона."},
-    {id:"wisp",name:"Эфирный огонёк",type:"creature",icon:"🧚",cost:1,hp:2,attack:1,desc:"Быстрый дух. 2 HP, 1 урон."},
-    {id:"golem",name:"Рунный голем",type:"creature",icon:"🗿",cost:3,hp:6,attack:3,desc:"Тяжёлый боец. 6 HP, 3 урона."},
+    {id:"sentinel",name:"Звёздный страж",type:"creature",creatureType:"Страж",icon:"🛡️",cost:2,speed:1,hp:4,attack:2,desc:"Крепкий защитник. 4 HP, 2 урона."},
+    {id:"wisp",name:"Эфирный огонёк",type:"creature",creatureType:"Дух",icon:"🧚",cost:1,speed:1,hp:2,attack:1,desc:"Быстрый дух. 2 HP, 1 урон."},
+    {id:"golem",name:"Рунный голем",type:"creature",creatureType:"Голем",icon:"🗿",cost:3,speed:1,hp:6,attack:3,desc:"Тяжёлый боец. 6 HP, 3 урона."},
     {id:"comet",name:"Падающая звезда",type:"spell",icon:"☄️",cost:2,damage:5,desc:"Общее заклинание: 5 урона Сердцу."},
     {id:"arc",name:"Дуга мироздания",type:"spell",icon:"⚡",cost:1,damage:3,desc:"Общее заклинание: 3 урона Сердцу."}
   ];
@@ -31,6 +31,18 @@
   function isCore(i){return CORE_CELLS.has(i);}
   function neighbors(i){const x=i%SIZE,y=Math.floor(i/SIZE);return [[x+1,y],[x-1,y],[x,y+1],[x,y-1]].filter(([a,b])=>a>=0&&a<SIZE&&b>=0&&b<SIZE).map(([a,b])=>b*SIZE+a);}
   function unitAt(i){return state.units.find(u=>u.pos===i);}
+  function reachableCells(start,range){
+    const distance=new Map([[start,0]]),queue=[start];
+    while(queue.length){
+      const current=queue.shift(),steps=distance.get(current);
+      if(steps>=range)continue;
+      for(const next of neighbors(current)){
+        if(distance.has(next)||isCore(next)||unitAt(next))continue;
+        distance.set(next,steps+1);queue.push(next);
+      }
+    }
+    return [...distance.entries()].filter(([pos,steps])=>pos!==start&&steps<=range).map(([pos])=>pos);
+  }
   function ownsTurn(u){return u&&u.owner===state.active;}
   function playerName(p){return "Игрок "+p;}
   function addHero(p){const c=CLASSES[state.heroes[p]];state.units.push({id:state.nextUnitId++,owner:p,pos:p===1?87:12,hp:0,attack:c.attack,icon:c.icon,hero:true,moved:false,attacked:false});}
@@ -50,7 +62,7 @@
         else{const hp=document.createElement("span");hp.className="hp";hp.textContent=unit.hp;cell.append(hp);}
       }else if(state.selectedUnit!==null){
         const selected=unitAt(state.selectedUnit);
-        if(selected&&ownsTurn(selected)&&neighbors(state.selectedUnit).includes(i)&&!isCore(i))cell.classList.add("move-target");
+        if(selected&&ownsTurn(selected)&&reachableCells(state.selectedUnit,selected.hero?1:(selected.speed||1)).includes(i))cell.classList.add("move-target");
       }
       cell.dataset.row=Math.floor(i/SIZE)+1;cell.dataset.column=(i%SIZE)+1;
       cell.addEventListener("click",()=>onCellClick(i));board.append(cell);
@@ -60,7 +72,7 @@
     hand.innerHTML="";
     state.hands[state.active].forEach((card,index)=>{
       const b=document.createElement("button");b.type="button";b.className="card "+(card.type==="spell"?"spell ":"creature ")+(state.selectedCard===index?"selected":"");
-      b.innerHTML='<span class="card-frame-corner corner-tl"></span><span class="card-frame-corner corner-tr"></span><span class="card-frame-corner corner-bl"></span><span class="card-frame-corner corner-br"></span><span class="card-topline"><span class="card-series">ХРОНИКИ МИРОЗДАНИЯ</span><span class="card-rarity"></span></span><span class="card-art"><span class="card-art-halo"></span><span class="card-art-sigil"></span><span class="card-icon"></span><span class="card-art-caption"></span></span><span class="card-type"></span><span class="card-name"></span><span class="card-desc"></span><span class="card-divider"><i></i><b>✧</b><i></i></span><span class="card-stats"></span><span class="card-bottom"><span class="card-number"></span><span class="card-cost"><span class="cost-gem">✦</span><span class="cost-value"></span></span></span>';
+      b.innerHTML='<span class="card-frame-corner corner-tl"></span><span class="card-frame-corner corner-tr"></span><span class="card-frame-corner corner-bl"></span><span class="card-frame-corner corner-br"></span><span class="card-topline"><span class="card-series">ХРОНИКИ МИРОЗДАНИЯ</span><span class="card-rarity"></span></span><span class="card-art"><span class="card-art-halo"></span><span class="card-art-sigil"></span><span class="card-icon"></span><span class="card-art-caption"></span></span><span class="card-type"></span><span class="card-subtype"></span><span class="card-name"></span><span class="card-desc"></span><span class="card-divider"><i></i><b>✧</b><i></i></span><span class="card-stats"></span><span class="card-bottom"><span class="card-number"></span><span class="card-cost"><span class="cost-label">СТОИМОСТЬ</span><span class="cost-gem">✦</span><span class="cost-value"></span><span class="cost-unit">МАНЫ</span></span></span>';
       const common=["sentinel","wisp","golem","comet","arc"].includes(card.id);
       b.querySelector(".card-rarity").textContent=common?"ОБЩАЯ":"КЛАССОВАЯ";
       b.querySelector(".card-icon").textContent=card.icon;
@@ -68,12 +80,13 @@
       b.querySelector(".card-art-caption").textContent=card.type==="spell"?"ARCANA · SPELLCRAFT":"BESTIARY · SUMMONED";
       b.querySelector(".card-name").textContent=card.name;
       b.querySelector(".card-type").textContent=card.type==="spell"?"✦ ЗАКЛИНАНИЕ ✦":"✦ СУЩЕСТВО ✦";
+      b.querySelector(".card-subtype").textContent=card.type==="creature"?"ТИП СУЩЕСТВА · "+(card.creatureType||"Не определён"):"АРКАНА · МАГИЧЕСКИЙ ЭФФЕКТ";
       b.querySelector(".card-desc").textContent=card.desc;
       b.querySelector(".card-number").textContent="КОД · "+card.id.toUpperCase();
       b.querySelector(".cost-value").textContent=card.cost;
       const stats=b.querySelector(".card-stats");
       if(card.type==="creature"){
-        stats.innerHTML='<span class="mini-stat"><b>♥</b><strong>'+card.hp+'</strong><small>ЗДОРОВЬЕ</small></span><span class="mini-stat"><b>⚔</b><strong>'+card.attack+'</strong><small>АТАКА</small></span>';
+        stats.innerHTML='<span class="mini-stat"><b>♥</b><strong>'+card.hp+'</strong><small>ЗДОРОВЬЕ</small></span><span class="mini-stat"><b>⚔</b><strong>'+card.attack+'</strong><small>АТАКА</small></span><span class="mini-stat speed-stat"><b>➤</b><strong>'+(card.speed??1)+'</strong><small>СКОРОСТЬ · КЛЕТ/ХОД</small></span>';
       }else{
         stats.innerHTML='<span class="mini-stat spell-stat"><b>✧</b><strong>'+card.damage+'</strong><small>УРОН</small></span><span class="mini-stat spell-stat"><b>◎</b><strong>ЦЕЛЬ</strong><small>СЕРДЦЕ</small></span>';
       }
@@ -108,7 +121,7 @@
       const row=Math.floor(index/SIZE),validSide=state.active===1?row>=7:row<=2;
       if(isCore(index)||clicked||!validSide){log("Призывать можно на свободные клетки своей половины.");return;}
       if(card.cost>state.mana)return;
-      state.units.push({id:state.nextUnitId++,owner:state.active,pos:index,hp:card.hp,attack:card.attack,icon:card.icon,moved:false,attacked:false});
+      state.units.push({id:state.nextUnitId++,owner:state.active,pos:index,hp:card.hp,attack:card.attack,icon:card.icon,speed:card.speed||1,moved:false,attacked:false});
       state.mana-=card.cost;log(playerName(state.active)+" призывает: "+card.name+".");
       state.hands[state.active].splice(state.selectedCard,1);state.selectedCard=null;render();return;
     }
@@ -124,7 +137,7 @@
         if(isCore(index)&&neighbors(unit.pos).includes(index)&&!unit.attacked){
           unit.attacked=true;addDamage(unit.attack);state.selectedUnit=null;render();return;
         }
-        if(!clicked&&!isCore(index)&&neighbors(unit.pos).includes(index)&&!unit.moved){
+        if(!clicked&&!isCore(index)&&reachableCells(unit.pos,unit.hero?1:(unit.speed||1)).includes(index)&&!unit.moved){
           unit.pos=index;unit.moved=true;state.selectedUnit=null;log((unit.hero?"Герой ":"Существо ")+playerName(state.active)+" перемещается.");render();return;
         }
       }
