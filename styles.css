@@ -1887,3 +1887,179 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .design-option h3{white-space:normal;min-height:31px;height:auto;line-height:1.35}
 @media(max-width:1100px){.design-gallery{grid-template-columns:repeat(6,minmax(155px,1fr));overflow-x:auto;padding-bottom:14px}}
 @media(max-width:620px){.design-gallery{grid-template-columns:repeat(6,minmax(155px,1fr));overflow-x:auto}}
+
+
+/* Серия 61–66: шесть конструкций пергаментной карты.
+   Тип существа стоит рядом с жетоном стоимости; без боковых тире.
+   Название всегда горизонтальное и занимает собственную нижнюю плашку. */
+.theme-idea-31,.theme-idea-32,.theme-idea-33,.theme-idea-34,.theme-idea-35,.theme-idea-36{
+  color:#e9ddc4;
+}
+.theme-idea-31>*:not(.corner-stat),
+.theme-idea-32>*:not(.corner-stat),
+.theme-idea-33>*:not(.corner-stat),
+.theme-idea-34>*:not(.corner-stat),
+.theme-idea-35>*:not(.corner-stat),
+.theme-idea-36>*:not(.corner-stat){position:relative;z-index:1}
+.theme-idea-31 .creature-kind-panel,.theme-idea-32 .creature-kind-panel,
+.theme-idea-33 .creature-kind-panel,.theme-idea-34 .creature-kind-panel,
+.theme-idea-35 .creature-kind-panel,.theme-idea-36 .creature-kind-panel{
+  position:absolute;z-index:4;top:12px;left:48px;right:auto;
+  width:max-content;max-width:calc(100% - 65px);height:25px;margin:0;padding:0 9px;
+  display:flex;align-items:center;justify-content:flex-start;
+  border:0;border-radius:3px;background:transparent;box-shadow:none;
+}
+.theme-idea-31 .kind-rule,.theme-idea-32 .kind-rule,.theme-idea-33 .kind-rule,
+.theme-idea-34 .kind-rule,.theme-idea-35 .kind-rule,.theme-idea-36 .kind-rule{display:none}
+.theme-idea-31 .creature-kind,.theme-idea-32 .creature-kind,.theme-idea-33 .creature-kind,
+.theme-idea-34 .creature-kind,.theme-idea-35 .creature-kind,.theme-idea-36 .creature-kind{
+  font:700 10px "Alegreya SC",Georgia,serif;letter-spacing:.13em;white-space:nowrap;
+}
+.theme-idea-31 .creature-name,.theme-idea-32 .creature-name,.theme-idea-33 .creature-name,
+.theme-idea-34 .creature-name,.theme-idea-35 .creature-name,.theme-idea-36 .creature-name{
+  writing-mode:horizontal-tb;transform:none;text-align:center;white-space:normal;
+}
+.theme-idea-31 .art-frame,.theme-idea-32 .art-frame,.theme-idea-33 .art-frame,
+.theme-idea-34 .art-frame,.theme-idea-35 .art-frame,.theme-idea-36 .art-frame{
+  grid-row:2;height:auto;min-height:0;
+}
+.theme-idea-31 .creature-name-panel,.theme-idea-32 .creature-name-panel,
+.theme-idea-33 .creature-name-panel,.theme-idea-34 .creature-name-panel,
+.theme-idea-35 .creature-name-panel,.theme-idea-36 .creature-name-panel{grid-row:3;min-height:0}
+.theme-idea-31 .effect-panel,.theme-idea-32 .effect-panel,.theme-idea-33 .effect-panel,
+.theme-idea-34 .effect-panel,.theme-idea-35 .effect-panel,.theme-idea-36 .effect-panel{grid-row:4;min-height:0}
+.theme-idea-31 .corner-stat strong,.theme-idea-32 .corner-stat strong,
+.theme-idea-33 .corner-stat strong,.theme-idea-34 .corner-stat strong,
+.theme-idea-35 .corner-stat strong,.theme-idea-36 .corner-stat strong{font-family:"Cinzel",Georgia,serif}
+
+/* 61 — Палимпсест: тёмная основа, толстый пергаментный кант и тонкая внутренняя рамка */
+.theme-idea-31{
+  display:grid;grid-template-rows:26px 190px 44px minmax(0,1fr);gap:8px;
+  padding:18px 17px 16px;border:1px solid #6f4f32;border-radius:8px;
+  background-color:#33251b;
+  background-image:
+    radial-gradient(ellipse at 12% 18%,#e9d4a51c,transparent 28%),
+    radial-gradient(ellipse at 88% 82%,#0b080522,transparent 32%),
+    repeating-linear-gradient(24deg,#f3e3c00a 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(116deg,#120b061c 0 2px,transparent 2px 8px),
+    linear-gradient(145deg,#59432e,#35261c 48%,#17110d);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 3px #1a120d,inset 0 0 0 6px #b58b5d,inset 0 0 0 9px #302116,inset 0 0 0 11px #d5bd8c55,inset 0 -5px 14px #000b;
+}
+.theme-idea-31:before{content:"";position:absolute;inset:15px;border:1px solid #e0c99a88;border-radius:3px;z-index:0;pointer-events:none}
+.theme-idea-31:after{content:"";position:absolute;inset:21px;border:1px solid #120d08aa;border-radius:1px;z-index:0;pointer-events:none;box-shadow:inset 0 0 18px #09060455}
+.theme-idea-31 .creature-kind{color:#e4c995;text-shadow:0 1px 4px #160e08}
+.theme-idea-31 .art-frame{margin:0 2px;border:5px solid #2a1c12;border-radius:3px;background:radial-gradient(circle at 50% 40%,#9c7951,#4c3827 65%,#21170f);box-shadow:inset 0 0 0 2px #c4a16d,inset 0 0 32px #160d08,0 3px 7px #0009}
+.theme-idea-31 .art-frame:before{content:"";position:absolute;inset:5px;border:1px solid #e1c99a99;pointer-events:none;z-index:3}
+.theme-idea-31 .creature-name-panel{margin:0 8px;border:1px solid #c1a477;border-radius:2px;background:linear-gradient(180deg,#d9c49b,#a98c60);box-shadow:inset 0 0 0 3px #4c3827,inset 0 0 0 4px #f0dfbb,0 3px 6px #0008}
+.theme-idea-31 .creature-name{color:#302116;font:700 20px "Cormorant Garamond",serif}
+.theme-idea-31 .effect-panel{margin:0 3px;padding:11px 13px;border:1px solid #9c8058;border-radius:2px;background:repeating-linear-gradient(0deg,transparent 0 22px,#65503922 22px 23px),linear-gradient(145deg,#d6c39e,#b69c70);box-shadow:inset 0 0 0 3px #3a291c,inset 0 0 0 4px #e5d4b0,inset 0 0 16px #59432c44}
+.theme-idea-31 .effect-panel p{margin:0;color:#3e2e20;font:500 12px/1.6 "Spectral",serif}
+
+/* 62 — Кожаный кодекс: тиснёная тёмная кожа с накладными пергаментными уголками */
+.theme-idea-32{
+  display:grid;grid-template-rows:26px 198px 43px minmax(0,1fr);gap:8px;
+  padding:18px 18px 16px;border:2px solid #765039;border-radius:12px;
+  background-color:#39251c;
+  background-image:
+    radial-gradient(ellipse at 22% 18%,#d8ae7920,transparent 32%),
+    repeating-radial-gradient(ellipse at 30% 40%,#f0d2a008 0 1px,#130b0710 2px 4px,transparent 5px 9px),
+    repeating-linear-gradient(37deg,#00000022 0 2px,transparent 2px 7px),
+    linear-gradient(145deg,#553526,#38241b 55%,#1e1410);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 3px #21130d,inset 0 0 0 5px #a8784f,inset 0 0 0 8px #2b1b14,inset 0 0 0 9px #d2ad7b55;
+}
+.theme-idea-32:before{content:"";position:absolute;inset:12px;border:1px solid #c69b6b88;border-radius:7px;z-index:0;pointer-events:none}
+.theme-idea-32:after{content:"";position:absolute;inset:18px;border:1px dashed #d4b48755;border-radius:4px;z-index:0;pointer-events:none}
+.theme-idea-32 .creature-kind{color:#e2c29a;font:700 10px "Alegreya SC",serif}
+.theme-idea-32 .art-frame{border:6px ridge #8e6545;border-radius:7px;background:radial-gradient(circle at 50% 45%,#b18b5d,#59412e 60%,#21170f);box-shadow:inset 0 0 0 2px #21140e,inset 0 0 28px #100905}
+.theme-idea-32 .creature-name-panel{margin:0 5px;border:1px solid #8e6545;border-radius:4px;background:linear-gradient(180deg,#e1cba5,#b99a6c);box-shadow:inset 0 0 0 2px #f4e3c2,0 3px 5px #0008}
+.theme-idea-32 .creature-name{color:#3a281b;font:700 20px "Alegreya",serif}
+.theme-idea-32 .effect-panel{padding:10px 13px;margin:0 2px;border:1px solid #a17d55;border-radius:4px;background:repeating-linear-gradient(90deg,#6e523414 0 1px,transparent 1px 7px),linear-gradient(145deg,#d7c19a,#b49a70);box-shadow:inset 0 0 0 2px #684a30,inset 0 0 0 3px #ead9b8}
+.theme-idea-32 .effect-panel p{margin:0;color:#44301f;font:500 12px/1.6 "Spectral",serif}
+
+/* 63 — Филигрань: тёплый лист в сложной рамке с резными угловыми полями */
+.theme-idea-33{
+  display:grid;grid-template-rows:26px 184px 45px minmax(0,1fr);gap:8px;
+  padding:19px 18px 16px;border:1px solid #8b6a43;border-radius:5px;
+  background-color:#b99a6a;
+  background-image:
+    radial-gradient(ellipse at 50% 50%,#f1dfbd55,transparent 60%),
+    repeating-linear-gradient(0deg,#63482a12 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(90deg,#fff1d522 0 1px,transparent 1px 8px),
+    linear-gradient(135deg,#d4bd91,#aa895c 52%,#806344);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 4px #3d2b1b,inset 0 0 0 6px #e4cea3,inset 0 0 0 9px #725335,inset 0 0 0 11px #f0ddb455,inset 0 -5px 13px #48321d88;
+}
+.theme-idea-33:before{content:"";position:absolute;inset:14px;border:1px solid #5f452a99;z-index:0;pointer-events:none}
+.theme-idea-33:after{content:"";position:absolute;inset:20px;border:1px solid #f5e5c688;z-index:0;pointer-events:none}
+.theme-idea-33 .creature-kind{color:#5a3d24}
+.theme-idea-33 .art-frame{margin:0 5px;border:3px double #6f4f30;border-radius:44% 44% 3px 3px / 13% 13% 3px 3px;background:radial-gradient(circle at 50% 42%,#9c8059,#514331 67%,#2b241a);box-shadow:inset 0 0 0 4px #d8c194,inset 0 0 28px #1a130b}
+.theme-idea-33 .art-frame:before{content:"";position:absolute;inset:7px;border:1px solid #e3cda0aa;border-radius:inherit;pointer-events:none;z-index:3}
+.theme-idea-33 .creature-name-panel{margin:0 12px;border:1px solid #735333;border-radius:1px;background:linear-gradient(90deg,#9b7950,#e5d1a7 20%,#e5d1a7 80%,#9b7950);box-shadow:inset 0 0 0 2px #f3e5c9}
+.theme-idea-33 .creature-name{color:#3c2a1b;font:700 20px "Cormorant Garamond",serif}
+.theme-idea-33 .effect-panel{padding:11px 14px;margin:0 3px;border:1px solid #94734d;background:repeating-linear-gradient(0deg,transparent 0 21px,#70553622 21px 22px),linear-gradient(145deg,#e5d3af,#c7ad7e);box-shadow:inset 0 0 0 2px #f4e6c8,inset 0 0 0 4px #9a7a50}
+.theme-idea-33 .effect-panel p{margin:0;color:#4b3825;font:500 12px/1.6 "Spectral",serif}
+
+/* 64 — Архивная вкладка: асимметричная верхняя полоса и карман из двух пластин */
+.theme-idea-34{
+  display:grid;grid-template-rows:26px 192px 45px minmax(0,1fr);gap:8px;
+  padding:18px 17px 16px;border:1px solid #7d6548;border-radius:3px;
+  background-color:#4a3a2a;
+  background-image:
+    radial-gradient(ellipse at 12% 18%,#e9d5b01b,transparent 30%),
+    repeating-linear-gradient(145deg,#e5d2ad0b 0 1px,transparent 1px 6px),
+    repeating-linear-gradient(35deg,#120c071b 0 2px,transparent 2px 8px),
+    linear-gradient(145deg,#665039,#423020 58%,#21170f);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 3px #21170f,inset 0 0 0 5px #b38d5f,inset 0 0 0 8px #302217;
+}
+.theme-idea-34:before{content:"";position:absolute;inset:12px;border:1px solid #e1c99a66;z-index:0;pointer-events:none}
+.theme-idea-34:after{content:"";position:absolute;inset:17px 12px 17px 22px;border:1px solid #0e0906aa;z-index:0;pointer-events:none;box-shadow:inset 0 0 14px #0005}
+.theme-idea-34 .creature-kind-panel{top:12px;left:48px;padding:0 10px;background:#1d140dcc;border-left:2px solid #c39b68}
+.theme-idea-34 .creature-kind{color:#ead2a9}
+.theme-idea-34 .art-frame{margin:0 0 0 4px;border:4px solid #22170f;border-radius:2px 20px 2px 2px;background:radial-gradient(circle at 50% 45%,#a78354,#4c3b2b 62%,#21170f);box-shadow:inset 0 0 0 2px #c29a68,inset 0 0 32px #100905,0 3px 7px #0009}
+.theme-idea-34 .creature-name-panel{margin:0 4px 0 15px;border:1px solid #b89465;border-radius:2px 2px 2px 13px;background:linear-gradient(100deg,#9c7950,#e2cca1 18%,#d2b98b);box-shadow:inset 0 0 0 2px #f0dfbd,0 3px 6px #0008}
+.theme-idea-34 .creature-name{color:#3b2a1b;font:700 19px "Alegreya",serif}
+.theme-idea-34 .effect-panel{margin:0 0 0 4px;padding:11px 13px;border:1px solid #9d7b50;border-radius:2px;background:repeating-linear-gradient(0deg,transparent 0 22px,#6a52351c 22px 23px),linear-gradient(145deg,#d8c49b,#b89b6d);box-shadow:inset 0 0 0 3px #ead9b7,inset 0 0 0 4px #80603d}
+.theme-idea-34 .effect-panel p{margin:0;color:#43301e;font:500 12px/1.58 "Spectral",serif}
+
+/* 65 — Диптих: два слоя наружной доски и центральный лист-вставка */
+.theme-idea-35{
+  display:grid;grid-template-rows:26px 188px 44px minmax(0,1fr);gap:8px;
+  padding:20px 19px 17px;border:2px solid #59412c;border-radius:13px;
+  background-color:#3a2c20;
+  background-image:
+    repeating-linear-gradient(8deg,#ffffff08 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(98deg,#00000017 0 1px,transparent 1px 7px),
+    radial-gradient(ellipse at 50% 0%,#d6bd8b18,transparent 42%),
+    linear-gradient(145deg,#57412c,#302318 55%,#17110c);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 3px #17100b,inset 0 0 0 6px #98714a,inset 0 0 0 9px #24180f,inset 0 0 0 11px #d1b27b66,inset 0 -6px 14px #000b;
+}
+.theme-idea-35:before{content:"";position:absolute;inset:14px;border:1px solid #d5b88788;border-radius:5px;z-index:0;pointer-events:none}
+.theme-idea-35:after{content:"";position:absolute;inset:19px;border:1px solid #140d08aa;border-radius:2px;z-index:0;pointer-events:none}
+.theme-idea-35 .creature-kind{color:#e8d2a9}
+.theme-idea-35 .art-frame{margin:0 1px;border:6px double #b38b5d;border-radius:3px;background:radial-gradient(circle at 50% 45%,#9b815b,#494033 65%,#20180f);box-shadow:inset 0 0 0 3px #21170f,inset 0 0 30px #120c07}
+.theme-idea-35 .creature-name-panel{margin:0 8px;border:1px solid #98724b;border-radius:2px;background:linear-gradient(180deg,#e3d0aa,#b89a6b);box-shadow:inset 0 0 0 2px #f4e4c6,0 3px 6px #0008}
+.theme-idea-35 .creature-name{color:#39291b;font:700 20px "Cormorant Garamond",serif}
+.theme-idea-35 .effect-panel{margin:0 1px;padding:12px 14px;border:1px solid #a07d53;border-radius:2px;background:repeating-linear-gradient(0deg,transparent 0 22px,#765b3b22 22px 23px),linear-gradient(145deg,#d8c6a0,#b59a6d);box-shadow:inset 0 0 0 3px #493320,inset 0 0 0 4px #e9d8b6}
+.theme-idea-35 .effect-panel p{margin:0;color:#44301f;font:500 12px/1.6 "Spectral",serif}
+
+/* 66 — Картографическая кайма: чертёжный лист с вытертым центром и плотной рельефной кромкой */
+.theme-idea-36{
+  display:grid;grid-template-rows:26px 194px 44px minmax(0,1fr);gap:8px;
+  padding:18px 17px 16px;border:1px solid #816744;border-radius:6px;
+  background-color:#9c8057;
+  background-image:
+    radial-gradient(ellipse at 50% 48%,#e9d9b866 0,transparent 48%),
+    radial-gradient(ellipse at 0% 50%,#30211355 0,transparent 25%),
+    radial-gradient(ellipse at 100% 50%,#30211355 0,transparent 25%),
+    repeating-linear-gradient(0deg,#5d472d18 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(90deg,#fff0cf22 0 1px,transparent 1px 8px),
+    linear-gradient(145deg,#d0b98c,#a78b5e 54%,#6d5438);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 3px #342519,inset 0 0 0 5px #d9c397,inset 0 0 0 8px #725536,inset 0 0 0 10px #e4d0a6aa,inset 0 -5px 14px #3b291a88;
+}
+.theme-idea-36:before{content:"";position:absolute;inset:14px;border:1px dashed #59452d99;z-index:0;pointer-events:none}
+.theme-idea-36:after{content:"";position:absolute;inset:20px;border:1px solid #f4e5c588;z-index:0;pointer-events:none}
+.theme-idea-36 .creature-kind{color:#4b3824}
+.theme-idea-36 .art-frame{margin:0 4px;border:4px solid #4e3925;border-radius:50% 50% 3px 3px / 15% 15% 3px 3px;background:radial-gradient(circle at 50% 45%,#8d7653,#494234 68%,#252017);box-shadow:inset 0 0 0 3px #d7bd8c,inset 0 0 32px #1c140b}
+.theme-idea-36 .creature-name-panel{margin:0 10px;border:1px solid #785a37;border-radius:18px 3px;background:linear-gradient(180deg,#e7d6b1,#bda078);box-shadow:inset 0 0 0 2px #f8ebd0,0 3px 6px #0007}
+.theme-idea-36 .creature-name{color:#3d2d1d;font:700 20px "Alegreya",serif}
+.theme-idea-36 .effect-panel{margin:0 3px;padding:11px 14px;border:1px solid #866744;border-radius:2px;background:repeating-linear-gradient(0deg,transparent 0 21px,#71563822 21px 22px),linear-gradient(145deg,#e4d2ad,#c0a57a);box-shadow:inset 0 0 0 2px #f5e4c3,inset 0 0 0 4px #97764d}
+.theme-idea-36 .effect-panel p{margin:0;color:#4b3926;font:500 12px/1.6 "Spectral",serif}
