@@ -11,7 +11,18 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .prototype-stage{display:flex;align-items:center;justify-content:center;gap:clamp(42px,8vw,100px);margin:54px auto 0}
 .creature-card{position:relative;isolation:isolate;width:310px;height:490px;flex:none;padding:17px 17px 16px;border:1px solid #d5bd7c;background:linear-gradient(145deg,#293b50 0%,#17283d 40%,#101a2b 100%);border-radius:17px;box-shadow:0 24px 70px #000b,inset 0 0 0 4px #0b1422,inset 0 0 0 5px #b69a6255}
 .creature-card:before{content:"";position:absolute;inset:8px;border:1px solid #d2b87955;border-radius:11px;pointer-events:none;z-index:-1}
-.art-frame{position:relative;width:100%;margin-top:34px;aspect-ratio:1/1;overflow:hidden;border:1px solid #d9c18a;border-radius:8px;background:radial-gradient(circle at 50% 48%,#6a5360 0%,#26374b 48%,#111d30 78%);box-shadow:inset 0 0 35px #070d18}
+.creature-kind-panel{height:25px;display:flex;align-items:center;justify-content:center;gap:10px;margin:0 24px 9px;padding:0 5px;border-top:1px solid #d2b87966;border-bottom:1px solid #d2b87966;background:linear-gradient(90deg,transparent,#0b152477 18%,#0b152477 82%,transparent)}
+.kind-rule{height:1px;flex:1;background:linear-gradient(90deg,transparent,#9ce4dc99)}
+.kind-rule:last-child{transform:scaleX(-1)}
+.creature-kind{margin:0;white-space:nowrap;text-align:center;color:#9ce4dc;font-size:9px;font-weight:800;letter-spacing:.16em;text-shadow:0 1px 5px #07111f}
+.art-frame{position:relative;width:100%;height:190px;flex:none;overflow:hidden;border:1px solid #d9c18a;border-radius:8px;background:radial-gradient(circle at 50% 48%,#6a5360 0%,#26374b 48%,#111d30 78%);box-shadow:inset 0 0 35px #070d18}
+.creature-name-panel{display:flex;align-items:center;justify-content:center;min-height:43px;margin-top:8px;padding:5px 10px;border:1px solid #b99d6a99;border-radius:6px;background:linear-gradient(100deg,#101b2cdd,#26374ddd,#101b2cdd);box-shadow:inset 0 0 0 2px #0b142277}
+.creature-name{margin:0;text-align:center;color:#f5e7c2;font-size:17px;font-weight:600;line-height:1.2}
+.effect-panel{min-height:112px;margin-top:8px;padding:10px 12px;border:1px solid #a68d5a99;border-radius:7px;background:linear-gradient(145deg,#0d1727dd,#18283add);box-shadow:inset 0 0 0 2px #080f1c99,inset 0 8px 18px #0002}
+.effect-heading{display:flex;align-items:center;gap:8px;color:#d9c18a;font-size:8px;font-weight:800;letter-spacing:.2em}
+.effect-heading span{height:1px;flex:1;background:linear-gradient(90deg,transparent,#b99d6a99)}
+.effect-heading span:last-child{transform:scaleX(-1)}
+.effect-panel p{margin:11px 1px 0;color:#c0cada;font-size:10px;line-height:1.55;text-align:left}
 .art-stars{position:absolute;inset:0;background-image:radial-gradient(#fff4d5 1px,transparent 1.5px),radial-gradient(#8ce8e1 1px,transparent 1.5px);background-size:39px 43px,57px 61px;background-position:4px 8px,20px 25px;opacity:.65}
 .art-ring{position:absolute;left:50%;top:50%;width:72%;height:72%;border:1px solid #e6c77e88;border-radius:50%;transform:translate(-50%,-50%) rotate(-24deg)}
 .ring-back{width:85%;height:42%;border-color:#9ee5df99;transform:translate(-50%,-50%) rotate(54deg)}
@@ -19,8 +30,8 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .elemental-aura{position:absolute;width:72%;height:72%;left:14%;top:14%;border-radius:50%;background:#ffad5c33;filter:blur(22px)}
 .elemental-art{position:absolute;width:92%;height:92%;left:4%;top:4%;filter:drop-shadow(0 0 12px #ffb56b99)}
 .art-caption{position:absolute;left:0;right:0;bottom:8px;text-align:center;color:#e8d5a5;font-size:7px;letter-spacing:.28em}
-.creature-kind{position:absolute;z-index:4;top:20px;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;text-align:center;color:#9ce4dc;font-size:9px;font-weight:800;letter-spacing:.16em;text-shadow:0 1px 5px #07111f}
-.creature-name{margin:7px 0 0;text-align:center;color:#f5e7c2;font-size:18px;font-weight:600;line-height:1.2}
+undefined
+undefined
 .corner-stat{position:absolute;z-index:5;display:flex;align-items:center;justify-content:center;width:49px;height:49px;padding:4px;border:1px solid currentColor;background:#111d2d;font-size:8px;font-weight:700;letter-spacing:0}
 .corner-stat strong{font-family:Cinzel,Georgia,serif;font-size:21px;line-height:1;color:#f5eee0;text-shadow:0}
 .mana{top:-9px;left:-9px;color:#82b9f4;border:1px solid #e8dfc9;border-radius:13px;background:linear-gradient(145deg,#254f7b,#142b49);box-shadow:inset 0 0 0 2px #82b9f433,inset 0 0 14px #4c9be633}
