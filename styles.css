@@ -4163,3 +4163,54 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .creature-card.theme-idea-34 > .art-frame{
   margin-top:0 !important;
 }
+
+
+/* Restore the raised dark wooden tab; keep the label fully inside it. */
+.creature-card.theme-idea-34 > .creature-kind-panel{
+  position:absolute !important;
+  top:-16px !important;
+  left:48px !important;
+  width:126px !important;
+  height:25px !important;
+  box-sizing:border-box !important;
+  margin:0 !important;
+  padding:0 8px !important;
+  z-index:10 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:7px !important;
+  border-top:1px solid #b99563 !important;
+  border-bottom:1px solid #4c3421 !important;
+  border-left:1px solid #8b6843 !important;
+  border-right:1px solid #8b6843 !important;
+  border-radius:3px 3px 5px 5px !important;
+  background:
+    linear-gradient(180deg,#5c4029 0%,#2b1d14 22%,#17100c 78%,#503720 100%) !important;
+  box-shadow:
+    0 2px 0 #100b08,
+    0 4px 5px #000b,
+    inset 0 1px 0 #e0bd8655,
+    inset 0 -2px 0 #090604 !important;
+}
+.creature-card.theme-idea-34 > .creature-kind-panel .kind-rule{
+  display:block !important;
+  flex:1 1 auto !important;
+  min-width:8px !important;
+  height:1px !important;
+  background:linear-gradient(90deg,transparent,#c29a65aa) !important;
+}
+.creature-card.theme-idea-34 > .creature-kind-panel .kind-rule:last-child{
+  transform:scaleX(-1) !important;
+}
+.creature-card.theme-idea-34 > .creature-kind-panel .creature-kind{
+  flex:none !important;
+  color:#ead0a4 !important;
+  font-size:8px !important;
+  letter-spacing:.11em !important;
+  line-height:1 !important;
+  text-shadow:0 1px 2px #090604 !important;
+}
+.creature-card.theme-idea-34 > .art-frame{
+  margin-top:0 !important;
+}
