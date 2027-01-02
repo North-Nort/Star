@@ -4115,3 +4115,19 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
     linear-gradient(90deg,#0b0907,#9a7b53 10%,#282219 18%,#b08a5b 27%,#1d1812 38%,#806343 49%,#211b14 61%,#a18359 75%,#211a13 87%,#0a0806) !important;
 }
 .creature-card.theme-idea-36:after{border-color:#927a59 !important}
+
+
+/* Variant 04: move the creature type plaque beside the mana cost; let the artwork start higher. */
+.creature-card.theme-idea-34 > .creature-kind-panel{
+  position:absolute !important;
+  top:12px !important;
+  left:48px !important;
+  width:126px !important;
+  height:25px !important;
+  margin:0 !important;
+  z-index:9 !important;
+  padding:0 7px !important;
+}
+.creature-card.theme-idea-34 > .art-frame{
+  margin-top:0 !important;
+}
