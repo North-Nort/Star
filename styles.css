@@ -3234,3 +3234,85 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
   border:5px solid #d5bd91;
   border-radius:18px 18px 48% 48% / 14px 14px 42% 42%;
 }
+
+
+/* 113 · Исправленная физическая сборка: коричневая подложка — нижняя деталь,
+   она выступает наружу по всему периметру; пергамент лежит сверху отдельной пластиной. */
+.creature-card.theme-idea-31,
+.creature-card.theme-idea-32,
+.creature-card.theme-idea-33,
+.creature-card.theme-idea-34,
+.creature-card.theme-idea-35,
+.creature-card.theme-idea-36{
+  background-color:#56351f;
+  border:1px solid #3b2416;
+  padding:17px 17px 16px;
+  box-shadow:
+    0 1px 0 #211309,
+    0 2px 0 #a77a4c,
+    0 4px 0 #3d2517,
+    0 6px 0 #8b6038,
+    0 8px 0 #2b1a10,
+    0 11px 0 #684326,
+    0 15px 0 #24150d,
+    0 23px 32px #000c,
+    inset 0 1px 0 #e2bb8b,
+    inset 0 -5px 9px #160d08;
+}
+.creature-card.theme-idea-31:after,
+.creature-card.theme-idea-32:after,
+.creature-card.theme-idea-33:after,
+.creature-card.theme-idea-34:after,
+.creature-card.theme-idea-35:after,
+.creature-card.theme-idea-36:after{
+  z-index:0;
+  inset:8px;
+  border-radius:8px;
+  border:1px solid #b18c5d;
+  box-shadow:
+    inset 0 1px 0 #fffdf4,
+    inset 0 0 0 1px #fff7e2,
+    inset 0 0 0 2px #b99a6c,
+    inset 0 0 0 3px #f6e8c9,
+    inset 0 -4px 9px #70502b33,
+    0 1px 2px #0008;
+}
+.creature-card.theme-idea-31:before,
+.creature-card.theme-idea-32:before,
+.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,
+.creature-card.theme-idea-35:before,
+.creature-card.theme-idea-36:before{
+  z-index:2;
+  inset:5px;
+  pointer-events:none;
+}
+.creature-card.theme-idea-31 > *,
+.creature-card.theme-idea-32 > *,
+.creature-card.theme-idea-33 > *,
+.creature-card.theme-idea-34 > *,
+.creature-card.theme-idea-35 > *,
+.creature-card.theme-idea-36 > *{
+  position:relative;
+  z-index:1;
+}
+
+/* Разные материалы видны именно на выступающем коричневом торце. */
+.creature-card.theme-idea-31{
+ background-image:linear-gradient(105deg,#24170f 0%,#b18455 5%,#56351f 10%,#392416 50%,#805333 92%,#d0a06b 97%,#2b1a10 100%);
+}
+.creature-card.theme-idea-32{
+ background-image:repeating-linear-gradient(176deg,transparent 0 3px,#d2b58c 4px,#302014 5px,#6e482a 7px,#25170e 9px),linear-gradient(90deg,#2b1a10,#a57b4d 5%,#56351f 12%,#3a2517 50%,#56351f 88%,#a57b4d 95%,#2b1a10);
+}
+.creature-card.theme-idea-33{
+ background-image:repeating-linear-gradient(0deg,transparent 0 19px,#d0a16e 20px,#382316 22px,#674329 24px),linear-gradient(90deg,#21140c,#c19462 5%,#50311c 12%,#342014 50%,#50311c 88%,#c19462 95%,#21140c);
+}
+.creature-card.theme-idea-34{
+ background-image:repeating-linear-gradient(3deg,#25160d 0 2px,#8c6038 3px,#c18b53 4px,#422817 6px),linear-gradient(90deg,#21140c,#b17c48 5%,#5c3820 12%,#392315 50%,#5c3820 88%,#b17c48 95%,#21140c);
+}
+.creature-card.theme-idea-35{
+ background-image:radial-gradient(ellipse at 50% 0%,#d3a878 0%,transparent 65%),linear-gradient(90deg,#24150d,#bd8d60 5%,#68432e 12%,#40291c 50%,#68432e 88%,#bd8d60 95%,#24150d);
+}
+.creature-card.theme-idea-36{
+ background-image:repeating-linear-gradient(0deg,transparent 0 5px,#d0ae7d 6px,#392619 7px,#7b5736 9px),linear-gradient(90deg,#21140c,#b38a5a 5%,#563923 12%,#382518 50%,#563923 88%,#b38a5a 95%,#21140c);
+}
