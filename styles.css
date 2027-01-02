@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Jura:wght@400;500;600;700&family=Neucha&family=Oswald:wght@400;500;600;700&family=Poiret+One&family=Rubik+Mono+One&family=Russo+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jura:wght@400;500;600;700&family=Montserrat:wght@500;600;700&family=Neucha&family=Oswald:wght@400;500;600;700&family=Poiret+One&family=Rubik+Mono+One&family=Russo+One&display=swap');
 :root{color-scheme:dark;--gold:#e4ca8b;--muted:#9baac0}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 8%,#263955 0%,#101a2b 44%,#080e19 100%);color:#f3ecdc;font-family:Manrope,sans-serif}
