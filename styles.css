@@ -3771,3 +3771,170 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
     radial-gradient(ellipse at 18% 8%,#fff9e8 0,transparent 43%),
     linear-gradient(145deg,#f0e3c5 0%,#e3d0aa 53%,#cdb58a 100%) !important;
 }
+
+
+/* Material revision: slimmer backing, tactile wood-and-paper surfaces. */
+.creature-card.theme-idea-31,
+.creature-card.theme-idea-32,
+.creature-card.theme-idea-33,
+.creature-card.theme-idea-34,
+.creature-card.theme-idea-35,
+.creature-card.theme-idea-36{
+  border-width:2px !important;
+  box-shadow:
+    0 2px 0 #2b1b11,
+    0 4px 0 #725034,
+    0 6px 0 #382417,
+    0 9px 16px #000c,
+    inset 0 1px 0 #f3dfbd99,
+    inset 0 -3px 7px #160d08 !important;
+}
+.creature-card.theme-idea-31:before,
+.creature-card.theme-idea-32:before,
+.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,
+.creature-card.theme-idea-35:before,
+.creature-card.theme-idea-36:before{
+  inset:-6px !important;
+  border-width:3px !important;
+  border-radius:20px !important;
+  box-shadow:
+    0 1px 0 #d2ad7c,
+    0 2px 0 #24160d,
+    0 4px 0 #795638,
+    0 6px 9px #0009,
+    inset 0 1px 0 #f7dfb988,
+    inset 0 -3px 5px #1c1009 !important;
+}
+
+/* 31 — oak: broad warm grain, knots and darker heartwood, not ruled stripes. */
+.creature-card.theme-idea-31{
+  background-color:#684326 !important;
+  background-image:
+    radial-gradient(ellipse at 24% 30%,#d6a66b66 0 2%,#39231566 3%,transparent 10%),
+    radial-gradient(ellipse at 75% 72%,#21140d77 0 1.5%,#c18a5144 3%,transparent 9%),
+    radial-gradient(ellipse at 50% 48%,#a8754544,transparent 42%),
+    radial-gradient(ellipse at 8% 80%,#1e120b88,transparent 30%),
+    linear-gradient(103deg,#352116,#8c6039 13%,#56351f 31%,#744b2c 52%,#432919 76%,#9b7046 91%,#2a1a10) !important;
+  border-color:#352116 !important;
+}
+.creature-card.theme-idea-31:before{
+  background:
+    radial-gradient(ellipse at 22% 30%,#d4a16a 0 1%,#55351f 2%,transparent 8%),
+    radial-gradient(ellipse at 78% 66%,#1d120c 0 1%,#a8794d 2%,transparent 7%),
+    radial-gradient(ellipse at 50% 50%,#bd8a5544,transparent 55%),
+    linear-gradient(110deg,#382317,#966b43 18%,#5d3b23 45%,#855b36 73%,#392316) !important;
+}
+
+/* 32 — birch ply: pale cut wood, visible compressed veneer layers at the edge. */
+.creature-card.theme-idea-32{
+  background-color:#98734d !important;
+  background-image:
+    radial-gradient(ellipse at 19% 25%,#f0d5a877,transparent 18%),
+    radial-gradient(ellipse at 82% 73%,#47301e77,transparent 20%),
+    radial-gradient(ellipse at 48% 52%,#e6c18a55,transparent 36%),
+    linear-gradient(96deg,#4b321f,#c49b68 9%,#87613c 20%,#d1ad7c 35%,#765334 49%,#c49b68 65%,#80603e 81%,#d5b17c 93%,#49301d) !important;
+  border-color:#5a3c25 !important;
+}
+.creature-card.theme-idea-32:before{
+  background:
+    radial-gradient(ellipse at 18% 35%,#f1d7a9 0 2%,transparent 15%),
+    radial-gradient(ellipse at 77% 62%,#5b3b22 0 2%,transparent 17%),
+    linear-gradient(90deg,#49301c,#d1ad7a 12%,#8d6741 24%,#d9b987 37%,#89603a 51%,#d4b17f 65%,#87603b 79%,#d7b783 91%,#49301c) !important;
+}
+
+/* 33 — book cloth and board: mossy linen, pressed fibers and soft worn patches. */
+.creature-card.theme-idea-33{
+  background-color:#55513a !important;
+  background-image:
+    radial-gradient(ellipse at 17% 18%,#d4c28a55,transparent 24%),
+    radial-gradient(ellipse at 76% 78%,#171c14aa,transparent 30%),
+    repeating-radial-gradient(ellipse at 42% 35%,#e1d1a51c 0 1px,#22291d18 2px 4px,transparent 6px 11px),
+    linear-gradient(100deg,#25291e,#8b7951 11%,#4c4b35 29%,#686344 54%,#373a2a 76%,#95805a 91%,#22251b) !important;
+  border-color:#292c20 !important;
+}
+.creature-card.theme-idea-33:before{
+  background:
+    radial-gradient(ellipse at 24% 24%,#b7a27466,transparent 32%),
+    radial-gradient(ellipse at 75% 72%,#141a13aa,transparent 36%),
+    repeating-radial-gradient(ellipse at 55% 45%,#d5c49a20 0 1px,transparent 2px 7px),
+    linear-gradient(100deg,#25291e,#80714b 20%,#424632 50%,#796b49 78%,#25291e) !important;
+}
+
+/* 34 — walnut: deep brown heartwood with irregular cathedral grain and knots. */
+.creature-card.theme-idea-34{
+  background-color:#4a2d1a !important;
+  background-image:
+    radial-gradient(ellipse at 30% 26%,#c08a5144 0 2%,#24160e88 3%,transparent 12%),
+    radial-gradient(ellipse at 70% 70%,#d3a16a33 0 2%,#1c100a77 4%,transparent 14%),
+    radial-gradient(ellipse at 50% 50%,#9b673c55,transparent 40%),
+    linear-gradient(108deg,#1d110a,#81532f 12%,#392316 28%,#6c4528 47%,#2d1b10 68%,#8a5b35 87%,#21140c) !important;
+  border-color:#24160d !important;
+}
+.creature-card.theme-idea-34:before{
+  background:
+    radial-gradient(ellipse at 28% 32%,#c38d55 0 1%,#352014 2%,transparent 9%),
+    radial-gradient(ellipse at 73% 68%,#1b1009 0 1.5%,#9b6a3d 3%,transparent 10%),
+    linear-gradient(112deg,#21140c,#865a36 19%,#422817 43%,#714829 67%,#2b1a10 86%,#96683e) !important;
+}
+
+/* 35 — bark-bound cover: rough bark islands, dark seams and softened edges. */
+.creature-card.theme-idea-35{
+  background-color:#553b2a !important;
+  background-image:
+    radial-gradient(ellipse at 18% 22%,#c39a6b66 0 4%,transparent 17%),
+    radial-gradient(ellipse at 78% 30%,#21140f99 0 5%,transparent 18%),
+    radial-gradient(ellipse at 42% 78%,#b1845a55 0 6%,transparent 21%),
+    radial-gradient(ellipse at 82% 82%,#1e120d88 0 4%,transparent 19%),
+    repeating-radial-gradient(ellipse at 50% 50%,#d0a77a16 0 2px,#24160f22 4px 7px,transparent 9px 15px),
+    linear-gradient(100deg,#241711,#8a6243 15%,#4c3425 35%,#765139 61%,#39261b 82%,#9a704d) !important;
+  border-color:#2c1b14 !important;
+}
+.creature-card.theme-idea-35:before{
+  background:
+    radial-gradient(ellipse at 18% 28%,#c79b6c66,transparent 30%),
+    radial-gradient(ellipse at 76% 72%,#1d120d99,transparent 34%),
+    repeating-radial-gradient(ellipse at 45% 42%,#e0bc8b22 0 2px,transparent 4px 10px),
+    linear-gradient(105deg,#2b1b13,#8b6242 24%,#503725 52%,#80583a 78%,#2b1b13) !important;
+}
+
+/* 36 — pressed paperboard: torn fiber flecks and visible strata, warm kraft tone. */
+.creature-card.theme-idea-36{
+  background-color:#80603d !important;
+  background-image:
+    radial-gradient(ellipse at 14% 21%,#e4c99a88 0 1px,transparent 4px),
+    radial-gradient(ellipse at 63% 32%,#2d1d1188 0 1px,transparent 5px),
+    radial-gradient(ellipse at 38% 78%,#e0bd8a66 0 2px,transparent 7px),
+    radial-gradient(ellipse at 87% 82%,#2a1b1188 0 1px,transparent 5px),
+    radial-gradient(ellipse at 50% 50%,#d4b18444,transparent 48%),
+    linear-gradient(95deg,#382719,#bd9564 12%,#765638 27%,#d0aa78 42%,#765638 58%,#c49b68 73%,#63472c 88%,#352317) !important;
+  border-color:#49321f !important;
+}
+.creature-card.theme-idea-36:before{
+  background:
+    radial-gradient(ellipse at 20% 20%,#e4c99c66 0 1px,transparent 5px),
+    radial-gradient(ellipse at 72% 68%,#291b1188 0 2px,transparent 7px),
+    linear-gradient(90deg,#3a2819,#c49d6b 15%,#795839 30%,#d1ad7d 47%,#785638 63%,#c7a071 80%,#3a2819) !important;
+}
+
+/* Paper face: scattered pulp, cloudy aging and short broken fibers, no parallel ruling. */
+.creature-card.theme-idea-31:after,
+.creature-card.theme-idea-32:after,
+.creature-card.theme-idea-33:after,
+.creature-card.theme-idea-34:after,
+.creature-card.theme-idea-35:after,
+.creature-card.theme-idea-36:after{
+  background-color:#e3d1ad !important;
+  background-image:
+    radial-gradient(ellipse at 9% 19%,#96734824 0 1px,transparent 3px),
+    radial-gradient(ellipse at 23% 67%,#87633a20 0 1.5px,transparent 4px),
+    radial-gradient(ellipse at 39% 28%,#fff9e533 0 2px,transparent 6px),
+    radial-gradient(ellipse at 57% 82%,#80603a24 0 1px,transparent 4px),
+    radial-gradient(ellipse at 76% 43%,#9a74451e 0 1.5px,transparent 5px),
+    radial-gradient(ellipse at 91% 16%,#fff8e044 0 2px,transparent 7px),
+    radial-gradient(ellipse at 84% 88%,#795a3522 0 1px,transparent 4px),
+    radial-gradient(ellipse at 47% 51%,#fff9e233,transparent 36%),
+    radial-gradient(ellipse at 15% 88%,#9b784a18,transparent 30%),
+    radial-gradient(ellipse at 88% 12%,#a17c4c16,transparent 28%),
+    linear-gradient(137deg,#f0e4ca 0%,#e4d2b0 48%,#d0b990 100%) !important;
+}
