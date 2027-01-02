@@ -155,3 +155,155 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;ba
  .stat small{font-size:6px}
  .effect p{font-size:7px}
 }
+
+/* REVISION 04 — unlabeled iconography, individually framed information fields, stronger 3D */
+.specimen{
+  position:relative;
+  padding:12px 12px 15px!important;
+  border-radius:25px!important;
+  background:
+    linear-gradient(145deg,#fff5d8aa,transparent 17%),
+    linear-gradient(315deg,#4a2d17aa,transparent 26%),
+    linear-gradient(135deg,#f1dfba 0%,var(--base) 36%,#a98959 100%)!important;
+  box-shadow:
+    0 2px 0 #f7e8c6,
+    0 5px 0 #987346,
+    0 8px 0 #4a321d,
+    0 17px 20px #0009,
+    0 30px 38px #0007,
+    inset 0 2px 2px #fff9e4,
+    inset 0 -5px 9px #4a2d1b99,
+    inset 0 0 0 3px var(--edge),
+    inset 0 0 0 6px #e5cc9b!important;
+}
+.specimen:before{
+  inset:8px!important;
+  border:1px solid #6c4b2c99!important;
+  border-radius:18px!important;
+  box-shadow:inset 0 2px 4px #fff7,inset 0 -3px 7px #39241455,0 1px 0 #fff6;
+}
+.specimen:after{opacity:.13;mix-blend-mode:multiply}
+.card-art{
+  flex-basis:49%;
+  margin:1px 1px 11px;
+  border:4px solid var(--edge);
+  border-radius:18px!important;
+  background:
+    linear-gradient(145deg,#ffffff22,transparent 25%),
+    radial-gradient(ellipse at 50% 40%,var(--art1),var(--art2) 78%);
+  box-shadow:
+    0 2px 0 #f7e7c1,
+    0 5px 0 #5b4026,
+    0 8px 9px #21130899,
+    inset 0 2px 4px #fff7,
+    inset 0 -8px 14px #080706,
+    inset 0 0 0 2px #e7d1a1;
+}
+.card-art:before{inset:8px;border:1px solid #e0c88d99;border-radius:11px;box-shadow:inset 0 0 12px #0008}
+.card-art:after{background:linear-gradient(130deg,#fff5 0%,transparent 24%,transparent 65%,#0007 100%)}
+.art-figure{font-size:clamp(65px,5.8vw,94px);filter:drop-shadow(0 4px 0 #090706) drop-shadow(0 10px 8px #000b);transform:translateY(-3px)}
+.art-orbit{border-width:2px;box-shadow:0 0 0 8px #d4b77a18,0 0 0 18px #d4b77a0c,0 0 25px #f3d89a33}
+.card-info{padding:2px 3px 0;gap:0}
+.card-head{justify-content:center;border:0;padding:0;margin:0 0 8px}
+.card-info h2{
+  text-align:center;
+  margin:0 0 7px;
+  padding:9px 7px 10px;
+  border-radius:12px;
+  border:1px solid #927044;
+  background:linear-gradient(180deg,#f4e5c6,#d5bd90);
+  box-shadow:0 3px 0 #8c6a3e,0 5px 7px #3a281544,inset 0 1px 2px #fff9,inset 0 -2px 4px #9a7545aa;
+  text-shadow:0 1px #fff8;
+}
+.subtitle{
+  text-align:center;
+  margin:0 2px 9px;
+  padding:5px 7px;
+  border-radius:8px;
+  color:var(--dark);
+  background:linear-gradient(90deg,transparent,#ffffff48,transparent);
+  font-size:10px;
+}
+.effect{
+  position:relative;
+  border:1px solid #92734b!important;
+  border-radius:12px;
+  padding:10px 11px!important;
+  margin:0 0 10px!important;
+  min-height:64px;
+  background:
+    linear-gradient(145deg,#fff9e3aa,transparent 42%),
+    linear-gradient(180deg,#e9d6ae,#cbb184);
+  box-shadow:
+    0 3px 0 #8a693e,
+    0 5px 8px #35231155,
+    inset 0 1px 2px #fff9,
+    inset 0 -3px 6px #76563255;
+}
+.effect:before{
+  content:"✧";
+  position:absolute;left:7px;top:5px;
+  color:#a17c45;font-size:9px;
+}
+.effect:after{
+  content:"✧";
+  position:absolute;right:7px;bottom:4px;
+  color:#a17c45;font-size:9px;
+}
+.effect p{font-size:9px;line-height:1.5;margin:0;color:#44331f}
+.card-foot{gap:0}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{
+  position:relative;
+  height:48px!important;
+  border-radius:13px!important;
+  gap:9px!important;
+  border:2px solid #e4c98d;
+  box-shadow:
+    0 2px 0 #3b281a,
+    0 5px 7px #0007,
+    inset 0 2px 3px #fff8,
+    inset 0 -5px 8px #0005!important;
+}
+.stat i{font-style:normal;font-size:17px;line-height:1;text-shadow:0 2px 2px #0007;filter:drop-shadow(0 1px 1px #0008)}
+.stat b{font-size:24px!important;text-shadow:0 2px 2px #0006}
+.top-badge{
+  width:48px;height:48px;top:11px;
+  border:3px solid #e7d19d;
+  box-shadow:
+    0 2px 0 #4b321b,
+    0 6px 10px #000b,
+    inset 0 2px 3px #fff9,
+    inset 0 -5px 7px #0006;
+}
+.top-badge i{font-style:normal;font-size:13px;line-height:1;opacity:.95;text-shadow:0 1px 2px #0008}
+.top-badge b{font-size:20px;margin-top:1px;text-shadow:0 2px 2px #0007}
+.top-badge.speed{left:10px}
+.top-badge.cost{right:10px}
+.leather .card-info h2,.tome .card-info h2,.bronze .card-info h2{background:linear-gradient(180deg,#65452e,#3a251b);color:#f4dfb9;border-color:#c69a5a;text-shadow:0 2px 3px #000}
+.leather .effect,.tome .effect,.bronze .effect{background:linear-gradient(145deg,#7c5a3d,#39271e);border-color:#bd9253!important;box-shadow:0 3px 0 #25170f,0 5px 8px #0008,inset 0 1px 2px #fff4}
+.leather .effect p,.tome .effect p,.bronze .effect p{color:#f0dfc4}
+.leather .subtitle,.tome .subtitle,.bronze .subtitle{color:#e7d3b2}
+.wood .effect,.bark .effect{background:linear-gradient(145deg,#e5d2a7,#b39765);border-color:#71502f!important}
+.stone .effect,.relic .effect{background:linear-gradient(145deg,#dedde1,#a6a6b1);border-color:#6e718a!important}
+.wax .effect{background:linear-gradient(145deg,#f1dfc6,#cba28c);border-color:#a64d40!important}
+@media(max-width:700px){
+ .top-badge{width:41px;height:41px}
+ .stat{height:42px!important}
+ .effect{min-height:58px}
+}
+@media(max-width:430px){
+ .specimen{padding:9px 9px 12px!important}
+ .top-badge{width:36px;height:36px;top:9px}
+ .top-badge i{font-size:10px}
+ .top-badge b{font-size:17px}
+ .card-art{flex-basis:48%}
+ .art-figure{font-size:58px}
+ .card-info h2{font-size:17px;padding:7px 5px}
+ .subtitle{font-size:8px}
+ .effect{padding:8px 9px!important;min-height:54px}
+ .effect p{font-size:7px}
+ .stat{height:36px!important;gap:6px!important}
+ .stat i{font-size:14px}
+ .stat b{font-size:19px!important}
+}
