@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10172b">
   <title>Прототип карты существа</title>
-  <link rel="stylesheet" href="styles.css?v=parchment-six-2">
+  <link rel="stylesheet" href="styles.css?v=parchment-layouts-six-3">
 </head>
 <body>
   <main class="workspace">
@@ -82,12 +82,12 @@
     <script>
       (() => {
         const designs = [
-          { id: "archive", name: "01 · Архивный лист", className: "theme-parchment-archive" },
-          { id: "cartographer", name: "02 · Атлас картографа", className: "theme-parchment-cartographer" },
-          { id: "alchemy", name: "03 · Алхимический фолиант", className: "theme-parchment-alchemy" },
-          { id: "herbarium", name: "04 · Королевский гербарий", className: "theme-parchment-herbarium" },
-          { id: "burnt", name: "05 · Обожжённая рукопись", className: "theme-parchment-burnt" },
-          { id: "sunatlas", name: "06 · Солнечный атлас", className: "theme-parchment-sunatlas" }
+          { id: "engraver", name: "01 · Гравёрная мастерская", className: "theme-layout-engraver" },
+          { id: "fieldnotes", name: "02 · Полевой дневник", className: "theme-layout-fieldnotes" },
+          { id: "ledger", name: "03 · Реестр существ", className: "theme-layout-ledger" },
+          { id: "specimen", name: "04 · Музейный образец", className: "theme-layout-specimen" },
+          { id: "scroll", name: "05 · Старинный свиток", className: "theme-layout-scroll" },
+          { id: "charcoal", name: "06 · Чёрный мрамор", className: "theme-layout-charcoal" }
         ];
         const gallery = document.getElementById("designGallery");
         const template = document.getElementById("cardTemplate");
