@@ -2809,3 +2809,34 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
     inset 0 0 0 3px #9a795044,
     inset 0 -3px 8px #70533322;
 }
+
+
+/* 86 · Узкий многослойный тёмный торец вокруг светлой лицевой пластины. */
+.creature-card.theme-idea-31,.creature-card.theme-idea-32,.creature-card.theme-idea-33,
+.creature-card.theme-idea-34,.creature-card.theme-idea-35,.creature-card.theme-idea-36{
+  border:1px solid #100b07;
+  border-radius:17px;
+  box-shadow:
+    0 2px 0 #090604,
+    0 4px 0 #4a3320,
+    0 6px 0 #17100b,
+    0 8px 0 #65482d,
+    0 11px 0 #17100b,
+    0 19px 30px #000b,
+    inset 0 1px 0 #c9a97966,
+    inset 1px 0 0 #08060488,
+    inset -1px 0 0 #08060488;
+}
+/* Крышка не раздувает рамку наружными тенями: весь её периметр остаётся видимым. */
+.creature-card.theme-idea-31:before,.creature-card.theme-idea-32:before,.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,.creature-card.theme-idea-35:before,.creature-card.theme-idea-36:before{
+  inset:8px;
+  border:1px solid #d0b98e;
+  border-radius:11px;
+  box-shadow:
+    inset 0 1px 0 #fff9e9,
+    inset 0 0 0 2px #f4e7cd,
+    inset 0 0 0 3px #8f7048aa,
+    inset 0 0 0 4px #fff3dc66,
+    inset 0 -3px 7px #75553233;
+}
