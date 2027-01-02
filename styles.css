@@ -156,3 +156,85 @@ footer{display:flex;justify-content:space-between;margin-top:48px;padding-top:17
 .card[hidden]{display:none}
 .card:focus-visible{outline:2px solid #e1c38a;outline-offset:5px}
 @media(max-width:580px){.gallery-tools{gap:10px}.search-box{order:2;width:100%;margin-left:0}.result-count{order:3}}
+
+/* SERIES 02 — twenty fresh compositions; art receives the majority of the card face */
+.series-divider{margin:58px 0 24px;padding:22px 0 18px;border-top:1px solid #c6a66f55;border-bottom:1px solid #c6a66f35}
+.series-divider>span{color:#c6a66f;font-size:8px;font-weight:800;letter-spacing:.2em}
+.series-divider h2{margin:7px 0 5px;color:#f1e8d9;font:600 32px/1 "Cormorant Garamond",Georgia,serif}
+.series-divider h2 em{color:#c8a873;font-weight:500}
+.series-divider p{margin:0;color:#a99a80;font-size:11px;line-height:1.6}
+.card-v2{padding:8px;aspect-ratio:.685/1}
+.card-v2 .card-inner{display:grid;grid-template-rows:12px minmax(0,1fr) auto auto auto 10px;gap:5px;padding:2px 3px 4px}
+.card-v2 .card-top{height:12px;min-height:12px}
+.card-v2 .v2-scene{position:relative;isolation:isolate;min-height:0;overflow:hidden;grid-row:2;border:7px solid var(--edge);border-radius:48% 48% 9px 9px / 18% 18% 8px 8px;background:radial-gradient(ellipse at 50% 42%,var(--scene-light),var(--scene-dark) 75%);box-shadow:0 2px 0 #fff2d8,0 5px 0 var(--edge),0 9px 13px #0009,inset 0 2px 4px #fff5,inset 0 -15px 20px #0008}
+.card-v2 .v2-scene:before{content:"";position:absolute;inset:7px;border:1px solid #fff5;border-radius:inherit;pointer-events:none}
+.card-v2 .v2-scene:after{content:"";position:absolute;inset:0;background:linear-gradient(140deg,#fff3,transparent 35%,transparent 72%,#0005);pointer-events:none}
+.card-v2 .shape-main,.card-v2 .shape-side,.card-v2 .shape-glow{position:absolute;display:block}
+.card-v2 .shape-main{z-index:2;left:27%;top:17%;width:47%;height:66%;border-radius:48% 48% 34% 34%;background:linear-gradient(120deg,#fff8,var(--figure) 35%,var(--figure-dark));box-shadow:0 12px 20px #0008,inset 5px 0 9px #fff5;clip-path:var(--shape-clip,none)}
+.card-v2 .shape-side{z-index:1;left:7%;bottom:8%;width:86%;height:26%;border-radius:50%;background:var(--scene-side);filter:blur(1px);opacity:.8;transform:rotate(-9deg)}
+.card-v2 .shape-glow{z-index:1;right:9%;top:9%;width:38%;aspect-ratio:1;border:2px solid var(--glow);border-radius:50%;box-shadow:0 0 25px var(--glow),inset 0 0 18px var(--glow);opacity:.75}
+.card-v2 .scene-caption{position:absolute;z-index:5;left:10px;bottom:8px;color:#fff0d0;font-size:6px;font-weight:800;letter-spacing:.2em;text-shadow:0 2px 4px #000}
+.card-v2 .nameplate{grid-row:3;min-height:38px;padding:4px 7px}
+.card-v2 .nameplate h3{font-size:clamp(13px,1.15vw,17px)}
+.card-v2 .rule{grid-row:4;flex-basis:auto;min-height:49px;padding:6px 8px}
+.card-v2 .rule p{margin-top:3px;font-size:clamp(7px,.68vw,9px);line-height:1.25}
+.card-v2 .stats{grid-row:5;min-height:35px;flex-basis:auto;gap:3px}
+.card-v2 .stats b{font-size:18px}
+.card-v2 .stats small{font-size:5px}
+.card-v2 .card-foot{grid-row:6}
+.card-v2:nth-child(2n) .v2-scene{border-radius:10px 48% 10px 48%}
+.card-v2:nth-child(3n) .v2-scene{border-radius:8px;clip-path:polygon(7% 0,93% 0,100% 13%,94% 100%,6% 100%,0 13%)}
+.card-v2:nth-child(4n) .v2-scene{border-radius:50%;margin:4px 12px}
+.card-v2:nth-child(5n) .v2-scene{border-width:9px;border-radius:5px 5px 42% 42%}
+.card-v2:nth-child(6n) .v2-scene{border-radius:18px 18px 4px 4px;transform:skewY(-1deg)}
+.card-v2:nth-child(7n) .nameplate{border-radius:18px 3px 18px 3px;transform:rotate(-1deg)}
+.card-v2:nth-child(8n) .nameplate{border-left:5px double #826b48;border-right:5px double #826b48}
+.card-v2:nth-child(9n) .rule{border-radius:12px 3px 12px 3px}
+.card-v2:nth-child(10n) .stats{grid-template-columns:1fr 1fr;grid-template-areas:"cost speed" "attack health";grid-template-rows:1fr 1fr;min-height:54px}
+.card-v2:nth-child(10n) .cost{grid-area:cost}.card-v2:nth-child(10n) .speed{grid-area:speed}.card-v2:nth-child(10n) .attack{grid-area:attack}.card-v2:nth-child(10n) .health{grid-area:health}
+.card-v2:nth-child(7n) .stats{grid-template-columns:1fr 1fr 1fr;grid-template-areas:"cost attack health" "speed speed speed";grid-template-rows:1.2fr .8fr;min-height:49px}
+.card-v2:nth-child(7n) .cost{grid-area:cost}.card-v2:nth-child(7n) .speed{grid-area:speed}.card-v2:nth-child(7n) .attack{grid-area:attack}.card-v2:nth-child(7n) .health{grid-area:health}
+.card-v2:nth-child(4n) .stats{grid-template-columns:1fr 1fr;grid-template-areas:"attack health" "cost speed";grid-template-rows:1.2fr .8fr;min-height:49px}
+.card-v2:nth-child(4n) .cost{grid-area:cost}.card-v2:nth-child(4n) .speed{grid-area:speed}.card-v2:nth-child(4n) .attack{grid-area:attack}.card-v2:nth-child(4n) .health{grid-area:health}
+.card-v2:nth-child(3n) .stats{grid-template-columns:.75fr 1fr 1fr;grid-template-areas:"cost attack health" "cost speed speed";grid-template-rows:1fr 1fr;min-height:49px}
+.card-v2:nth-child(3n) .cost{grid-area:cost}.card-v2:nth-child(3n) .speed{grid-area:speed}.card-v2:nth-child(3n) .attack{grid-area:attack}.card-v2:nth-child(3n) .health{grid-area:health}
+.material-silver{--edge:#737e88;--scene-light:#b7c4ce;--scene-dark:#26313e;--scene-side:#647f96;--figure:#d8e2e6;--figure-dark:#627988;--glow:#f1e2b3;--shape-clip:polygon(50% 0,85% 24%,76% 75%,50% 100%,24% 75%,15% 24%)}
+.material-bone{--edge:#82765e;--scene-light:#b5a98c;--scene-dark:#302b27;--scene-side:#8e795a;--figure:#e1d4b4;--figure-dark:#655a49;--glow:#d6c49b;--shape-clip:polygon(20% 0,80% 0,100% 30%,72% 55%,85% 100%,15% 100%,28% 55%,0 30%)}
+.material-moss{--edge:#435c37;--scene-light:#8a9b61;--scene-dark:#1b2c23;--scene-side:#557443;--figure:#c6c47a;--figure-dark:#4c6339;--glow:#d5d48a;--shape-clip:polygon(50% 0,88% 24%,100% 65%,65% 100%,35% 100%,0 65%,12% 24%)}
+.material-storm{--edge:#52677c;--scene-light:#a2c5d9;--scene-dark:#1d2c48;--scene-side:#6688a5;--figure:#e2e7db;--figure-dark:#5b718f;--glow:#d9edff;--shape-clip:polygon(50% 0,62% 35%,100% 25%,68% 57%,82% 100%,40% 72%,0 80%,34% 48%)}
+.material-jade{--edge:#477b69;--scene-light:#b4d5ad;--scene-dark:#173c39;--scene-side:#579a83;--figure:#d8e8bd;--figure-dark:#4d826f;--glow:#d9f0ba;--shape-clip:polygon(50% 0,78% 25%,100% 25%,75% 52%,85% 100%,15% 100%,25% 52%,0 25%,22% 25%)}
+.material-sand{--edge:#9b7041;--scene-light:#d9b36e;--scene-dark:#4c3020;--scene-side:#a87a45;--figure:#e9c78b;--figure-dark:#87522f;--glow:#ffe0a0;--shape-clip:polygon(20% 0,80% 0,100% 40%,60% 60%,75% 100%,25% 100%,40% 60%,0 40%)}
+.material-ink{--edge:#48404f;--scene-light:#85758f;--scene-dark:#1b1a27;--scene-side:#51435f;--figure:#d3c0b3;--figure-dark:#5a475e;--glow:#e3d3f5;--shape-clip:polygon(50% 0,100% 20%,78% 50%,100% 85%,50% 100%,0 85%,22% 50%,0 20%)}
+.material-crystal{--edge:#7195a3;--scene-light:#b7e0e4;--scene-dark:#23435a;--scene-side:#6b9eaa;--figure:#e4f5e8;--figure-dark:#6d9eac;--glow:#f2ffff;--shape-clip:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.material-copper{--edge:#9a633e;--scene-light:#d8a46a;--scene-dark:#422a20;--scene-side:#a96942;--figure:#f0c28a;--figure-dark:#8b4d31;--glow:#ffe1a2;--shape-clip:polygon(50% 0,100% 22%,82% 100%,18% 100%,0 22%)}
+.material-coral{--edge:#9b645a;--scene-light:#e6b1a0;--scene-dark:#462936;--scene-side:#b66d72;--figure:#f5d2ae;--figure-dark:#a45d62;--glow:#ffe0c8;--shape-clip:polygon(50% 0,65% 25%,100% 40%,72% 65%,65% 100%,35% 100%,28% 65%,0 40%,35% 25%)}
+.material-ember{--edge:#8b4a2c;--scene-light:#e9a14e;--scene-dark:#3b1718;--scene-side:#a8422d;--figure:#ffd18a;--figure-dark:#9a3926;--glow:#ffdb85;--shape-clip:polygon(50% 0,80% 42%,70% 100%,30% 100%,20% 42%)}
+.material-bark{--edge:#685039;--scene-light:#a48b5c;--scene-dark:#29261b;--scene-side:#796244;--figure:#c8aa79;--figure-dark:#58432e;--glow:#e5c58a;--shape-clip:polygon(35% 0,65% 0,100% 30%,75% 100%,25% 100%,0 30%)}
+.material-mirror{--edge:#687b86;--scene-light:#c0d1d5;--scene-dark:#293b4a;--scene-side:#839ba5;--figure:#f0f1e7;--figure-dark:#748c99;--glow:#fff;--shape-clip:polygon(50% 0,100% 20%,80% 80%,50% 100%,20% 80%,0 20%)}
+.material-violet{--edge:#5b477d;--scene-light:#a18ac8;--scene-dark:#201b39;--scene-side:#69568e;--figure:#ded1ef;--figure-dark:#65518a;--glow:#e5d4ff;--shape-clip:polygon(50% 0,90% 25%,75% 75%,50% 100%,25% 75%,10% 25%)}
+.material-granite{--edge:#68645f;--scene-light:#9b9991;--scene-dark:#282c30;--scene-side:#6c7778;--figure:#d1c9b7;--figure-dark:#626b6c;--glow:#eee2c5;--shape-clip:polygon(15% 0,85% 0,100% 70%,65% 100%,35% 100%,0 70%)}
+.material-fern{--edge:#52734c;--scene-light:#b2c28a;--scene-dark:#203a2a;--scene-side:#698d54;--figure:#d8dfaa;--figure-dark:#557b4b;--glow:#e5f2b5;--shape-clip:polygon(50% 0,70% 30%,100% 20%,76% 55%,82% 100%,50% 75%,18% 100%,24% 55%,0 20%,30% 30%)}
+.material-glass{--edge:#6d8b9b;--scene-light:#b9e1ed;--scene-dark:#273a57;--scene-side:#6a9eb1;--figure:#e6f6f1;--figure-dark:#739bb0;--glow:#d4f7ff;--shape-clip:polygon(50% 0,100% 35%,80% 100%,20% 100%,0 35%)}
+.material-clock{--edge:#8b6b43;--scene-light:#d2ae73;--scene-dark:#382a20;--scene-side:#94734b;--figure:#e6c991;--figure-dark:#785532;--glow:#ffdf9a;--shape-clip:polygon(50% 0,85% 15%,85% 85%,50% 100%,15% 85%,15% 15%)}
+.material-snow{--edge:#849da6;--scene-light:#d5e6e6;--scene-dark:#354b60;--scene-side:#8eabb6;--figure:#f4f6eb;--figure-dark:#849cae;--glow:#fff;--shape-clip:polygon(50% 0,65% 30%,100% 40%,70% 65%,80% 100%,20% 100%,30% 65%,0 40%,35% 30%)}
+.material-honey{--edge:#98703a;--scene-light:#e8c36f;--scene-dark:#4b2e19;--scene-side:#bd883c;--figure:#ffe1a0;--figure-dark:#a36a2e;--glow:#ffefad;--shape-clip:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.scene-moon .shape-main{border-radius:50%;height:55%;top:20%;clip-path:none}
+.scene-bone .shape-main{border-radius:35% 35% 10% 10%}
+.scene-cap .shape-main{border-radius:60% 60% 20% 20%;height:43%;top:32%}
+.scene-wings .shape-main{clip-path:polygon(50% 0,62% 35%,100% 0,80% 65%,55% 100%,45% 100%,20% 65%,0 0,38% 35%)}
+.scene-coil .shape-main{border-radius:50%;width:55%;height:55%;top:22%;left:23%;clip-path:none}
+.scene-mask .shape-main{border-radius:48% 48% 35% 35%}
+.scene-antlers .shape-main{clip-path:polygon(50% 0,60% 25%,100% 0,76% 40%,100% 70%,60% 62%,50% 100%,40% 62%,0 70%,24% 40%,0 0,40% 25%)}
+.scene-hammer .shape-main{width:54%;height:62%;left:23%;clip-path:polygon(5% 0,95% 0,95% 35%,65% 35%,65% 100%,35% 100%,35% 35%,5% 35%)}
+.scene-wave .shape-main{border-radius:55% 45% 20% 70%;transform:rotate(-25deg)}
+.scene-flame .shape-main{clip-path:polygon(50% 0,72% 30%,100% 55%,75% 100%,25% 100%,0 55%,28% 30%)}
+.scene-claw .shape-main{clip-path:polygon(0 0,40% 25%,50% 0,60% 25%,100% 0,75% 100%,25% 100%)}
+.scene-shield .shape-main{clip-path:polygon(0 0,100% 0,85% 70%,50% 100%,15% 70%)}
+.scene-moth .shape-main{clip-path:polygon(50% 30%,100% 0,85% 65%,50% 100%,15% 65%,0 0)}
+.scene-pick .shape-main{clip-path:polygon(0 10%,100% 0,65% 35%,55% 100%,35% 100%,40% 38%)}
+.scene-leaf .shape-main{border-radius:0 100% 0 100%;transform:rotate(-35deg)}
+.scene-fang .shape-main{clip-path:polygon(0 0,100% 0,65% 100%,50% 75%,35% 100%)}
+.scene-gear .shape-main{border-radius:50%;clip-path:polygon(40% 0,60% 0,65% 20%,85% 15%,100% 35%,85% 50%,100% 65%,80% 85%,60% 80%,50% 100%,35% 80%,15% 85%,0 65%,15% 50%,0 35%,20% 15%,40% 20%)}
+.scene-cloak .shape-main{clip-path:polygon(30% 0,70% 0,100% 100%,0 100%)}
+.scene-crown .shape-main{clip-path:polygon(0 15%,25% 45%,35% 0,50% 40%,65% 0,75% 45%,100% 15%,85% 100%,15% 100%)}
+@media(max-width:580px){.card-v2 .card-inner{gap:4px}.card-v2 .rule{min-height:46px;padding:5px 6px}.card-v2 .rule p{font-size:7px}.card-v2 .stats b{font-size:16px}.card-v2 .stats small{font-size:4.5px}.card-v2 .nameplate{min-height:34px}.card-v2 .nameplate h3{font-size:13px}.card-v2 .card-foot{font-size:4px}}
