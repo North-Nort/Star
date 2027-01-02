@@ -238,3 +238,5 @@ footer{display:flex;justify-content:space-between;margin-top:48px;padding-top:17
 .scene-cloak .shape-main{clip-path:polygon(30% 0,70% 0,100% 100%,0 100%)}
 .scene-crown .shape-main{clip-path:polygon(0 15%,25% 45%,35% 0,50% 40%,65% 0,75% 45%,100% 15%,85% 100%,15% 100%)}
 @media(max-width:580px){.card-v2 .card-inner{gap:4px}.card-v2 .rule{min-height:46px;padding:5px 6px}.card-v2 .rule p{font-size:7px}.card-v2 .stats b{font-size:16px}.card-v2 .stats small{font-size:4.5px}.card-v2 .nameplate{min-height:34px}.card-v2 .nameplate h3{font-size:13px}.card-v2 .card-foot{font-size:4px}}
+
+.series-divider{grid-column:1/-1}
