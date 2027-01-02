@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&family=Alegreya+SC:wght@500;600;700&family=Cinzel:wght@500;600;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Marcellus&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&family=Alegreya+SC:wght@500;600;700&family=Cinzel:wght@500;600;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IM+Fell+English+SC&family=Manrope:wght@400;500;600;700;800&family=Marcellus&family=Spectral:wght@400;500;600;700&display=swap');
 :root{color-scheme:dark;--gold:#e4ca8b;--muted:#9baac0}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 8%,#263955 0%,#101a2b 44%,#080e19 100%);color:#f3ecdc;font-family:Manrope,sans-serif}
@@ -749,3 +749,110 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .workspace-header h1,.picker-heading h2{font-family:"Cinzel Decorative","Cinzel",Georgia,serif}
 .creature-card:not(.theme-layout-charcoal) .creature-kind{font-family:"Alegreya SC",Georgia,serif}
 .creature-card:not(.theme-layout-charcoal) .effect-panel p{font-family:"Alegreya",Georgia,serif}
+
+
+/* Чёрный мрамор — угольный сланец с прожилками, патиной и арочным окном */
+.theme-layout-charcoal{
+  border-color:#90765c;
+  background-color:#202426;
+  background-image:
+    radial-gradient(ellipse at 14% 12%,#d7c6a51c 0,transparent 28%),
+    radial-gradient(ellipse at 86% 76%,#9fa9a31a 0,transparent 32%),
+    radial-gradient(ellipse at 55% 48%,#080d0f66 0,transparent 66%),
+    linear-gradient(119deg,transparent 0 17%,#c9b99b0b 17.2%,transparent 17.8% 43%,#c9b99b0a 43.2%,transparent 43.8% 100%),
+    repeating-linear-gradient(153deg,transparent 0 22px,#d8d0bd0b 23px,#d8d0bd0b 24px,transparent 25px 48px),
+    repeating-linear-gradient(27deg,#00000024 0 1px,transparent 1px 6px),
+    repeating-linear-gradient(91deg,#ffffff06 0 1px,transparent 1px 9px),
+    linear-gradient(132deg,#494a47 0%,#303536 31%,#24292b 63%,#171c1e 100%);
+  box-shadow:0 26px 72px #000d,inset 0 1px 0 #ffffff20,inset 0 0 0 3px #111719,inset 0 0 0 5px #987354,inset 0 0 0 7px #373b3a,inset 0 -6px 15px #000c;
+}
+.theme-layout-charcoal:before{
+  inset:10px;border:1px solid #bd987066;border-radius:6px;z-index:0;
+  box-shadow:inset 0 0 22px #00000018;
+}
+.theme-layout-charcoal:after{
+  content:"";position:absolute;inset:15px;pointer-events:none;border:1px solid #d1b18a22;
+  border-radius:4px;z-index:0;
+  background:
+    linear-gradient(153deg,transparent 0 22%,#c4a47b0a 22.2%,transparent 22.8% 100%),
+    linear-gradient(27deg,transparent 0 72%,#c4a47b0a 72.2%,transparent 72.8% 100%);
+}
+.theme-layout-charcoal .creature-kind-panel{
+  position:relative;grid-row:1;height:25px;margin:0 22px;
+  border:1px solid #a17b58;border-radius:3px;
+  background:
+    linear-gradient(90deg,transparent 0,#262a29 10%,#514334 50%,#262a29 90%,transparent 100%);
+  box-shadow:inset 0 0 0 2px #191d1d,inset 0 1px 0 #e7c79b33,0 2px 5px #0006;
+}
+.theme-layout-charcoal .creature-kind-panel:before,
+.theme-layout-charcoal .creature-kind-panel:after{
+  content:"";position:absolute;top:50%;width:5px;height:5px;
+  border:1px solid #d1ad80;background:#282b29;transform:translateY(-50%) rotate(45deg);
+}
+.theme-layout-charcoal .creature-kind-panel:before{left:6px}
+.theme-layout-charcoal .creature-kind-panel:after{right:6px}
+.theme-layout-charcoal .kind-rule{display:none}
+.theme-layout-charcoal .creature-kind{
+  color:#e7cda8;font:600 10px "Alegreya SC",Georgia,serif;
+  letter-spacing:.19em;text-shadow:0 1px 4px #000;
+}
+.theme-layout-charcoal .art-frame{
+  grid-row:2;height:auto;position:relative;isolation:isolate;overflow:hidden;
+  border:2px solid #a17b58;
+  border-radius:48% 48% 5px 5px / 19% 19% 5px 5px;
+  background:
+    radial-gradient(ellipse at 50% 43%,#947958 0%,#5b594d 34%,#343c39 68%,#1d2525 100%),
+    linear-gradient(145deg,#353a37,#171d1e);
+  box-shadow:
+    inset 0 0 0 4px #252a27,
+    inset 0 0 0 6px #b58b6266,
+    inset 0 0 38px #090e0e,
+    0 5px 12px #000b;
+}
+.theme-layout-charcoal .art-frame:before{
+  content:"";position:absolute;inset:7px;z-index:4;pointer-events:none;
+  border:1px solid #c2a27a99;
+  border-radius:inherit;
+  box-shadow:inset 0 0 18px #0009;
+}
+.theme-layout-charcoal .art-frame:after{
+  content:"";position:absolute;inset:0;z-index:3;pointer-events:none;
+  background:
+    linear-gradient(125deg,#fff2d00d 0 18%,transparent 34% 72%,#00000030 100%),
+    repeating-linear-gradient(12deg,transparent 0 13px,#e6d3b008 14px,transparent 15px 29px);
+}
+.theme-layout-charcoal .art-stars{opacity:.42}
+.theme-layout-charcoal .art-ring{border-color:#d6b98b99}
+.theme-layout-charcoal .ring-back{border-color:#aab1a599}
+.theme-layout-charcoal .art-caption{
+  bottom:15px;color:#e5cfad;font:600 7px "Alegreya SC",serif;letter-spacing:.25em;
+}
+.theme-layout-charcoal .creature-name-panel{
+  position:relative;min-height:44px;margin:0;border:1px solid #8e765d;border-radius:3px;
+  background:
+    linear-gradient(90deg,#282b29,#555047 18%,#45433d 50%,#555047 82%,#282b29);
+  box-shadow:inset 0 0 0 2px #222725,inset 0 1px 0 #e5d0ae22,0 2px 5px #0007;
+}
+.theme-layout-charcoal .creature-name{
+  color:#ead9bb;font:600 21px "Cormorant Garamond",Georgia,serif;
+  letter-spacing:.015em;text-shadow:0 2px 5px #0009;
+}
+.theme-layout-charcoal .effect-panel{
+  position:relative;min-height:0;margin:0;padding:12px 14px;
+  border:1px solid #77766d;border-top:2px solid #a17c59;border-left:3px solid #a17c59;
+  border-radius:3px;
+  background:
+    repeating-linear-gradient(0deg,transparent 0 23px,#d4c7ad12 23px 24px),
+    radial-gradient(ellipse at 10% 0%,#c2b49b12,transparent 55%),
+    linear-gradient(145deg,#343a39,#242a2b 75%,#1d2324);
+  box-shadow:inset 0 0 0 2px #191f20,inset 0 0 22px #0005,0 2px 5px #0005;
+}
+.theme-layout-charcoal .effect-panel p{
+  margin:0;color:#d4c9b5;font:500 13px/1.58 "Spectral",Georgia,serif;
+  letter-spacing:.005em;
+}
+.theme-layout-charcoal .corner-stat strong{font-family:"Cinzel",Georgia,serif}
+.workspace-header h1,.picker-heading h2{font-family:"Cinzel",Georgia,serif}
+.creature-card:not(.theme-layout-charcoal) .creature-kind{font-family:"Alegreya SC",Georgia,serif}
+.creature-card:not(.theme-layout-charcoal) .creature-name{font-family:"Cormorant Garamond",Georgia,serif}
+.creature-card:not(.theme-layout-charcoal) .effect-panel p{font-family:"Spectral",Georgia,serif}
