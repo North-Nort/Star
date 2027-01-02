@@ -5,21 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10172b">
   <title>Прототип карты существа</title>
-  <link rel="stylesheet" href="styles.css?v=wood-paper-119">
+  <link rel="stylesheet" href="styles.css?v=dark-layers-120">
 </head>
 <body>
   <main class="workspace">
     <header class="workspace-header">
       <p class="eyebrow">СЕРДЦЕ МИРОЗДАНИЯ · РЕДАКТОР КАРТ</p>
       <h1>Карта существа</h1>
-      <p class="intro">6 вариантов пергаментной лицевой пластины на разных тёмных многослойных основах. Матч пока отключён.</p>
+      <p class="intro">6 новых вариантов пергаментной лицевой пластины на более сложных тёмных многослойных основах. Матч пока отключён.</p>
     </header>
 
     <section class="design-picker" aria-label="Выбор дизайна карты">
       <div class="picker-heading">
         <p class="eyebrow">МАСТЕРСКАЯ КАРТ · 6 НОВЫХ ЗАДНИКОВ</p>
         <h2>Выбери оформление карты</h2>
-        <p>Светлый пергамент поверх шести разных тёмных сердечников: стекло, сланец, сталь, дерево, керамика и композит.</p>
+        <p>Светлый пергамент поверх шести новых тёмных сердечников: базальт и железо, сланец, обожжённый дуб, чернёная бронза, кожа на чёрной основе и многослойный переплётный картон.</p>
       </div>
       <div class="design-gallery" id="designGallery"></div>
       <div class="picker-actions">
@@ -82,12 +82,12 @@
     <script>
       (() => {
         const designs = [
-  { id: "idea-31", name: "01 · Обсидиан", className: "theme-idea-31" },
-  { id: "idea-32", name: "02 · Слоёный сланец", className: "theme-idea-32" },
-  { id: "idea-33", name: "03 · Кованое железо", className: "theme-idea-33" },
-  { id: "idea-34", name: "04 · Чёрный дуб", className: "theme-idea-34" },
-  { id: "idea-35", name: "05 · Тёмная керамика", className: "theme-idea-35" },
-  { id: "idea-36", name: "06 · Сотовый композит", className: "theme-idea-36" }
+  { id: "idea-31", name: "01 · Базальт и железо", className: "theme-idea-31" },
+  { id: "idea-32", name: "02 · Ночной сланец", className: "theme-idea-32" },
+  { id: "idea-33", name: "03 · Обожжённый дуб", className: "theme-idea-33" },
+  { id: "idea-34", name: "04 · Чернёная бронза", className: "theme-idea-34" },
+  { id: "idea-35", name: "05 · Кожа и чёрный картон", className: "theme-idea-35" },
+  { id: "idea-36", name: "06 · Слоёный переплёт", className: "theme-idea-36" }
 ];
         const gallery = document.getElementById("designGallery");
         const template = document.getElementById("cardTemplate");
