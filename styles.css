@@ -4131,3 +4131,17 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .creature-card.theme-idea-34 > .art-frame{
   margin-top:0 !important;
 }
+
+
+/* Вариант 04: выступ под ману остаётся выше основной верхней кромки карты. */
+.creature-card.theme-idea-34{
+  clip-path:polygon(
+    0 9%, 0 4.5%, .8% 2.5%, 2.5% 1%, 14.5% 1%,
+    16.5% 1.8%, 18% 3.5%, 18% 7%, 19.5% 9%,
+    100% 9%, 100% 100%, 0 100%
+  );
+  padding-top:49px;
+}
+.creature-card.theme-idea-34>.corner-stat.mana{
+  top:0;left:0;right:auto;bottom:auto;
+}
