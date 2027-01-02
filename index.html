@@ -27,7 +27,18 @@
 
   <section class="section-head" id="collection">
     <div><span class="section-kicker">ПОЛЕВЫЕ ЗАПИСИ / 01—10</span><h2>Коллекция существ</h2></div>
-    <p>Наведите на карту, чтобы рассмотреть объём и детали.</p>
+    <p>Десять разных композиций. Сравнивайте расположение статов, материалы и рамки.</p>
+  </section>
+  <section class="gallery-tools" aria-label="Фильтры коллекции">
+    <div class="filter-list" role="group" aria-label="Фильтр по материалу">
+      <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Все <span>10</span></button>
+      <button class="filter-chip" type="button" data-filter="organic" aria-pressed="false">Органика</button>
+      <button class="filter-chip" type="button" data-filter="mineral" aria-pressed="false">Минералы</button>
+      <button class="filter-chip" type="button" data-filter="crafted" aria-pressed="false">Металл и лак</button>
+      <button class="filter-chip" type="button" data-filter="elemental" aria-pressed="false">Стихии</button>
+    </div>
+    <label class="search-box"><span>⌕</span><input id="card-search" type="search" placeholder="Найти карту…" autocomplete="off"><kbd> / </kbd></label>
+    <p class="result-count" aria-live="polite">Показано <b id="visible-count">10</b> из 10</p>
   </section>
 
   <section class="card-grid" aria-label="Десять концепций карт">
@@ -122,7 +133,7 @@
     <article class="card sea">
       <div class="card-inner">
         <div class="card-top"><span>THE DROWNED KINGDOM</span><span>№ 009 <b>≈</b></span></div>
-        <div class="nameplate"><div><h3>Морской химера</h3><small>ЧУДОВИЩЕ · ГЛУБИНА</small></div><span class="rarity">✦✦✦</span></div>
+        <div class="nameplate"><div><h3>Морская химера</h3><small>ЧУДОВИЩЕ · ГЛУБИНА</small></div><span class="rarity">✦✦✦</span></div>
         <div class="art art-leviathan"><div class="sea-moon"></div><div class="sea-waves"></div><div class="leviathan"><i></i></div><span class="art-word">TIDEBORN</span><span class="art-index">IX</span></div>
         <div class="rule"><span class="rule-label">ПРИЛИВ · ПЕРЕМЕЩЕНИЕ</span><p>После перемещения наносит 1 урон всем соседним вражеским существам.</p></div>
         <div class="stats"><div class="cost"><small>МАНА</small><b>5</b></div><div class="speed"><small>СКОРОСТЬ</small><b>3</b></div><div class="attack"><small>АТАКА</small><b>4</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>6</b></div></div>
@@ -143,5 +154,5 @@
   </section>
   <footer><span>STAR TCG · ARTIFACT STUDY</span><span>ФОРМА СЛЕДУЕТ ЗА ИСТОРИЕЙ <b>✧</b></span></footer>
 </main>
-</body>
+  <script src="game.js" defer></script>\n</body>
 </html>
