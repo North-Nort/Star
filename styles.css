@@ -2939,3 +2939,90 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
     inset 0 1px 0 #e7f0f077,inset 0 0 0 2px #070c10,inset 0 0 0 3px #82939b66,inset 0 -5px 12px #000;
 }
 .creature-card.theme-idea-36:before{border-radius:10px;border-color:#a8b7bc;box-shadow:inset 0 1px 0 #fff9,inset 0 0 0 2px #d9e3e455,inset 0 -4px 8px #0009}
+
+
+/* 101–106 · Новая шестёрка тёмных подложек.
+   У всех карт одинаковая рамка арта — форма пятого варианта.
+   Меняется только конструкция и фактура тёмной несущей основы. */
+
+/* 01 · Обсидиан: глянцевое вулканическое стекло, глубокие скосы и тонкий световой кант. */
+.creature-card.theme-idea-31{
+ border:1px solid #050608;border-radius:15px;
+ background-color:#090b0f;
+ background-image:
+  linear-gradient(135deg,#ffffff20 0 1px,transparent 1px 18px),
+  linear-gradient(315deg,#000 0 12%,transparent 12% 86%,#83909a44 87%,transparent 89%),
+  linear-gradient(90deg,#030407,#46505b 1.5%,#151a22 5%,#05070b 17%,#202832 50%,#05070b 83%,#4a5660 98%,#030407);
+ box-shadow:0 1px 0 #000,0 2px 0 #7b8996,0 4px 0 #080a0e,0 6px 0 #303b47,0 9px 0 #05070a,0 13px 0 #1a222b,0 22px 34px #000e,inset 0 1px 0 #e9f3ff77,inset 0 0 0 2px #030509,inset 0 0 0 3px #a9bac655,inset 0 -7px 12px #000;
+}
+.creature-card.theme-idea-31:before{inset:8px;border:1px solid #aebdca;border-radius:10px;box-shadow:0 0 0 2px #07090d,0 0 0 3px #53616d,inset 0 1px 0 #fff9,inset 0 0 0 2px #b9c9d044}
+
+/* 02 · Слоёный сланец: чередующиеся минеральные пластины с рваными прожилками. */
+.creature-card.theme-idea-32{
+ border:1px solid #090a0b;border-radius:13px;
+ background-color:#17191a;
+ background-image:
+  repeating-linear-gradient(176deg,transparent 0 5px,#d5d0c51b 6px,#050606 7px,transparent 8px 12px),
+  linear-gradient(90deg,#070808,#77766d 2%,#282a29 7%,#101212 20%,#363936 51%,#101212 82%,#77766d 98%,#070808);
+ box-shadow:0 2px 0 #030404,0 4px 0 #8a8980,0 6px 0 #101212,0 9px 0 #555650,0 12px 0 #090a0a,0 20px 32px #000d,inset 0 1px 0 #f4f1e477,inset 0 0 0 2px #080909,inset 0 0 0 3px #a9a89c55,inset 0 -6px 11px #000;
+}
+.creature-card.theme-idea-32:before{inset:8px;border:1px solid #b4b1a5;border-radius:9px;box-shadow:0 0 0 2px #101111,0 0 0 3px #66675f,inset 0 1px 0 #fff8,inset 0 0 0 2px #d0cbbb44}
+
+/* 03 · Кованое железо: массивные углублённые панели и механические крепёжные точки. */
+.creature-card.theme-idea-33{
+ border:1px solid #07090a;border-radius:14px;
+ background-color:#11171b;
+ background-image:
+  radial-gradient(circle at 12px 12px,#b6c0c733 0 2px,#05080a 2.5px 4px,transparent 4.5px),
+  repeating-linear-gradient(0deg,transparent 0 27px,#020405 28px,#69778055 29px,#11181c 31px),
+  linear-gradient(90deg,#05080a,#687780 2%,#202a30 8%,#0a1014 20%,#29353b 50%,#0a1014 82%,#687780 98%,#05080a);
+ background-size:34px 34px,auto,auto;
+ box-shadow:0 1px 0 #020405,0 3px 0 #8b9aa2,0 5px 0 #0a0e11,0 8px 0 #3e4c54,0 11px 0 #080c0f,0 15px 0 #202a30,0 23px 34px #000e,inset 0 1px 0 #f2f8ff77,inset 0 0 0 2px #05080a,inset 0 0 0 4px #84939b55,inset 0 -6px 12px #000;
+}
+.creature-card.theme-idea-33:before{inset:8px;border:1px solid #aebbc0;border-radius:9px;box-shadow:0 0 0 2px #080c0f,0 0 0 4px #52616a,inset 0 1px 0 #fff9,inset 0 0 0 2px #d8e0e344}
+
+/* 04 · Чёрный дуб: тёмное древесное волокно, наборные торцевые полосы. */
+.creature-card.theme-idea-34{
+ border:1px solid #0a0705;border-radius:16px;
+ background-color:#1b100b;
+ background-image:
+  repeating-linear-gradient(2deg,transparent 0 3px,#c08a4b22 4px,#080503 5px,transparent 6px 9px),
+  repeating-linear-gradient(90deg,#080503 0 1px,transparent 1px 22px,#d2a06a18 23px,transparent 24px 39px),
+  linear-gradient(90deg,#080503,#785033 2%,#2b1b10 8%,#120b07 20%,#392517 50%,#120b07 82%,#785033 98%,#080503);
+ box-shadow:0 1px 0 #050302,0 3px 0 #a87948,0 5px 0 #130c07,0 8px 0 #68472b,0 11px 0 #0d0805,0 15px 0 #382416,0 23px 34px #000e,inset 0 1px 0 #f5d4a477,inset 0 0 0 2px #090604,inset 0 0 0 3px #9c704455,inset 0 -6px 12px #000;
+}
+.creature-card.theme-idea-34:before{inset:8px;border:1px solid #b48a5c;border-radius:11px;box-shadow:0 0 0 2px #100a06,0 0 0 3px #68482d,inset 0 1px 0 #fff8,inset 0 0 0 2px #e2bb8555}
+
+/* 05 · Тёмная керамика: гладкая глазурь, концентрические уступы и тонкий обод. */
+.creature-card.theme-idea-35{
+ border:1px solid #08070b;border-radius:19px;
+ background-color:#17121c;
+ background-image:
+  radial-gradient(ellipse at 50% 0%,#a48ab52b,transparent 55%),
+  repeating-linear-gradient(180deg,transparent 0 7px,#d6c3e01c 8px,#08060b 9px,transparent 10px 14px),
+  linear-gradient(90deg,#07060a,#786482 2%,#302438 8%,#120e17 20%,#382d40 50%,#120e17 82%,#786482 98%,#07060a);
+ box-shadow:0 2px 0 #040307,0 4px 0 #a18aaf,0 6px 0 #120e17,0 9px 0 #65516f,0 12px 0 #0b0910,0 17px 0 #382b40,0 25px 35px #000e,inset 0 1px 0 #f8eaff77,inset 0 0 0 2px #08060b,inset 0 0 0 4px #a58db155,inset 0 -7px 12px #000;
+}
+.creature-card.theme-idea-35:before{inset:8px;border:1px solid #c0a9ca;border-radius:14px;box-shadow:0 0 0 2px #100b15,0 0 0 4px #6c5877,inset 0 1px 0 #fff9,inset 0 0 0 2px #e5d2ed55}
+
+/* 06 · Сотовый композит: ячеистая структура, толстый сердечник и несколько кромок. */
+.creature-card.theme-idea-36{
+ border:1px solid #06090a;border-radius:15px;
+ background-color:#101719;
+ background-image:
+  repeating-linear-gradient(0deg,transparent 0 10px,#d4e0dc20 10px 11px,#030606 12px 13px,transparent 14px 20px),
+  repeating-linear-gradient(60deg,transparent 0 10px,#d4e0dc17 10px 11px,#030606 12px 13px,transparent 14px 20px),
+  repeating-linear-gradient(120deg,transparent 0 10px,#d4e0dc17 10px 11px,#030606 12px 13px,transparent 14px 20px),
+  linear-gradient(90deg,#040708,#60716e 2%,#1c2928 8%,#091110 20%,#293936 50%,#091110 82%,#60716e 98%,#040708);
+ box-shadow:0 1px 0 #020404,0 3px 0 #82938f,0 5px 0 #080d0c,0 8px 0 #465753,0 11px 0 #070b0a,0 15px 0 #253330,0 23px 35px #000e,inset 0 1px 0 #edf8f477,inset 0 0 0 2px #050909,inset 0 0 0 3px #91a29c55,inset 0 -7px 12px #000;
+}
+.creature-card.theme-idea-36:before{inset:8px;border:1px solid #aebdb7;border-radius:10px;box-shadow:0 0 0 2px #080d0c,0 0 0 3px #53635e,inset 0 1px 0 #fff9,inset 0 0 0 2px #d6e4dc44}
+
+/* Единая геометрия арта: точная форма пятого варианта для всех шести карт. */
+.creature-card.theme-idea-31 .art-frame,.creature-card.theme-idea-32 .art-frame,
+.creature-card.theme-idea-33 .art-frame,.creature-card.theme-idea-34 .art-frame,
+.creature-card.theme-idea-35 .art-frame,.creature-card.theme-idea-36 .art-frame{
+ clip-path:inset(0 round 18px 18px 48% 48% / 14px 14px 42% 42%);
+ border:5px solid #d5bd91;
+ border-radius:18px 18px 48% 48% / 14px 14px 42% 42%;
+}
