@@ -3712,3 +3712,62 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
     linear-gradient(145deg,#f2e7d1,#e2d2b4 58%,#d0bc98) !important;
   border-color:#8a6946 !important;
 }
+
+
+/* Geometry repair: card children are layered, but corner counters remain anchored to the card corners. */
+.creature-card.theme-idea-31 > .corner-stat,
+.creature-card.theme-idea-32 > .corner-stat,
+.creature-card.theme-idea-33 > .corner-stat,
+.creature-card.theme-idea-34 > .corner-stat,
+.creature-card.theme-idea-35 > .corner-stat,
+.creature-card.theme-idea-36 > .corner-stat{
+  position:absolute !important;
+  z-index:8 !important;
+  width:49px !important;
+  height:49px !important;
+  padding:4px !important;
+}
+.creature-card.theme-idea-31 > .corner-stat.mana,
+.creature-card.theme-idea-32 > .corner-stat.mana,
+.creature-card.theme-idea-33 > .corner-stat.mana,
+.creature-card.theme-idea-34 > .corner-stat.mana,
+.creature-card.theme-idea-35 > .corner-stat.mana,
+.creature-card.theme-idea-36 > .corner-stat.mana{top:-9px !important;left:-9px !important;right:auto !important;bottom:auto !important}
+.creature-card.theme-idea-31 > .corner-stat.speed,
+.creature-card.theme-idea-32 > .corner-stat.speed,
+.creature-card.theme-idea-33 > .corner-stat.speed,
+.creature-card.theme-idea-34 > .corner-stat.speed,
+.creature-card.theme-idea-35 > .corner-stat.speed,
+.creature-card.theme-idea-36 > .corner-stat.speed{top:-9px !important;right:-9px !important;left:auto !important;bottom:auto !important}
+.creature-card.theme-idea-31 > .corner-stat.attack,
+.creature-card.theme-idea-32 > .corner-stat.attack,
+.creature-card.theme-idea-33 > .corner-stat.attack,
+.creature-card.theme-idea-34 > .corner-stat.attack,
+.creature-card.theme-idea-35 > .corner-stat.attack,
+.creature-card.theme-idea-36 > .corner-stat.attack{bottom:-9px !important;left:-9px !important;top:auto !important;right:auto !important}
+.creature-card.theme-idea-31 > .corner-stat.health,
+.creature-card.theme-idea-32 > .corner-stat.health,
+.creature-card.theme-idea-33 > .corner-stat.health,
+.creature-card.theme-idea-34 > .corner-stat.health,
+.creature-card.theme-idea-35 > .corner-stat.health,
+.creature-card.theme-idea-36 > .corner-stat.health{bottom:-9px !important;right:-9px !important;top:auto !important;left:auto !important}
+
+/* Richer parchment face: irregular fibers, small pulp flecks and uneven aged patina. */
+.creature-card.theme-idea-31:after,
+.creature-card.theme-idea-32:after,
+.creature-card.theme-idea-33:after,
+.creature-card.theme-idea-34:after,
+.creature-card.theme-idea-35:after,
+.creature-card.theme-idea-36:after{
+  background-color:#e2d0aa !important;
+  background-image:
+    radial-gradient(ellipse at 13% 17%,#a27b4920 0 1px,transparent 2px),
+    radial-gradient(ellipse at 72% 29%,#80603a18 0 1px,transparent 3px),
+    radial-gradient(ellipse at 36% 76%,#9a74431c 0 1px,transparent 2px),
+    radial-gradient(ellipse at 88% 83%,#76542b1b 0 1.5px,transparent 3px),
+    radial-gradient(ellipse at 51% 48%,#fff8e21c 0 13%,transparent 42%),
+    repeating-linear-gradient(7deg,#896b4410 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(97deg,#765a370a 0 1px,transparent 1px 8px),
+    radial-gradient(ellipse at 18% 8%,#fff9e8 0,transparent 43%),
+    linear-gradient(145deg,#f0e3c5 0%,#e3d0aa 53%,#cdb58a 100%) !important;
+}
