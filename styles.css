@@ -2448,3 +2448,91 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .creature-card.theme-idea-35 .creature-name,.creature-card.theme-idea-36 .creature-name{
   font-size:17px;font-weight:400;line-height:1.08;letter-spacing:0;text-transform:none;
 }
+
+
+/* 67–72 · Переработка: не цветные темы, а шесть ощутимых материалов старинного переплёта. */
+.creature-card.theme-idea-31{
+  border:2px solid #8e785b;border-radius:12px;background-color:#77634b;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 180 180%22%3E%3Cfilter id=%22n%22 x=%220%22 y=%220%22 width=%22100%25%22 height=%22100%25%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.82%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%22.38%22/%3E%3C/svg%3E"),
+    repeating-linear-gradient(7deg,#f3e5c70b 0 1px,transparent 1px 3px),
+    repeating-linear-gradient(96deg,#38291b12 0 1px,transparent 1px 7px),
+    radial-gradient(ellipse at 22% 18%,#e9d8b333,transparent 48%),
+    linear-gradient(135deg,#9a8567 0%,#77634b 45%,#554633 100%);
+  background-blend-mode:soft-light,normal,normal,screen,normal;
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff6,inset 0 0 0 3px #332719,inset 0 0 0 5px #b29a7655,inset 0 0 24px #24190f99;
+}
+.creature-card.theme-idea-31:before{border-color:#d7c29b88;box-shadow:inset 0 0 0 4px #30251955,inset 0 0 0 5px #e9d9b522}
+.creature-card.theme-idea-31:after{border:1px dashed #e2d0ad66}
+
+.creature-card.theme-idea-32{
+  border:2px solid #76583d;border-radius:10px;background-color:#493426;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 180 180%22%3E%3Cfilter id=%22n%22 x=%220%22 y=%220%22 width=%22100%25%22 height=%22100%25%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.82%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%22.38%22/%3E%3C/svg%3E"),
+    repeating-radial-gradient(ellipse at 42% 38%,transparent 0 9px,#d1ad7b16 10px 11px,transparent 12px 19px),
+    repeating-linear-gradient(14deg,#1d120c22 0 2px,transparent 2px 9px),
+    radial-gradient(ellipse at 70% 12%,#c49b6a24,transparent 45%),
+    linear-gradient(145deg,#76583d 0%,#513a29 45%,#302219 100%);
+  background-blend-mode:soft-light,screen,normal,screen,normal;
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff4,inset 0 0 0 3px #24180f,inset 0 0 0 5px #a17b5355,inset 0 0 22px #130d08aa;
+}
+.creature-card.theme-idea-32:before{border-color:#c3a07888;box-shadow:inset 0 0 0 4px #20150f66,inset 0 0 0 5px #c5a37b22}
+.creature-card.theme-idea-32:after{border:1px solid #d0ae8055}
+
+.creature-card.theme-idea-33{
+  border:2px solid #89765a;border-radius:14px;background-color:#76664d;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 180 180%22%3E%3Cfilter id=%22n%22 x=%220%22 y=%220%22 width=%22100%25%22 height=%22100%25%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.82%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%22.38%22/%3E%3C/svg%3E"),
+    repeating-linear-gradient(0deg,#ead9b512 0 1px,transparent 1px 6px),
+    repeating-linear-gradient(90deg,#3b2b1c0c 0 1px,transparent 1px 8px),
+    radial-gradient(ellipse at 50% 42%,#e8d9ba2b,transparent 60%),
+    linear-gradient(145deg,#9a896b 0%,#78694f 48%,#594a36 100%);
+  background-blend-mode:soft-light,screen,normal,screen,normal;
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff7,inset 0 0 0 3px #332719,inset 0 0 0 5px #c0a98455,inset 0 0 22px #24190f99;
+}
+.creature-card.theme-idea-33:before{border-color:#dfcfaa88;box-shadow:inset 0 0 0 4px #382a1b55,inset 0 0 0 5px #eee0c222}
+.creature-card.theme-idea-33:after{border:1px solid #d9c8a477}
+
+.creature-card.theme-idea-34{
+  border:2px solid #79634b;border-radius:8px;background-color:#403126;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 180 180%22%3E%3Cfilter id=%22n%22 x=%220%22 y=%220%22 width=%22100%25%22 height=%22100%25%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.82%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%22.38%22/%3E%3C/svg%3E"),
+    repeating-linear-gradient(12deg,transparent 0 13px,#d0b38b18 14px 15px,transparent 16px 27px),
+    repeating-linear-gradient(102deg,#160f0a1c 0 1px,transparent 1px 6px),
+    radial-gradient(ellipse at 28% 22%,#b89a7140,transparent 50%),
+    linear-gradient(145deg,#6a523b 0%,#453427 48%,#2a2019 100%);
+  background-blend-mode:soft-light,screen,normal,screen,normal;
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff4,inset 0 0 0 3px #21170f,inset 0 0 0 5px #9a795455,inset 0 0 22px #100b07aa;
+}
+.creature-card.theme-idea-34:before{border-color:#c2a27a88;box-shadow:inset 0 0 0 4px #20160f66,inset 0 0 0 5px #d2b58a22}
+.creature-card.theme-idea-34:after{border:3px double #b6987155}
+
+.creature-card.theme-idea-35{
+  border:2px solid #796b4f;border-radius:11px;background-color:#4b4030;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 180 180%22%3E%3Cfilter id=%22n%22 x=%220%22 y=%220%22 width=%22100%25%22 height=%22100%25%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.82%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%22.38%22/%3E%3C/svg%3E"),
+    repeating-linear-gradient(28deg,transparent 0 8px,#d5c29a16 9px 10px,transparent 11px 18px),
+    repeating-linear-gradient(118deg,#1d170f1c 0 2px,transparent 2px 7px),
+    radial-gradient(ellipse at 75% 35%,#b9a17a24,transparent 48%),
+    linear-gradient(145deg,#756348 0%,#514431 50%,#30271e 100%);
+  background-blend-mode:soft-light,screen,normal,screen,normal;
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff4,inset 0 0 0 3px #211a12,inset 0 0 0 5px #a38b6555,inset 0 0 22px #100d08aa;
+}
+.creature-card.theme-idea-35:before{border-color:#c8b58c88;box-shadow:inset 0 0 0 4px #211a1255,inset 0 0 0 5px #d7c69b22}
+.creature-card.theme-idea-35:after{border:1px dashed #cbb88c66}
+
+.creature-card.theme-idea-36{
+  border:2px solid #827057;border-radius:6px;background-color:#574a37;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 180 180%22%3E%3Cfilter id=%22n%22 x=%220%22 y=%220%22 width=%22100%25%22 height=%22100%25%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.82%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%22.38%22/%3E%3C/svg%3E"),
+    repeating-radial-gradient(ellipse at 50% 48%,transparent 0 18px,#d6c39b12 19px 20px,transparent 21px 34px),
+    repeating-linear-gradient(0deg,#d9c7a20c 0 1px,transparent 1px 15px),
+    repeating-linear-gradient(90deg,#241a1016 0 1px,transparent 1px 15px),
+    linear-gradient(145deg,#88765a 0%,#5e503c 48%,#382d22 100%);
+  background-blend-mode:soft-light,screen,normal,normal,normal;
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff5,inset 0 0 0 3px #241c13,inset 0 0 0 5px #b19a7255,inset 0 0 22px #120d08aa;
+}
+.creature-card.theme-idea-36:before{border-color:#d2c09a88;box-shadow:inset 0 0 0 4px #21190f55,inset 0 0 0 5px #dfcfaa22}
+.creature-card.theme-idea-36:after{border:1px dashed #d2c09a66}
+
+/* Одинаковая старая книжная гамма; различается именно рисунок поверхности. */
