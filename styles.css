@@ -87,3 +87,53 @@ footer{display:flex;justify-content:space-between;margin-top:48px;padding-top:17
 @media(max-width:580px){.topbar{height:58px}.top-link{font-size:8px}main{padding:32px 14px 22px}.intro{margin-bottom:36px}.intro-bottom{gap:10px;font-size:6px}.intro-bottom span+span:before{margin-right:10px}.section-head{align-items:start;gap:10px}.section-head h2{font-size:25px}.section-head p{max-width:125px;font-size:9px}.card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 13px}.card{padding:7px}.card-inner{gap:6px;padding:2px 3px 4px}.nameplate{min-height:39px;padding:4px 6px}.nameplate h3{font-size:15px}.rule{flex-basis:61px;padding:7px}.rule p{font-size:8px}.stats{flex-basis:39px}.stats b{font-size:17px}.card-foot{font-size:4px}footer{font-size:6px;letter-spacing:.1em}}
 @media(max-width:360px){.card-grid{grid-template-columns:1fr}.card{max-width:300px;width:100%;margin:auto}.intro-bottom{flex-wrap:wrap}.section-head p{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}.card:hover{transform:none}}
+
+
+/* CARD COMPOSITION STUDY — each frame gets its own stat hierarchy */
+.stats{position:relative;min-height:42px;align-items:stretch}
+.stats>div{min-width:0;overflow:hidden}
+.stats small{font-size:5.5px;letter-spacing:.13em}
+.stats b{font-size:21px}
+.card:nth-child(1) .stats{grid-template-columns:1fr 1fr;grid-template-areas:"cost speed" "attack health";grid-template-rows:1fr 1fr;flex-basis:76px}
+.card:nth-child(1) .cost{grid-area:cost}.card:nth-child(1) .speed{grid-area:speed}.card:nth-child(1) .attack{grid-area:attack}.card:nth-child(1) .health{grid-area:health}
+.card:nth-child(1) .stats>div{border-radius:3px 8px 3px 8px}
+.card:nth-child(2) .stats{grid-template-columns:.78fr 1fr 1fr;grid-template-areas:"cost attack health" "cost speed speed";grid-template-rows:1fr 1fr;flex-basis:76px}
+.card:nth-child(2) .cost{grid-area:cost}.card:nth-child(2) .speed{grid-area:speed}.card:nth-child(2) .attack{grid-area:attack}.card:nth-child(2) .health{grid-area:health}
+.card:nth-child(2) .cost{border-radius:18px 4px 18px 4px;background:linear-gradient(145deg,#f1d9ae,#a66d45)}
+.card:nth-child(2) .attack,.card:nth-child(2) .health{background:linear-gradient(145deg,#ead4b3,#b38a69)}
+.card:nth-child(3) .stats{grid-template-columns:1fr 1fr;grid-template-areas:"attack health" "cost speed";grid-template-rows:1.15fr .85fr;flex-basis:76px}
+.card:nth-child(3) .cost{grid-area:cost}.card:nth-child(3) .speed{grid-area:speed}.card:nth-child(3) .attack{grid-area:attack}.card:nth-child(3) .health{grid-area:health}
+.card:nth-child(3) .attack,.card:nth-child(3) .health{border-radius:14px 14px 4px 4px;background:linear-gradient(145deg,#e5d4a8,#8d9765)}
+.card:nth-child(4) .stats{grid-template-columns:1fr 1fr 1fr;grid-template-areas:"cost . speed" "attack attack health";grid-template-rows:.75fr 1.25fr;flex-basis:70px}
+.card:nth-child(4) .cost{grid-area:cost}.card:nth-child(4) .speed{grid-area:speed}.card:nth-child(4) .attack{grid-area:attack}.card:nth-child(4) .health{grid-area:health}
+.card:nth-child(4) .stats>div{background:linear-gradient(145deg,#d8deeb,#7e8ca6);border-color:#66718a;color:#171d2b}
+.card:nth-child(4) .attack b{font-size:25px}
+.card:nth-child(5) .stats{grid-template-columns:1fr 1fr 1fr;grid-template-areas:"cost attack health" "speed speed speed";grid-template-rows:1.2fr .8fr;flex-basis:76px}
+.card:nth-child(5) .cost{grid-area:cost}.card:nth-child(5) .speed{grid-area:speed}.card:nth-child(5) .attack{grid-area:attack}.card:nth-child(5) .health{grid-area:health}
+.card:nth-child(5) .speed{border-radius:2px 2px 9px 9px;background:linear-gradient(90deg,#a77b39,#f0d18b,#a77b39)}
+.card:nth-child(5) .stats>div{border-color:#805d2b}
+.card:nth-child(6) .stats{grid-template-columns:1fr 1fr;grid-template-areas:"cost speed" "attack health";grid-template-rows:1fr 1fr;flex-basis:76px}
+.card:nth-child(6) .cost{grid-area:cost}.card:nth-child(6) .speed{grid-area:speed}.card:nth-child(6) .attack{grid-area:attack}.card:nth-child(6) .health{grid-area:health}
+.card:nth-child(6) .stats>div{border-radius:50% 50% 4px 4px;background:linear-gradient(145deg,#fff3c8,#d4a75f);border-color:#ad854d}
+.card:nth-child(7) .stats{grid-template-columns:1fr 1fr 1fr;grid-template-areas:"cost . speed" "attack attack health";grid-template-rows:.8fr 1.2fr;flex-basis:72px}
+.card:nth-child(7) .cost{grid-area:cost}.card:nth-child(7) .speed{grid-area:speed}.card:nth-child(7) .attack{grid-area:attack}.card:nth-child(7) .health{grid-area:health}
+.card:nth-child(7) .stats>div{background:linear-gradient(145deg,#dce9e8,#8aa8b1);border-color:#69848e;color:#1e3038}
+.card:nth-child(7) .attack{clip-path:polygon(0 0,100% 0,92% 100%,8% 100%)}
+.card:nth-child(8) .stats{grid-template-columns:1fr 1fr;grid-template-areas:"cost speed" "attack health";grid-template-rows:.8fr 1.2fr;flex-basis:74px}
+.card:nth-child(8) .cost{grid-area:cost}.card:nth-child(8) .speed{grid-area:speed}.card:nth-child(8) .attack{grid-area:attack}.card:nth-child(8) .health{grid-area:health}
+.card:nth-child(8) .attack,.card:nth-child(8) .health{background:linear-gradient(145deg,#f1d2b4,#c37c6c);border-color:#8d4a46}
+.card:nth-child(8) .attack b,.card:nth-child(8) .health b{font-size:24px}
+.card:nth-child(9) .stats{grid-template-columns:1fr 1fr;grid-template-areas:"speed cost" "attack health";grid-template-rows:.8fr 1.2fr;flex-basis:74px}
+.card:nth-child(9) .cost{grid-area:cost}.card:nth-child(9) .speed{grid-area:speed}.card:nth-child(9) .attack{grid-area:attack}.card:nth-child(9) .health{grid-area:health}
+.card:nth-child(9) .stats>div{background:linear-gradient(145deg,#c4e3d9,#6babb0);border-color:#397984;color:#17383d}
+.card:nth-child(9) .health{border-radius:3px 3px 15px 3px}
+.card:nth-child(10) .stats{grid-template-columns:1fr 1fr;grid-template-areas:"cost cost" "speed speed" "attack health";grid-template-rows:.8fr .8fr 1.4fr;flex-basis:88px}
+.card:nth-child(10) .cost{grid-area:cost}.card:nth-child(10) .speed{grid-area:speed}.card:nth-child(10) .attack{grid-area:attack}.card:nth-child(10) .health{grid-area:health}
+.card:nth-child(10) .cost,.card:nth-child(10) .speed{flex-direction:row;gap:10px;border-radius:20px;background:linear-gradient(90deg,#e7dcf7,#aa9bd1,#e7dcf7)}
+.card:nth-child(10) .cost:before{display:none}
+.card:nth-child(10) .attack,.card:nth-child(10) .health{background:linear-gradient(145deg,#e4d8f5,#9c8bc2);border-color:#685887;color:#28213d}
+@media(max-width:580px){
+ .card:nth-child(1) .stats,.card:nth-child(2) .stats,.card:nth-child(3) .stats,.card:nth-child(4) .stats,.card:nth-child(5) .stats,.card:nth-child(6) .stats,.card:nth-child(7) .stats,.card:nth-child(8) .stats,.card:nth-child(9) .stats{flex-basis:68px}
+ .card:nth-child(10) .stats{flex-basis:80px}
+ .stats b{font-size:18px}
+}
