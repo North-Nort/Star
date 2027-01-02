@@ -30,9 +30,13 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .elemental-aura{position:absolute;width:72%;height:72%;left:14%;top:14%;border-radius:50%;background:#ffad5c33;filter:blur(22px)}
 .elemental-art{position:absolute;width:92%;height:92%;left:4%;top:4%;filter:drop-shadow(0 0 12px #ffb56b99)}
 .art-caption{position:absolute;left:0;right:0;bottom:8px;text-align:center;color:#e8d5a5;font-size:7px;letter-spacing:.28em}
-undefined
-undefined
-.corner-stat{position:absolute;z-index:5;display:flex;align-items:center;justify-content:center;width:49px;height:49px;padding:4px;border:1px solid currentColor;background:#111d2d;font-size:8px;font-weight:700;letter-spacing:0}
+.creature-kind{margin:0;white-space:nowrap;text-align:center;color:#9ce4dc;font-size:9px;font-weight:800;letter-spacing:.16em;text-shadow:0 1px 5px #07111f}
+.creature-name{margin:0;text-align:center;color:#f5e7c2;font-size:17px;font-weight:600;line-height:1.2}
+.corner-stat{position:absolute;z-index:8;display:flex;align-items:center;justify-content:center;width:49px;height:49px;padding:4px;border:1px solid currentColor;background:#111d2d;font-size:8px;font-weight:700;letter-spacing:0;transform:none}
+.mana{top:-9px;left:-9px;right:auto;bottom:auto}
+.speed{top:-9px;right:-9px;left:auto;bottom:auto}
+.attack{bottom:-9px;left:-9px;top:auto;right:auto}
+.health{bottom:-9px;right:-9px;top:auto;left:auto}
 .corner-stat strong{font-family:Cinzel,Georgia,serif;font-size:21px;line-height:1;color:#f5eee0;text-shadow:0}
 .mana{top:-9px;left:-9px;color:#82b9f4;border:1px solid #e8dfc9;border-radius:13px;background:linear-gradient(145deg,#254f7b,#142b49);box-shadow:inset 0 0 0 2px #82b9f433,inset 0 0 14px #4c9be633}
 .speed{top:-9px;right:-9px;color:#f0d16c;border:1px solid #e8dfc9;border-radius:50%;background:linear-gradient(145deg,#655321,#302711);box-shadow:inset 0 0 0 2px #f0d16c44,inset 0 0 14px #e9bd3b33}
