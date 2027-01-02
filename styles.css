@@ -2347,3 +2347,104 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .creature-card.theme-idea-35 .effect-panel p,.creature-card.theme-idea-36 .effect-panel p{
   font-size:10px;font-weight:400;line-height:1.4;margin:0 1px;padding:0;
 }
+
+
+/* 67–72 · Многослойные задники. Меняется только материал и цвет основы карты. */
+.creature-card.theme-idea-31{
+  border:2px solid #8797a8;border-radius:15px;
+  background-color:#253447;
+  background-image:
+    radial-gradient(ellipse at 48% 38%,#dce8f01c 0 18%,transparent 55%),
+    radial-gradient(ellipse at 8% 92%,#8ca8bf24,transparent 42%),
+    repeating-radial-gradient(ellipse at 50% 46%,transparent 0 13px,#dce8f00b 14px 15px,transparent 16px 27px),
+    repeating-linear-gradient(117deg,#dce8f008 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(8deg,#07132130 0 2px,transparent 2px 9px),
+    linear-gradient(138deg,#657789 0%,#34485d 23%,#1d2c40 58%,#101b2b 100%);
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff8,inset 0 0 0 3px #142234,inset 0 0 0 5px #aab8c555,inset 0 0 22px #080f1c99;
+}
+.creature-card.theme-idea-31:before{content:"";position:absolute;inset:9px;border:1px solid #d5e0e866;border-radius:9px;box-shadow:inset 0 0 0 4px #101e2b55,inset 0 0 0 5px #dce8f01c;pointer-events:none;z-index:0}
+.creature-card.theme-idea-31:after{content:"";position:absolute;inset:16px;border:1px dashed #dce8f033;border-radius:6px;pointer-events:none;z-index:0}
+
+.creature-card.theme-idea-32{
+  border:2px solid #bd8c5c;border-radius:10px;
+  background-color:#49301f;
+  background-image:
+    radial-gradient(ellipse at 50% 8%,#ffe1a52b,transparent 43%),
+    radial-gradient(ellipse at 100% 100%,#e18b3b22,transparent 48%),
+    repeating-linear-gradient(32deg,transparent 0 10px,#f6c88b12 11px,#f6c88b12 12px,transparent 13px 23px),
+    repeating-linear-gradient(143deg,#1d100b18 0 2px,transparent 2px 7px),
+    linear-gradient(155deg,#9a6840 0%,#68452f 28%,#3c291f 66%,#241a17 100%);
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff6,inset 0 0 0 3px #26170f,inset 0 0 0 5px #d4a36b77,inset 0 0 18px #160e0a99;
+}
+.creature-card.theme-idea-32:before{content:"";position:absolute;inset:8px;border:1px solid #f1c58a99;border-radius:5px;box-shadow:inset 0 0 0 3px #3a251855,inset 0 0 0 4px #f4d5a533;pointer-events:none;z-index:0}
+.creature-card.theme-idea-32:after{content:"";position:absolute;inset:14px;border:1px solid #26170f99;border-radius:3px;box-shadow:inset 0 0 0 1px #e6b77a33;pointer-events:none;z-index:0}
+
+.creature-card.theme-idea-33{
+  border:2px solid #8eaaa0;border-radius:18px;
+  background-color:#304b48;
+  background-image:
+    radial-gradient(ellipse at 50% 45%,#e7f2dc28 0 12%,transparent 56%),
+    radial-gradient(ellipse at 0% 0%,#b4d7c544,transparent 46%),
+    repeating-radial-gradient(ellipse at 52% 48%,transparent 0 17px,#e6f0df12 18px 19px,transparent 20px 34px),
+    repeating-linear-gradient(65deg,#e7f1df0b 0 1px,transparent 1px 8px),
+    linear-gradient(145deg,#789184 0%,#48665b 27%,#29463f 65%,#172e2d 100%);
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff8,inset 0 0 0 3px #1b3430,inset 0 0 0 5px #b7d2bd77,inset 0 0 22px #10231f99;
+}
+.creature-card.theme-idea-33:before{content:"";position:absolute;inset:9px;border:1px solid #e1efda88;border-radius:12px;box-shadow:inset 0 0 0 4px #1b383255,inset 0 0 0 5px #d9ead51f;pointer-events:none;z-index:0}
+.creature-card.theme-idea-33:after{content:"";position:absolute;inset:16px;border:1px solid #c7dfc044;border-radius:8px;pointer-events:none;z-index:0}
+
+.creature-card.theme-idea-34{
+  border:2px solid #a68ab2;border-radius:8px;
+  background-color:#342a43;
+  background-image:
+    radial-gradient(ellipse at 50% 22%,#e5c9f42b,transparent 43%),
+    radial-gradient(ellipse at 50% 100%,#8f70a72b,transparent 54%),
+    repeating-conic-gradient(from 12deg at 50% 46%,#f0d9fa0a 0deg 2deg,transparent 2deg 13deg),
+    repeating-linear-gradient(90deg,#f3e5f80a 0 1px,transparent 1px 7px),
+    linear-gradient(135deg,#796488 0%,#4c3b5d 32%,#30253f 68%,#1d192b 100%);
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff8,inset 0 0 0 3px #21192c,inset 0 0 0 5px #c5a6d477,inset 0 0 20px #100c19aa;
+}
+.creature-card.theme-idea-34:before{content:"";position:absolute;inset:9px;border:1px solid #e3c9ef88;border-radius:3px;box-shadow:inset 0 0 0 4px #251b3455,inset 0 0 0 5px #f1dff51c;pointer-events:none;z-index:0}
+.creature-card.theme-idea-34:after{content:"";position:absolute;inset:16px;border:1px double #d5b9e477;border-radius:1px;pointer-events:none;z-index:0}
+
+.creature-card.theme-idea-35{
+  border:2px solid #9a9564;border-radius:13px;
+  background-color:#343b27;
+  background-image:
+    radial-gradient(ellipse at 15% 15%,#d5d39a2b,transparent 43%),
+    radial-gradient(ellipse at 88% 85%,#a7a05a24,transparent 48%),
+    repeating-radial-gradient(ellipse at 50% 50%,transparent 0 12px,#e5df9a0b 13px 14px,transparent 15px 26px),
+    repeating-linear-gradient(28deg,#e6e1ad0b 0 2px,transparent 2px 8px),
+    linear-gradient(145deg,#77774b 0%,#4b5537 31%,#303d2d 65%,#1c2924 100%);
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff6,inset 0 0 0 3px #1e2a20,inset 0 0 0 5px #b9b27b77,inset 0 0 20px #111c16aa;
+}
+.creature-card.theme-idea-35:before{content:"";position:absolute;inset:9px;border:1px solid #e1dda288;border-radius:8px;box-shadow:inset 0 0 0 4px #25312655,inset 0 0 0 5px #e4dfa01f;pointer-events:none;z-index:0}
+.creature-card.theme-idea-35:after{content:"";position:absolute;inset:16px;border:1px dashed #d8d39a66;border-radius:4px;pointer-events:none;z-index:0}
+
+.creature-card.theme-idea-36{
+  border:2px solid #7d9bb4;border-radius:5px;
+  background-color:#263e55;
+  background-image:
+    radial-gradient(ellipse at 50% 50%,#d5e8f72a,transparent 52%),
+    repeating-radial-gradient(ellipse at 50% 50%,transparent 0 15px,#c3dff016 16px 17px,transparent 18px 29px),
+    repeating-linear-gradient(0deg,#c8e0f012 0 1px,transparent 1px 18px),
+    repeating-linear-gradient(90deg,#c8e0f012 0 1px,transparent 1px 18px),
+    repeating-linear-gradient(25deg,transparent 0 25px,#b6d2e00c 26px 27px,transparent 28px 48px),
+    linear-gradient(145deg,#6686a0 0%,#3b5a75 30%,#253e58 66%,#14283d 100%);
+  box-shadow:0 24px 65px #000c,inset 0 1px 0 #fff8,inset 0 0 0 3px #152b40,inset 0 0 0 5px #a8c6dc77,inset 0 0 22px #0b1a2a99;
+}
+.creature-card.theme-idea-36:before{content:"";position:absolute;inset:9px;border:1px solid #d5e7f188;border-radius:2px;box-shadow:inset 0 0 0 4px #142c4155,inset 0 0 0 5px #d3e8f01f;pointer-events:none;z-index:0}
+.creature-card.theme-idea-36:after{content:"";position:absolute;inset:16px;border:1px dashed #c2dced66;border-radius:1px;pointer-events:none;z-index:0}
+
+/* Для всех шести вариантов закреплён понравившийся третий шрифт — Neucha. */
+.creature-card.theme-idea-31,.creature-card.theme-idea-31 *,
+.creature-card.theme-idea-32,.creature-card.theme-idea-32 *,
+.creature-card.theme-idea-33,.creature-card.theme-idea-33 *,
+.creature-card.theme-idea-34,.creature-card.theme-idea-34 *,
+.creature-card.theme-idea-35,.creature-card.theme-idea-35 *,
+.creature-card.theme-idea-36,.creature-card.theme-idea-36 *{font-family:"Neucha",sans-serif!important}
+.creature-card.theme-idea-31 .creature-name,.creature-card.theme-idea-32 .creature-name,
+.creature-card.theme-idea-33 .creature-name,.creature-card.theme-idea-34 .creature-name,
+.creature-card.theme-idea-35 .creature-name,.creature-card.theme-idea-36 .creature-name{
+  font-size:17px;font-weight:400;line-height:1.08;letter-spacing:0;text-transform:none;
+}
