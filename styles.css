@@ -2063,3 +2063,157 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .theme-idea-36 .creature-name{color:#3d2d1d;font:700 20px "Alegreya",serif}
 .theme-idea-36 .effect-panel{margin:0 3px;padding:11px 14px;border:1px solid #866744;border-radius:2px;background:repeating-linear-gradient(0deg,transparent 0 21px,#71563822 21px 22px),linear-gradient(145deg,#e4d2ad,#c0a57a);box-shadow:inset 0 0 0 2px #f5e4c3,inset 0 0 0 4px #97764d}
 .theme-idea-36 .effect-panel p{margin:0;color:#4b3926;font:500 12px/1.6 "Spectral",serif}
+
+
+/* Пергаментная серия 61–66: шесть самостоятельных конструкций листа */
+.theme-idea-31,.theme-idea-32,.theme-idea-33,.theme-idea-34,.theme-idea-35,.theme-idea-36{
+  position:relative;display:grid;grid-template-rows:26px 190px 44px minmax(0,1fr);
+  gap:8px;isolation:isolate;overflow:visible;
+}
+.theme-idea-31>*,.theme-idea-32>*,.theme-idea-33>*,.theme-idea-34>*,.theme-idea-35>*,.theme-idea-36>*{position:relative;z-index:2}
+.theme-idea-31 .creature-kind-panel,.theme-idea-32 .creature-kind-panel,.theme-idea-33 .creature-kind-panel,
+.theme-idea-34 .creature-kind-panel,.theme-idea-35 .creature-kind-panel,.theme-idea-36 .creature-kind-panel{
+  position:absolute;z-index:4;top:12px;left:48px;right:auto;width:max-content;max-width:calc(100% - 65px);
+  height:25px;margin:0;padding:0 7px;display:flex;align-items:center;justify-content:flex-start;
+  border:0;background:transparent;box-shadow:none;border-radius:0;
+}
+.theme-idea-31 .kind-rule,.theme-idea-32 .kind-rule,.theme-idea-33 .kind-rule,
+.theme-idea-34 .kind-rule,.theme-idea-35 .kind-rule,.theme-idea-36 .kind-rule{display:none}
+.theme-idea-31 .creature-kind,.theme-idea-32 .creature-kind,.theme-idea-33 .creature-kind,
+.theme-idea-34 .creature-kind,.theme-idea-35 .creature-kind,.theme-idea-36 .creature-kind{
+  white-space:nowrap;letter-spacing:.13em;font-size:10px;font-weight:700;
+}
+.theme-idea-31 .art-frame,.theme-idea-32 .art-frame,.theme-idea-33 .art-frame,
+.theme-idea-34 .art-frame,.theme-idea-35 .art-frame,.theme-idea-36 .art-frame{
+  grid-row:2;height:auto;min-height:0;align-self:stretch;overflow:hidden;
+}
+.theme-idea-31 .creature-name-panel,.theme-idea-32 .creature-name-panel,.theme-idea-33 .creature-name-panel,
+.theme-idea-34 .creature-name-panel,.theme-idea-35 .creature-name-panel,.theme-idea-36 .creature-name-panel{
+  grid-row:3;min-height:0;margin:0;display:flex;align-items:center;justify-content:center;
+}
+.theme-idea-31 .effect-panel,.theme-idea-32 .effect-panel,.theme-idea-33 .effect-panel,
+.theme-idea-34 .effect-panel,.theme-idea-35 .effect-panel,.theme-idea-36 .effect-panel{
+  grid-row:4;min-height:0;margin:0;overflow:hidden;
+}
+.theme-idea-31 .creature-name,.theme-idea-32 .creature-name,.theme-idea-33 .creature-name,
+.theme-idea-34 .creature-name,.theme-idea-35 .creature-name,.theme-idea-36 .creature-name{
+  writing-mode:horizontal-tb;transform:none;text-align:center;white-space:normal;
+}
+.theme-idea-31 .effect-panel p,.theme-idea-32 .effect-panel p,.theme-idea-33 .effect-panel p,
+.theme-idea-34 .effect-panel p,.theme-idea-35 .effect-panel p,.theme-idea-36 .effect-panel p{margin:0}
+
+/* 61 · Палимпсест: светлый лист, утопленный в тёмную основу; двойная кромка */
+.theme-idea-31{
+  padding:18px 17px 16px;border:1px solid #6f4d2d;border-radius:5px;
+  background:
+    radial-gradient(ellipse at 18% 8%,#fff5d5 0,transparent 30%),
+    repeating-linear-gradient(8deg,#70533110 0 1px,transparent 1px 5px),
+    linear-gradient(135deg,#d9c49a,#b99a6a 55%,#8c704a);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 3px #332316,inset 0 0 0 6px #b58b5d,inset 0 0 0 9px #3b291a,inset 0 0 0 11px #ead6ad;
+}
+.theme-idea-31:before{content:"";position:absolute;inset:15px;border:1px solid #634626;box-shadow:inset 0 0 0 4px #f0dfbd;pointer-events:none;z-index:1}
+.theme-idea-31:after{content:"";position:absolute;inset:21px;border:1px solid #7e603c66;pointer-events:none;z-index:1}
+.theme-idea-31 .creature-kind{color:#4b321e;font-family:"Alegreya SC",serif}
+.theme-idea-31 .art-frame{margin:0 3px;border:5px solid #5b4026;border-radius:1px;background:radial-gradient(circle at 50% 40%,#8c7655,#463a2a 68%,#21170f);box-shadow:inset 0 0 0 3px #e1c99a,inset 0 0 25px #160d08}
+.theme-idea-31 .creature-name-panel{margin:0 7px;border:1px solid #765333;border-radius:1px;background:linear-gradient(180deg,#f0dfbd,#c5a77a);box-shadow:inset 0 0 0 2px #fff0d0,inset 0 -3px 0 #92704a}
+.theme-idea-31 .creature-name{color:#392719;font:700 21px/1.05 "Cormorant Garamond",serif;letter-spacing:.015em}
+.theme-idea-31 .effect-panel{padding:12px 14px;border:1px solid #92734c;border-radius:1px;background:repeating-linear-gradient(0deg,transparent 0 22px,#72563820 22px 23px),linear-gradient(145deg,#ead8b4,#c4a77a);box-shadow:inset 0 0 0 3px #f6e8ca,inset 0 0 0 4px #8e6d45}
+.theme-idea-31 .effect-panel p{color:#493521;font:500 13px/1.5 "Spectral",serif}
+.theme-idea-31 .corner-stat strong{font-family:"Cormorant Garamond",serif}
+
+/* 62 · Свиток: скрученные боковые валики и тёплый лист с волнистыми краями */
+.theme-idea-32{
+  padding:19px 22px 17px;border:0;border-radius:8px;
+  background:
+    radial-gradient(ellipse at 50% 12%,#fff3d4 0,transparent 58%),
+    repeating-linear-gradient(2deg,#74502b0b 0 1px,transparent 1px 4px),
+    linear-gradient(90deg,#785638 0,#c6a575 5%,#ead7ad 12%,#d9c294 50%,#ead7ad 88%,#c6a575 95%,#785638 100%);
+  box-shadow:0 24px 60px #000c,inset 8px 0 12px #50351f88,inset -8px 0 12px #50351f88,inset 0 0 0 2px #6f4e2f;
+}
+.theme-idea-32:before{content:"";position:absolute;inset:9px 13px;border-left:3px double #8b6741;border-right:3px double #8b6741;box-shadow:inset 8px 0 10px #8a653722,inset -8px 0 10px #8a653722;pointer-events:none;z-index:1}
+.theme-idea-32:after{content:"";position:absolute;left:9px;right:9px;top:12px;bottom:12px;border-top:1px solid #f6e8c5;border-bottom:1px solid #8a6845;pointer-events:none;z-index:1}
+.theme-idea-32 .creature-kind{color:#53371f;font-family:"IM Fell English SC",serif}
+.theme-idea-32 .art-frame{margin:0 1px;border:4px solid #8b6741;border-radius:3px;background:radial-gradient(circle at 50% 42%,#9c8058,#514331 68%,#2b241a);box-shadow:inset 0 0 0 2px #e8d4ad,inset 0 0 24px #21170d}
+.theme-idea-32 .creature-name-panel{margin:0 -3px;padding:4px 8px;border:1px solid #8a6845;border-radius:18px 4px;background:linear-gradient(180deg,#f1dfba,#c5a477);box-shadow:inset 0 0 0 2px #fff0d0,0 2px 4px #68472b66}
+.theme-idea-32 .creature-name{color:#4b2f1d;font:600 21px/1 "IM Fell English SC",serif;letter-spacing:.02em}
+.theme-idea-32 .effect-panel{padding:12px 13px;border:1px solid #9a7549;border-radius:4px 14px 4px 14px;background:repeating-linear-gradient(0deg,transparent 0 21px,#75563422 21px 22px),linear-gradient(145deg,#ead7b0,#c7a77a);box-shadow:inset 0 0 0 2px #f8ebcd,inset 0 0 0 4px #a17d50}
+.theme-idea-32 .effect-panel p{color:#4d3824;font:500 12px/1.58 "Alegreya",serif}
+.theme-idea-32 .corner-stat strong{font-family:"IM Fell English SC",serif}
+
+/* 63 · Иллюминированный манускрипт: светлая бумага и красно-синяя рукописная орнаментика */
+.theme-idea-33{
+  padding:20px 18px 16px;border:2px solid #9a6e45;border-radius:3px;
+  background:
+    radial-gradient(ellipse at 50% 45%,#fff5dc 0,transparent 62%),
+    repeating-linear-gradient(90deg,#7a552b0b 0 1px,transparent 1px 7px),
+    repeating-linear-gradient(0deg,#694a2a0a 0 1px,transparent 1px 6px),
+    linear-gradient(135deg,#f0dfbd,#d7bd91 55%,#b89568);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 4px #6d442a,inset 0 0 0 7px #f4e4c4,inset 0 0 0 10px #a67b4e,inset 0 0 0 12px #f8ebd1;
+}
+.theme-idea-33:before{content:"";position:absolute;inset:17px;border:1px solid #9b2f2c88;box-shadow:inset 0 0 0 3px #31536a33;pointer-events:none;z-index:1}
+.theme-idea-33:after{content:"✦";position:absolute;top:10px;right:18px;color:#9b342e;font:18px "Cinzel Decorative",serif;pointer-events:none;z-index:1}
+.theme-idea-33 .creature-kind{color:#8e302b;font-family:"Cinzel",serif;letter-spacing:.16em}
+.theme-idea-33 .art-frame{margin:0 6px;border:5px double #9b6b3e;border-radius:50% 50% 2px 2px / 13% 13% 2px 2px;background:radial-gradient(circle at 50% 44%,#9a8059,#514331 68%,#2b241a);box-shadow:inset 0 0 0 3px #f1dfbd,inset 0 0 24px #21170d}
+.theme-idea-33 .creature-name-panel{margin:0 9px;border:1px solid #a34a37;border-radius:2px;background:linear-gradient(90deg,#c59b6c,#f4e5c7 18%,#f4e5c7 82%,#c59b6c);box-shadow:inset 0 0 0 2px #fff2d6,0 2px 4px #69472b66}
+.theme-idea-33 .creature-name{color:#713329;font:700 20px/1 "Cinzel",serif;letter-spacing:.015em}
+.theme-idea-33 .effect-panel{padding:11px 14px;border:1px solid #a34a37;background:repeating-linear-gradient(0deg,transparent 0 22px,#8e302b1c 22px 23px),linear-gradient(145deg,#f1e2c2,#d5bd91);box-shadow:inset 0 0 0 3px #fff1d2,inset 0 0 0 4px #66809166}
+.theme-idea-33 .effect-panel p{color:#563b2c;font:500 12px/1.55 "Spectral",serif}
+.theme-idea-33 .corner-stat strong{font-family:"Cinzel",serif}
+
+/* 64 · Архивный документ: выступающая вкладка и нижний бумажный карман */
+.theme-idea-34{
+  padding:22px 17px 16px;border:1px solid #80613d;border-radius:2px;
+  background:
+    repeating-linear-gradient(0deg,#76532b10 0 1px,transparent 1px 5px),
+    radial-gradient(ellipse at 80% 10%,#fff3d533,transparent 35%),
+    linear-gradient(135deg,#d8c49b,#b99a6b 60%,#9b7951);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 3px #4c3520,inset 0 0 0 5px #d8c49b,inset 0 0 0 8px #886744;
+}
+.theme-idea-34:before{content:"";position:absolute;top:5px;left:48px;width:116px;height:20px;background:linear-gradient(#ead9b7,#b99a6b);border:1px solid #80613d;border-bottom:0;border-radius:5px 5px 0 0;z-index:0}
+.theme-idea-34:after{content:"";position:absolute;left:24px;right:24px;bottom:18px;height:82px;border:1px solid #98764e;border-top:3px solid #886744;background:linear-gradient(180deg,#ead8b4aa,#c4a77a55);box-shadow:0 -3px 0 #f1e2c5;pointer-events:none;z-index:1}
+.theme-idea-34 .creature-kind{color:#49331f;font-family:"Alegreya SC",serif}
+.theme-idea-34 .art-frame{margin:0 0 0 5px;border:3px solid #725133;border-radius:0 9px 0 0;background:radial-gradient(circle at 50% 44%,#9b8058,#514331 68%,#2b241a);box-shadow:inset 0 0 0 3px #e2cca2,inset 0 0 24px #21170d}
+.theme-idea-34 .creature-name-panel{margin:0 0 0 13px;border:1px solid #7f5d39;border-radius:0 0 0 10px;background:linear-gradient(100deg,#a9875c,#f0dfbc 24%,#d5bb8d);box-shadow:inset 0 0 0 2px #f4e7ca,0 2px 4px #68472b66}
+.theme-idea-34 .creature-name{color:#3f2d1d;font:700 20px/1.05 "Alegreya SC",serif}
+.theme-idea-34 .effect-panel{padding:12px 13px;border:1px solid #9b7951;border-radius:2px;background:repeating-linear-gradient(0deg,transparent 0 21px,#72563820 21px 22px),linear-gradient(145deg,#ead8b4,#c4a77a);box-shadow:inset 0 0 0 2px #f4e5c7,inset 0 0 0 4px #a17e52}
+.theme-idea-34 .effect-panel p{color:#493521;font:500 12px/1.55 "Marcellus",serif}
+.theme-idea-34 .corner-stat strong{font-family:"Alegreya SC",serif}
+
+/* 65 · Переплётный лист: тёмная тканевая основа, прошитая кромка и отдельный лист */
+.theme-idea-35{
+  padding:22px 20px 17px;border:2px solid #55402c;border-radius:13px;
+  background:
+    repeating-linear-gradient(12deg,#f4e3c00a 0 1px,transparent 1px 5px),
+    linear-gradient(145deg,#55402e,#30251d 58%,#1d1712);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 3px #17110c,inset 0 0 0 6px #9a754d,inset 0 0 0 9px #20160f,inset 0 0 0 11px #d4b989;
+}
+.theme-idea-35:before{content:"";position:absolute;inset:17px;border:1px dashed #e2c99b99;pointer-events:none;z-index:1}
+.theme-idea-35:after{content:"";position:absolute;inset:23px;background:radial-gradient(ellipse at 50% 0%,#fff3d5,#e2cda5 70%,#b99b6d);box-shadow:0 2px 10px #0008,inset 0 0 0 1px #8b6944;z-index:0;pointer-events:none}
+.theme-idea-35 .creature-kind{color:#f0dfbd;font-family:"Uncial Antiqua",serif;font-size:9px}
+.theme-idea-35 .art-frame{margin:0 0;border:4px double #8b6944;border-radius:2px;background:radial-gradient(circle at 50% 44%,#9b8058,#514331 68%,#2b241a);box-shadow:inset 0 0 0 3px #e5d1aa,inset 0 0 24px #21170d}
+.theme-idea-35 .creature-name-panel{margin:0 5px;border:1px solid #886744;border-radius:2px;background:linear-gradient(180deg,#f0dfbd,#c5a77a);box-shadow:inset 0 0 0 2px #fff0d0}
+.theme-idea-35 .creature-name{color:#402d1c;font:700 20px/1 "Uncial Antiqua",serif;letter-spacing:0}
+.theme-idea-35 .effect-panel{padding:12px 14px;border:1px solid #9a7951;border-radius:2px;background:repeating-linear-gradient(0deg,transparent 0 22px,#72563820 22px 23px),linear-gradient(145deg,#ead8b4,#c4a77a);box-shadow:inset 0 0 0 2px #f4e5c7,inset 0 0 0 4px #a17e52}
+.theme-idea-35 .effect-panel p{color:#493521;font:500 12px/1.55 "Cormorant Garamond",serif}
+.theme-idea-35 .corner-stat strong{font-family:"Uncial Antiqua",serif}
+
+/* 66 · Картографический лист: выцветшая сетка, контурные линии и поле компаса */
+.theme-idea-36{
+  padding:18px 17px 16px;border:1px solid #92734d;border-radius:1px;
+  background:
+    radial-gradient(ellipse at 50% 50%,#f5e8ca 0,transparent 62%),
+    repeating-linear-gradient(0deg,#74563218 0 1px,transparent 1px 17px),
+    repeating-linear-gradient(90deg,#74563218 0 1px,transparent 1px 17px),
+    repeating-linear-gradient(23deg,transparent 0 29px,#72553612 30px,#72553612 31px,transparent 32px 57px),
+    linear-gradient(135deg,#e5d3ad,#c7ad7e 58%,#a88a5e);
+  box-shadow:0 24px 65px #000c,inset 0 0 0 3px #46321f,inset 0 0 0 5px #e9d8b5,inset 0 0 0 8px #8a6943,inset 0 0 0 10px #f3e5c7;
+}
+.theme-idea-36:before{content:"";position:absolute;inset:14px;border:1px dashed #72553699;pointer-events:none;z-index:1}
+.theme-idea-36:after{content:"✧";position:absolute;right:22px;top:8px;color:#80613e;font:23px "Cinzel Decorative",serif;z-index:1;pointer-events:none}
+.theme-idea-36 .creature-kind{color:#59432a;font-family:"Marcellus",serif}
+.theme-idea-36 .art-frame{margin:0 4px;border:4px solid #6e5233;border-radius:2px;background:radial-gradient(circle at 50% 44%,#9b8058,#514331 68%,#2b241a);box-shadow:inset 0 0 0 3px #e8d4ad,inset 0 0 24px #21170d}
+.theme-idea-36 .creature-name-panel{margin:0 9px;border:1px solid #80613e;border-radius:20px 2px;background:linear-gradient(180deg,#f0dfbd,#c5a77a);box-shadow:inset 0 0 0 2px #fff0d0,0 2px 4px #68472b66}
+.theme-idea-36 .creature-name{color:#49331f;font:700 20px/1 "Marcellus",serif;letter-spacing:.02em}
+.theme-idea-36 .effect-panel{padding:11px 14px;border:1px solid #8b6a44;border-radius:2px;background:repeating-linear-gradient(0deg,transparent 0 21px,#72563820 21px 22px),linear-gradient(145deg,#ead8b4,#c4a77a);box-shadow:inset 0 0 0 2px #f4e5c7,inset 0 0 0 4px #a17e52}
+.theme-idea-36 .effect-panel p{color:#493521;font:500 12px/1.55 "Spectral",serif}
+.theme-idea-36 .corner-stat strong{font-family:"Marcellus",serif}
