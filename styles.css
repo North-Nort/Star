@@ -3490,3 +3490,94 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
   position:relative;
   z-index:1;
 }
+
+
+/* Physical card body: exposed backing outside the face, with a recessed parchment insert. */
+.creature-card.theme-idea-31,
+.creature-card.theme-idea-32,
+.creature-card.theme-idea-33,
+.creature-card.theme-idea-34,
+.creature-card.theme-idea-35,
+.creature-card.theme-idea-36{
+  position:relative !important;
+  isolation:isolate !important;
+  overflow:visible !important;
+  border:3px solid #24170f !important;
+  border-radius:19px !important;
+  background-clip:padding-box !important;
+  box-shadow:
+    0 2px 0 #120d09,
+    0 5px 0 #9b7047,
+    0 7px 0 #2c1c12,
+    0 10px 0 #765033,
+    0 13px 0 #1d130d,
+    0 17px 0 #4b321f,
+    0 21px 0 #170f0a,
+    0 29px 36px #000e,
+    inset 0 1px 0 #fff8,
+    inset 0 0 0 2px #130d09,
+    inset 0 0 0 4px #d0a87888,
+    inset 0 -7px 12px #090604 !important;
+}
+.creature-card.theme-idea-31:before,
+.creature-card.theme-idea-32:before,
+.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,
+.creature-card.theme-idea-35:before,
+.creature-card.theme-idea-36:before{
+  content:"" !important;
+  position:absolute !important;
+  inset:-8px !important;
+  z-index:-1 !important;
+  pointer-events:none !important;
+  border:4px solid #302014 !important;
+  border-radius:23px !important;
+  background-color:inherit !important;
+  background-image:inherit !important;
+  box-shadow:
+    0 1px 0 #f0d4a2,
+    0 3px 0 #130c08,
+    0 5px 0 #8a603a,
+    0 7px 0 #21150d,
+    0 10px 15px #000b,
+    inset 0 1px 0 #fff8,
+    inset 0 -3px 5px #090604 !important;
+}
+.creature-card.theme-idea-31:after,
+.creature-card.theme-idea-32:after,
+.creature-card.theme-idea-33:after,
+.creature-card.theme-idea-34:after,
+.creature-card.theme-idea-35:after,
+.creature-card.theme-idea-36:after{
+  content:"" !important;
+  position:absolute !important;
+  inset:12px !important;
+  z-index:0 !important;
+  pointer-events:none !important;
+  border:5px solid #805b37 !important;
+  border-radius:8px !important;
+  background-color:#e4d2ad !important;
+  background-image:
+    radial-gradient(ellipse at 16% 10%,#fff9e9 0,transparent 43%),
+    radial-gradient(ellipse at 91% 91%,#8c67351c 0,transparent 40%),
+    repeating-linear-gradient(2deg,#765a370c 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(92deg,#765a3708 0 1px,transparent 1px 7px),
+    linear-gradient(145deg,#f0e4c9 0%,#e5d3ae 54%,#d2bb90 100%) !important;
+  box-shadow:
+    0 0 0 2px #24170f,
+    0 0 0 4px #c39a66,
+    0 2px 5px #000b,
+    inset 0 1px 0 #fffdf4,
+    inset 0 0 0 2px #fff6df,
+    inset 0 0 0 4px #c5a477,
+    inset 0 -7px 13px #73512b38 !important;
+}
+.creature-card.theme-idea-31 > *,
+.creature-card.theme-idea-32 > *,
+.creature-card.theme-idea-33 > *,
+.creature-card.theme-idea-34 > *,
+.creature-card.theme-idea-35 > *,
+.creature-card.theme-idea-36 > *{
+  position:relative !important;
+  z-index:1 !important;
+}
