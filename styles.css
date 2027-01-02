@@ -4239,3 +4239,80 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .creature-card.theme-idea-36 > .corner-stat strong{
   font-size:27px !important;
 }
+
+
+/* Deep matte pass: kill glossy streaks and polished-metal gradients across all six frames. */
+.creature-card.theme-idea-31,
+.creature-card.theme-idea-32,
+.creature-card.theme-idea-33,
+.creature-card.theme-idea-34,
+.creature-card.theme-idea-35,
+.creature-card.theme-idea-36{
+  background-blend-mode:multiply !important;
+  box-shadow:
+    0 0 0 2px #0b0908,
+    0 0 0 4px #30251b,
+    0 0 0 6px #17110d,
+    0 0 0 8px #493522,
+    0 0 0 10px #17100c,
+    0 8px 12px #0009 !important;
+  filter:saturate(.78) contrast(1.06);
+}
+
+/* The exposed dark sidewall is rough, layered and light-absorbing rather than reflective. */
+.creature-card.theme-idea-31:before,
+.creature-card.theme-idea-32:before,
+.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,
+.creature-card.theme-idea-35:before,
+.creature-card.theme-idea-36:before{
+  background-blend-mode:multiply !important;
+  box-shadow:
+    inset 0 0 0 2px #100c09,
+    inset 0 0 0 4px #493522,
+    inset 0 0 0 6px #21170f,
+    0 2px 0 #100b08,
+    0 5px 7px #0009 !important;
+  filter:saturate(.72) brightness(.82) contrast(1.12);
+}
+
+/* Grain, pores and small irregularities break up the smooth CGI finish. */
+.creature-card.theme-idea-31:before,
+.creature-card.theme-idea-32:before,
+.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,
+.creature-card.theme-idea-35:before,
+.creature-card.theme-idea-36:before{
+  background-image:
+    repeating-radial-gradient(ellipse at 17% 23%,#e2c49a0b 0 1px,#08060412 2px 4px,transparent 5px 9px),
+    repeating-linear-gradient(17deg,#09060418 0 1px,transparent 1px 6px),
+    var(--frame-matte-base, linear-gradient(90deg,#17100c,#493522 18%,#241910 50%,#493522 82%,#17100c)) !important;
+}
+
+/* Paper face: dry uncoated fibers, uneven pulp and muted low-contrast patina. */
+.creature-card.theme-idea-31:after,
+.creature-card.theme-idea-32:after,
+.creature-card.theme-idea-33:after,
+.creature-card.theme-idea-34:after,
+.creature-card.theme-idea-35:after,
+.creature-card.theme-idea-36:after{
+  filter:saturate(.72) brightness(.96) contrast(.98) !important;
+  box-shadow:
+    inset 0 0 0 1px #8a7657,
+    inset 0 0 0 3px #c4b18e,
+    inset 0 0 14px #765b3828 !important;
+}
+
+/* Replace bright metallic bevels on the non-metal materials with worn, blunt edges. */
+.creature-card.theme-idea-33,
+.creature-card.theme-idea-35,
+.creature-card.theme-idea-36{
+  border-width:5px !important;
+  border-style:solid !important;
+}
+.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-35:before,
+.creature-card.theme-idea-36:before{
+  border-width:5px !important;
+  border-style:solid !important;
+}
