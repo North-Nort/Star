@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Marcellus&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&family=Alegreya+SC:wght@500;600;700&family=Cinzel:wght@500;600;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Marcellus&display=swap');
 :root{color-scheme:dark;--gold:#e4ca8b;--muted:#9baac0}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 8%,#263955 0%,#101a2b 44%,#080e19 100%);color:#f3ecdc;font-family:Manrope,sans-serif}
@@ -659,3 +659,93 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .design-preview .creature-card{transform:translateX(-50%) scale(var(--preview-scale,.53));}
 .design-option.is-final .design-preview .creature-card{transform:translateX(-50%) scale(var(--final-scale,1));}
 @media(max-width:390px){.design-option.is-final .design-preview .creature-card{--final-scale:.84}}
+
+
+/* Обновлённый угольно-сланцевый вариант: минеральная фактура, арочное окно и новая типографика */
+.theme-layout-charcoal{
+  border-color:#9b8064;
+  background-color:#202426;
+  background-image:
+    radial-gradient(ellipse at 18% 9%,#d7c6a51b 0,transparent 27%),
+    radial-gradient(ellipse at 82% 78%,#a7aaa51a 0,transparent 34%),
+    repeating-linear-gradient(153deg,transparent 0 23px,#d8d0bd0a 24px,#d8d0bd0a 25px,transparent 26px 49px),
+    repeating-linear-gradient(27deg,#00000024 0 1px,transparent 1px 6px),
+    repeating-linear-gradient(91deg,#ffffff06 0 1px,transparent 1px 9px),
+    linear-gradient(132deg,#4a4b49 0%,#303536 31%,#24292b 63%,#171c1e 100%);
+  box-shadow:0 26px 72px #000d,inset 0 1px 0 #ffffff20,inset 0 0 0 3px #111719,inset 0 0 0 5px #987354,inset 0 0 0 7px #373b3a,inset 0 -6px 15px #000c;
+}
+.theme-layout-charcoal:after{
+  content:"";position:absolute;inset:14px;pointer-events:none;border:1px solid #d1b18a22;
+  border-radius:6px;box-shadow:inset 0 0 22px #00000018;z-index:0;
+}
+.theme-layout-charcoal .creature-kind-panel{
+  position:relative;grid-row:1;height:25px;margin:0 23px;
+  border:1px solid #a17b58;border-radius:3px;
+  background:
+    linear-gradient(90deg,transparent 0,#262a29 13%,#514334 50%,#262a29 87%,transparent 100%);
+  box-shadow:inset 0 0 0 2px #191d1d,inset 0 1px 0 #e7c79b33,0 2px 5px #0006;
+}
+.theme-layout-charcoal .creature-kind-panel:before,
+.theme-layout-charcoal .creature-kind-panel:after{
+  content:"";position:absolute;top:50%;width:5px;height:5px;
+  border:1px solid #d1ad80;background:#282b29;transform:translateY(-50%) rotate(45deg);
+}
+.theme-layout-charcoal .creature-kind-panel:before{left:6px}
+.theme-layout-charcoal .creature-kind-panel:after{right:6px}
+.theme-layout-charcoal .kind-rule{display:none}
+.theme-layout-charcoal .creature-kind{
+  color:#e7cda8;font:600 10px "Alegreya SC",Georgia,serif;
+  letter-spacing:.19em;text-shadow:0 1px 4px #000;
+}
+.theme-layout-charcoal .art-frame{
+  grid-row:2;height:auto;position:relative;isolation:isolate;overflow:hidden;
+  border:0;border-radius:0;
+  clip-path:polygon(50% 0,95% 15%,95% 84%,83% 100%,17% 100%,5% 84%,5% 15%);
+  background:
+    radial-gradient(ellipse at 50% 42%,#9b7958 0,#5d594d 34%,#343c39 68%,#1d2525 100%),
+    linear-gradient(145deg,#353a37,#171d1e);
+  box-shadow:inset 0 0 0 3px #b58b62,inset 0 0 36px #090e0e,0 5px 12px #000b;
+}
+.theme-layout-charcoal .art-frame:before{
+  content:"";position:absolute;inset:7px;z-index:4;pointer-events:none;
+  border:2px solid #c2a27a99;
+  clip-path:polygon(50% 0,95% 15%,95% 84%,83% 100%,17% 100%,5% 84%,5% 15%);
+  box-shadow:inset 0 0 18px #0009;
+}
+.theme-layout-charcoal .art-frame:after{
+  content:"";position:absolute;inset:0;z-index:3;pointer-events:none;
+  background:linear-gradient(125deg,#fff2d00d 0 18%,transparent 34% 72%,#00000030 100%);
+}
+.theme-layout-charcoal .art-stars{opacity:.42}
+.theme-layout-charcoal .art-ring{border-color:#d6b98b99}
+.theme-layout-charcoal .ring-back{border-color:#aab1a599}
+.theme-layout-charcoal .art-caption{
+  bottom:15px;color:#e5cfad;font:600 7px "Alegreya SC",serif;letter-spacing:.25em;
+}
+.theme-layout-charcoal .creature-name-panel{
+  position:relative;min-height:44px;margin:0;border:1px solid #8e765d;border-radius:3px;
+  background:linear-gradient(180deg,#55534c,#393c3a 48%,#292e2e);
+  box-shadow:inset 0 0 0 2px #222725,inset 0 1px 0 #e5d0ae22,0 2px 5px #0007;
+}
+.theme-layout-charcoal .creature-name{
+  color:#ead9bb;font:600 18px "Cinzel",Georgia,serif;
+  letter-spacing:.015em;text-shadow:0 2px 5px #0009;
+}
+.theme-layout-charcoal .effect-panel{
+  position:relative;min-height:0;margin:0;padding:12px 14px;
+  border:1px solid #77766d;border-top:2px solid #a17c59;border-left:3px solid #a17c59;
+  border-radius:3px;
+  background:
+    repeating-linear-gradient(0deg,transparent 0 23px,#d4c7ad12 23px 24px),
+    radial-gradient(ellipse at 10% 0%,#c2b49b12,transparent 55%),
+    linear-gradient(145deg,#343a39,#242a2b 75%,#1d2324);
+  box-shadow:inset 0 0 0 2px #191f20,inset 0 0 22px #0005,0 2px 5px #0005;
+}
+.theme-layout-charcoal .effect-panel p{
+  margin:0;color:#d4c9b5;font:500 13px/1.58 "Alegreya",Georgia,serif;
+  letter-spacing:.005em;
+}
+.theme-layout-charcoal .corner-stat strong{font-family:"Cinzel",Georgia,serif}
+.workspace-header h1,.picker-heading h2{font-family:"Cinzel Decorative","Cinzel",Georgia,serif}
+.creature-card:not(.theme-layout-charcoal) .creature-kind{font-family:"Alegreya SC",Georgia,serif}
+.creature-card:not(.theme-layout-charcoal) .effect-panel p{font-family:"Alegreya",Georgia,serif}
