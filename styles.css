@@ -3581,3 +3581,134 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
   position:relative !important;
   z-index:1 !important;
 }
+
+
+/* Natural materials pass: wood, leather, book cloth, paper and layered board. */
+.creature-card.theme-idea-31,
+.creature-card.theme-idea-32,
+.creature-card.theme-idea-33,
+.creature-card.theme-idea-34,
+.creature-card.theme-idea-35,
+.creature-card.theme-idea-36{
+  border:3px solid #49301d !important;
+  background-clip:padding-box !important;
+  box-shadow:
+    0 2px 0 #26170e,
+    0 5px 0 #795233,
+    0 7px 0 #382315,
+    0 10px 0 #936a43,
+    0 13px 0 #2b1b11,
+    0 17px 0 #65452b,
+    0 21px 0 #24170e,
+    0 29px 36px #000e,
+    inset 0 1px 0 #f1d9b3aa,
+    inset 0 -7px 12px #160d08 !important;
+}
+.creature-card.theme-idea-31:before,
+.creature-card.theme-idea-32:before,
+.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,
+.creature-card.theme-idea-35:before,
+.creature-card.theme-idea-36:before{
+  inset:-8px !important;
+  border:4px solid #4a2d19 !important;
+  border-radius:23px !important;
+  box-shadow:0 1px 0 #c69b68,0 3px 0 #21140c,0 6px 0 #79502f,0 9px 13px #000a,inset 0 1px 0 #f2d6ad88,inset 0 -4px 7px #1b1008 !important;
+}
+/* 31 — old oak: long irregular grain, warm sapwood edges */
+.creature-card.theme-idea-31{
+  background-color:#54351f !important;
+  background-image:
+    repeating-linear-gradient(2deg,transparent 0 5px,#d0a16a22 6px,#24170f66 8px,#8d613a55 10px,transparent 13px 19px),
+    repeating-linear-gradient(91deg,#1b100a22 0 2px,transparent 3px 13px),
+    linear-gradient(90deg,#24160d,#9b6b40 5%,#57371f 12%,#392416 50%,#57371f 88%,#9b6b40 95%,#24160d) !important;
+  border-color:#2c1b10 !important;
+}
+.creature-card.theme-idea-31:after{
+  background-image:
+    radial-gradient(ellipse at 18% 9%,#fff9e8 0,transparent 42%),
+    repeating-linear-gradient(1deg,#98734b19 0 1px,transparent 1px 5px),
+    linear-gradient(145deg,#f0e2c2,#e2cea7 56%,#cdb58a) !important;
+  border-color:#765334 !important;
+}
+/* 32 — worn saddle leather: soft mottling and fine pebble grain */
+.creature-card.theme-idea-32{
+  background-color:#49291d !important;
+  background-image:
+    radial-gradient(ellipse at 22% 18%,#c08b6244 0 2%,transparent 17%),
+    radial-gradient(ellipse at 76% 66%,#160c0a66 0 3%,transparent 24%),
+    repeating-radial-gradient(ellipse at 40% 30%,#d5a77a18 0 1px,#24130f20 2px 4px,transparent 5px 9px),
+    linear-gradient(90deg,#21100c,#86543a 6%,#4d2d20 15%,#3b241a 50%,#4d2d20 85%,#86543a 96%,#21100c) !important;
+  border-color:#2b1711 !important;
+}
+.creature-card.theme-idea-32:after{
+  background-image:
+    radial-gradient(ellipse at 15% 10%,#fff8e8 0,transparent 43%),
+    repeating-linear-gradient(0deg,#8c6b4714 0 1px,transparent 1px 4px),
+    linear-gradient(145deg,#ead9b8,#d8c29a 60%,#c6ad80) !important;
+  border-color:#805b3c !important;
+}
+/* 33 — book cloth over board: woven fibers, muted moss and flax */
+.creature-card.theme-idea-33{
+  background-color:#3c4030 !important;
+  background-image:
+    repeating-linear-gradient(0deg,#d5c49a18 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(90deg,#0d171022 0 1px,transparent 1px 5px),
+    linear-gradient(90deg,#1d2119,#81734e 5%,#4c4c35 13%,#333627 50%,#4c4c35 87%,#81734e 95%,#1d2119) !important;
+  border-color:#24271b !important;
+}
+.creature-card.theme-idea-33:after{
+  background-image:
+    radial-gradient(ellipse at 18% 8%,#fff9e9 0,transparent 43%),
+    repeating-linear-gradient(90deg,#90774c0c 0 1px,transparent 1px 6px),
+    linear-gradient(145deg,#f0e4c9,#e2d0ad 58%,#cdb78f) !important;
+  border-color:#766144 !important;
+}
+/* 34 — carved walnut: pronounced dark grain and warm cut edges */
+.creature-card.theme-idea-34{
+  background-color:#3e2617 !important;
+  background-image:
+    repeating-linear-gradient(4deg,#1b1009 0 2px,#8c6038 3px,#c18c55 4px,#4b2e1a 6px,#24160d 9px,transparent 11px 15px),
+    linear-gradient(90deg,#1d1008,#a87545 5%,#5c3820 13%,#392315 50%,#5c3820 87%,#a87545 95%,#1d1008) !important;
+  border-color:#211309 !important;
+}
+.creature-card.theme-idea-34:after{
+  background-image:
+    radial-gradient(ellipse at 16% 8%,#fff8e4 0,transparent 43%),
+    repeating-linear-gradient(2deg,#795b3518 0 1px,transparent 1px 5px),
+    linear-gradient(145deg,#ebd9b5,#dcc49a 58%,#c4a879) !important;
+  border-color:#795333 !important;
+}
+/* 35 — oxblood leather cover, softly worn corners and pressed grain */
+.creature-card.theme-idea-35{
+  background-color:#48232a !important;
+  background-image:
+    radial-gradient(ellipse at 15% 10%,#d39a7b33,transparent 38%),
+    radial-gradient(ellipse at 85% 90%,#160b10aa,transparent 45%),
+    repeating-radial-gradient(ellipse at 50% 40%,#e1b4a012 0 1px,#1d0e1422 2px 5px,transparent 6px 10px),
+    linear-gradient(90deg,#1d0e12,#9a5c4e 5%,#593039 14%,#3e2229 50%,#593039 86%,#9a5c4e 95%,#1d0e12) !important;
+  border-color:#281219 !important;
+}
+.creature-card.theme-idea-35:after{
+  background-image:
+    radial-gradient(ellipse at 18% 8%,#fff8e9 0,transparent 43%),
+    repeating-linear-gradient(180deg,#8c704b10 0 1px,transparent 1px 5px),
+    linear-gradient(145deg,#f0e2c8,#e0cba6 57%,#cdb58d) !important;
+  border-color:#805344 !important;
+}
+/* 36 — layered bookboard: visible compressed fibers and paper strata */
+.creature-card.theme-idea-36{
+  background-color:#6a4b2e !important;
+  background-image:
+    repeating-linear-gradient(0deg,#21150d 0 2px,#c09a6c 3px,#e0bd8d 4px,#614326 6px,#2a1a0e 8px),
+    repeating-linear-gradient(90deg,transparent 0 11px,#f0d7ad18 12px,#21150d22 13px 15px),
+    linear-gradient(90deg,#24170d,#c09a6b 5%,#725131 13%,#4a321e 50%,#725131 87%,#c09a6b 95%,#24170d) !important;
+  border-color:#2c1c10 !important;
+}
+.creature-card.theme-idea-36:after{
+  background-image:
+    radial-gradient(ellipse at 16% 8%,#fff9e9 0,transparent 43%),
+    repeating-linear-gradient(0deg,#8d704c16 0 1px,transparent 1px 4px),
+    linear-gradient(145deg,#f2e7d1,#e2d2b4 58%,#d0bc98) !important;
+  border-color:#8a6946 !important;
+}
