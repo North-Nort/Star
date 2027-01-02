@@ -2856,3 +2856,93 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
   border:4px solid #d5bd91;
   border-radius:18px 18px 42% 42%;
 }
+
+
+/* 89–94 · Шесть новых конструкций тёмной подложки.
+   Светлая лицевая пластина и её размеры остаются без изменений. */
+
+/* 01 · Тёмный орех — продольный рисунок древесных волокон и слоёный торец. */
+.creature-card.theme-idea-31{
+  border:1px solid #100b07;border-radius:15px;
+  background-color:#21150e;
+  background-image:
+    repeating-linear-gradient(3deg,transparent 0 3px,#c08a5522 4px,#08060466 5px,transparent 7px 12px),
+    repeating-linear-gradient(92deg,#08060455 0 1px,transparent 1px 17px),
+    radial-gradient(ellipse at 18% 8%,#b77d482b,transparent 48%),
+    linear-gradient(115deg,#54351f 0%,#28180f 48%,#100c09 100%);
+  box-shadow:0 2px 0 #090604,0 4px 0 #5a3920,0 6px 0 #130c08,0 9px 0 #815632,0 12px 0 #17100b,0 20px 30px #000b,
+    inset 0 1px 0 #e0b77a66,inset 0 0 0 2px #120b07,inset 0 0 0 3px #8c603c66,inset 0 -5px 9px #080503;
+}
+.creature-card.theme-idea-31:before{border-radius:9px;}
+
+/* 02 · Чёрная сталь — холодный металл, узкие фаски и продольные фрезерованные канавки. */
+.creature-card.theme-idea-32{
+  border:1px solid #090d11;border-radius:13px;
+  background-color:#171e24;
+  background-image:
+    repeating-linear-gradient(0deg,transparent 0 5px,#d8e0e51c 6px,#05080c99 7px,transparent 8px 13px),
+    linear-gradient(90deg,#080d12 0%,#68747b 3%,#202a31 8%,#0b1117 18%,#354149 50%,#0b1117 82%,#68747b 97%,#080d12 100%),
+    linear-gradient(145deg,#46525a,#11171d 58%,#070b10);
+  box-shadow:0 1px 0 #030609,0 3px 0 #53616a,0 5px 0 #090e13,0 8px 0 #303c44,0 11px 0 #080c11,0 19px 30px #000c,
+    inset 0 1px 0 #f0f5f766,inset 0 0 0 2px #080d12,inset 0 0 0 3px #87949b55,inset 0 -4px 10px #000;
+}
+.creature-card.theme-idea-32:before{border-radius:8px;}
+
+/* 03 · Вулканический камень — матовый базальт с редкими минеральными прожилками. */
+.creature-card.theme-idea-33{
+  border:1px solid #090909;border-radius:18px;
+  background-color:#191817;
+  background-image:
+    repeating-linear-gradient(127deg,transparent 0 11px,#d2c4a31a 12px,#08070677 13px,transparent 14px 26px),
+    repeating-linear-gradient(37deg,#05050566 0 2px,transparent 2px 19px),
+    radial-gradient(ellipse at 74% 18%,#a79a842b,transparent 35%),
+    radial-gradient(ellipse at 20% 85%,#8d77622b,transparent 42%),
+    linear-gradient(145deg,#48433b 0%,#24221f 46%,#0d0d0c 100%);
+  box-shadow:0 2px 0 #050505,0 4px 0 #3c3933,0 6px 0 #11100f,0 9px 0 #5b5144,0 12px 0 #151413,0 20px 32px #000c,
+    inset 0 1px 0 #d9cdb555,inset 0 0 0 2px #0b0b0a,inset 0 0 0 3px #8b806d55,inset 0 -5px 12px #000;
+}
+.creature-card.theme-idea-33:before{border-radius:12px;}
+
+/* 04 · Слоёный сланец — тонкие горизонтальные каменные пласты с контрастным торцом. */
+.creature-card.theme-idea-34{
+  border:1px solid #080b10;border-radius:12px;
+  background-color:#151c25;
+  background-image:
+    repeating-linear-gradient(0deg,transparent 0 3px,#aebdca28 4px,#05080eaa 5px,transparent 6px 10px),
+    repeating-linear-gradient(90deg,#05080c55 0 1px,transparent 1px 23px),
+    linear-gradient(90deg,#090e15,#45515d 4%,#1b2631 9%,#0d141d 50%,#36424e 92%,#090e15 100%),
+    linear-gradient(145deg,#34414e,#121a23 62%,#080d13);
+  box-shadow:0 2px 0 #05080c,0 4px 0 #667582,0 6px 0 #0b1118,0 9px 0 #35434f,0 12px 0 #0a1017,0 20px 31px #000c,
+    inset 0 1px 0 #e1e9ed66,inset 0 0 0 2px #080d13,inset 0 0 0 3px #8798a455,inset 0 -5px 11px #000;
+}
+.creature-card.theme-idea-34:before{border-radius:7px;}
+
+/* 05 · Морская кожа — тёмная зернистая обтяжка с мягким рельефом и кантом. */
+.creature-card.theme-idea-35{
+  border:1px solid #100b0b;border-radius:20px;
+  background-color:#211719;
+  background-image:
+    radial-gradient(ellipse at 30% 25%,#d7a7a012 0 1px,transparent 2px),
+    radial-gradient(ellipse at 70% 65%,#05030388 0 1px,transparent 3px),
+    repeating-linear-gradient(35deg,#e1b5a00a 0 1px,transparent 1px 5px),
+    linear-gradient(145deg,#503638 0%,#2b1d20 48%,#120d10 100%);
+  background-size:7px 7px,9px 9px,auto,auto;
+  box-shadow:0 2px 0 #090607,0 4px 0 #684449,0 6px 0 #160f12,0 9px 0 #39252a,0 12px 0 #120d0f,0 20px 31px #000c,
+    inset 0 1px 0 #f0c4b566,inset 0 0 0 2px #120b0d,inset 0 0 0 3px #a36c7055,inset 0 -5px 12px #080506;
+}
+.creature-card.theme-idea-35:before{border-radius:14px;}
+
+/* 06 · Углеродное плетение — диагональная композитная сетка и холодные ребра. */
+.creature-card.theme-idea-36{
+  border:1px solid #080b0e;border-radius:16px;
+  background-color:#11171c;
+  background-image:
+    repeating-linear-gradient(45deg,#c1d0d51c 0 2px,transparent 2px 7px),
+    repeating-linear-gradient(135deg,#020507bb 0 2px,transparent 2px 7px),
+    linear-gradient(90deg,#080d11,#3b474e 4%,#151e24 10%,#0b1116 50%,#354148 94%,#080d11),
+    linear-gradient(145deg,#303c43,#11191f 58%,#070b0f);
+  background-size:10px 10px,10px 10px,auto,auto;
+  box-shadow:0 2px 0 #030608,0 4px 0 #536169,0 6px 0 #080d11,0 9px 0 #29363e,0 12px 0 #090e12,0 20px 31px #000c,
+    inset 0 1px 0 #dce5e866,inset 0 0 0 2px #080d11,inset 0 0 0 3px #82929a55,inset 0 -5px 11px #000;
+}
+.creature-card.theme-idea-36:before{border-radius:10px;}
