@@ -9,7 +9,7 @@ h1,h2,h3{font-family:Cinzel,Georgia,serif}
 h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .intro{margin:12px 0 0;color:var(--muted);font-size:13px}
 .prototype-stage{display:flex;align-items:center;justify-content:center;gap:clamp(42px,8vw,100px);margin:54px auto 0}
-.creature-card{position:relative;isolation:isolate;width:310px;height:490px;flex:none;padding:17px 17px 16px;border:1px solid #d5bd7c;background:linear-gradient(145deg,#293b50 0%,#17283d 40%,#101a2b 100%);border-radius:17px;box-shadow:0 24px 70px #000b,inset 0 0 0 4px #0b1422,inset 0 0 0 5px #b69a6255}
+.creature-card{position:relative;isolation:isolate;width:310px;height:490px;flex:none;padding:17px 17px 16px;border:1px solid #d5bd7c;background-image:radial-gradient(ellipse at 18% 8%,#ffffff0b 0,transparent 42%),repeating-linear-gradient(7deg,#ffffff06 0px,#ffffff06 1px,transparent 1px,transparent 4px),repeating-linear-gradient(97deg,#00000008 0px,#00000008 1px,transparent 1px,transparent 5px),linear-gradient(145deg,#293b50 0%,#17283d 40%,#101a2b 100%);border-radius:17px;box-shadow:0 24px 70px #000b,inset 0 1px 0 #fff3,inset 0 0 0 3px #0b1422,inset 0 0 0 4px #b69a6277,inset 0 -3px 8px #0008}
 .creature-card:before{content:"";position:absolute;inset:8px;border:1px solid #d2b87955;border-radius:11px;pointer-events:none;z-index:-1}
 .creature-kind-panel{height:25px;display:flex;align-items:center;justify-content:center;gap:10px;margin:0 24px 9px;padding:0 5px;border-top:1px solid #d2b87966;border-bottom:1px solid #d2b87966;background:linear-gradient(90deg,transparent,#0b152477 18%,#0b152477 82%,transparent)}
 .kind-rule{height:1px;flex:1;background:linear-gradient(90deg,transparent,#9ce4dc99)}
