@@ -2217,3 +2217,31 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .theme-idea-36 .effect-panel{padding:11px 14px;border:1px solid #8b6a44;border-radius:2px;background:repeating-linear-gradient(0deg,transparent 0 21px,#72563820 21px 22px),linear-gradient(145deg,#ead8b4,#c4a77a);box-shadow:inset 0 0 0 2px #f4e5c7,inset 0 0 0 4px #a17e52}
 .theme-idea-36 .effect-panel p{color:#493521;font:500 12px/1.55 "Spectral",serif}
 .theme-idea-36 .corner-stat strong{font-family:"Marcellus",serif}
+
+
+/* FIX: угловые жетоны всегда абсолютны и не участвуют в сетке карточки */
+.theme-idea-31 .corner-stat,.theme-idea-32 .corner-stat,.theme-idea-33 .corner-stat,
+.theme-idea-34 .corner-stat,.theme-idea-35 .corner-stat,.theme-idea-36 .corner-stat{
+  position:absolute;z-index:8;display:flex;align-items:center;justify-content:center;
+  width:49px;height:49px;padding:4px;transform:none;flex:none;
+}
+.theme-idea-31 .corner-stat.mana,.theme-idea-32 .corner-stat.mana,.theme-idea-33 .corner-stat.mana,
+.theme-idea-34 .corner-stat.mana,.theme-idea-35 .corner-stat.mana,.theme-idea-36 .corner-stat.mana{
+  top:-9px;left:-9px;right:auto;bottom:auto;
+}
+.theme-idea-31 .corner-stat.speed,.theme-idea-32 .corner-stat.speed,.theme-idea-33 .corner-stat.speed,
+.theme-idea-34 .corner-stat.speed,.theme-idea-35 .corner-stat.speed,.theme-idea-36 .corner-stat.speed{
+  top:-9px;right:-9px;left:auto;bottom:auto;
+}
+.theme-idea-31 .corner-stat.attack,.theme-idea-32 .corner-stat.attack,.theme-idea-33 .corner-stat.attack,
+.theme-idea-34 .corner-stat.attack,.theme-idea-35 .corner-stat.attack,.theme-idea-36 .corner-stat.attack{
+  bottom:-9px;left:-9px;top:auto;right:auto;
+}
+.theme-idea-31 .corner-stat.health,.theme-idea-32 .corner-stat.health,.theme-idea-33 .corner-stat.health,
+.theme-idea-34 .corner-stat.health,.theme-idea-35 .corner-stat.health,.theme-idea-36 .corner-stat.health{
+  bottom:-9px;right:-9px;top:auto;left:auto;
+}
+.theme-idea-31 .corner-stat strong,.theme-idea-32 .corner-stat strong,.theme-idea-33 .corner-stat strong,
+.theme-idea-34 .corner-stat strong,.theme-idea-35 .corner-stat strong,.theme-idea-36 .corner-stat strong{
+  display:block;position:static;font-size:21px;line-height:1;
+}
