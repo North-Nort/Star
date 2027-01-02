@@ -3316,3 +3316,139 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .creature-card.theme-idea-36{
  background-image:repeating-linear-gradient(0deg,transparent 0 5px,#d0ae7d 6px,#392619 7px,#7b5736 9px),linear-gradient(90deg,#21140c,#b38a5a 5%,#563923 12%,#382518 50%,#563923 88%,#b38a5a 95%,#21140c);
 }
+
+
+/* Hearthstone-inspired construction: a thick, sculpted outer body with a recessed parchment face. */
+.creature-card.theme-idea-31,
+.creature-card.theme-idea-32,
+.creature-card.theme-idea-33,
+.creature-card.theme-idea-34,
+.creature-card.theme-idea-35,
+.creature-card.theme-idea-36{
+  position:relative;
+  isolation:isolate;
+  overflow:visible;
+  border:1px solid #21160f;
+  border-radius:19px;
+  padding:17px 17px 16px;
+  box-shadow:
+    0 2px 0 #17100b,
+    0 4px 0 #9a7048,
+    0 6px 0 #382315,
+    0 8px 0 #75502f,
+    0 11px 0 #24170f,
+    0 14px 0 #5b3b23,
+    0 18px 0 #1b120c,
+    0 26px 34px #000d,
+    inset 0 1px 0 #fff7e2aa,
+    inset 0 0 0 2px #120d09,
+    inset 0 0 0 4px #d1a87966,
+    inset 0 -7px 12px #100905;
+}
+.creature-card.theme-idea-31:after,
+.creature-card.theme-idea-32:after,
+.creature-card.theme-idea-33:after,
+.creature-card.theme-idea-34:after,
+.creature-card.theme-idea-35:after,
+.creature-card.theme-idea-36:after{
+  content:"";
+  position:absolute;
+  inset:13px;
+  z-index:0;
+  pointer-events:none;
+  border:2px solid #a78356;
+  border-radius:10px;
+  background:
+    radial-gradient(ellipse at 18% 7%,#fff9e8e8 0,transparent 43%),
+    radial-gradient(ellipse at 88% 92%,#8d69351c 0,transparent 42%),
+    repeating-linear-gradient(2deg,#765a370b 0 1px,transparent 1px 5px),
+    linear-gradient(145deg,#f1e5ca 0%,#e6d5b2 55%,#d5bf96 100%);
+  box-shadow:
+    0 2px 3px #000a,
+    inset 0 1px 0 #fffdf2,
+    inset 0 0 0 2px #f8edda,
+    inset 0 0 0 4px #c5a77a,
+    inset 0 0 0 5px #f6e9d0,
+    inset 0 -7px 13px #73512b2b;
+}
+.creature-card.theme-idea-31:before,
+.creature-card.theme-idea-32:before,
+.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,
+.creature-card.theme-idea-35:before,
+.creature-card.theme-idea-36:before{
+  content:"";
+  position:absolute;
+  inset:9px;
+  z-index:2;
+  pointer-events:none;
+  border:1px solid #e1c18d;
+  border-radius:13px;
+  box-shadow:
+    0 0 0 2px #24170f,
+    0 0 0 3px #b78b58,
+    inset 0 1px 0 #fff8e7,
+    inset 0 -2px 4px #4a2d19aa;
+}
+.creature-card.theme-idea-31 > *,
+.creature-card.theme-idea-32 > *,
+.creature-card.theme-idea-33 > *,
+.creature-card.theme-idea-34 > *,
+.creature-card.theme-idea-35 > *,
+.creature-card.theme-idea-36 > *{
+  position:relative;
+  z-index:1;
+}
+
+/* Exposed sidewall materials: each card has a visibly different carved edge. */
+.creature-card.theme-idea-31{
+  background-color:#17191e;
+  background-image:
+    linear-gradient(90deg,#090c12 0%,#82909b 3%,#27323e 7%,#101720 14%,#26313b 50%,#101720 86%,#27323e 93%,#82909b 97%,#090c12 100%),
+    repeating-linear-gradient(135deg,transparent 0 17px,#c4d0d522 18px,#10151b 20px,transparent 22px 34px);
+  border-color:#080b10;
+  box-shadow:0 2px 0 #05070a,0 4px 0 #9ba8b1,0 6px 0 #111820,0 9px 0 #596773,0 12px 0 #0b1016,0 16px 0 #35414b,0 26px 34px #000d,inset 0 1px 0 #f5fbffb0,inset 0 0 0 3px #05080d,inset 0 -7px 12px #000;
+}
+.creature-card.theme-idea-32{
+  background-color:#292b27;
+  background-image:
+    repeating-linear-gradient(176deg,#171916 0 3px,#77786c 4px,#35382f 6px,#111411 8px,#a19c87 9px,#242720 12px),
+    linear-gradient(90deg,#11130f,#aaa28c 5%,#34372e 12%,#242720 50%,#34372e 88%,#aaa28c 95%,#11130f);
+  border-color:#11130f;
+  box-shadow:0 2px 0 #090b09,0 4px 0 #b2ae9d,0 6px 0 #242720,0 9px 0 #77796c,0 12px 0 #151813,0 16px 0 #45483e,0 26px 34px #000d,inset 0 1px 0 #fffde6aa,inset 0 0 0 3px #11130f,inset 0 -7px 12px #000;
+}
+.creature-card.theme-idea-33{
+  background-color:#222a2e;
+  background-image:
+    radial-gradient(circle at 7px 7px,#d7e0e0 0 1px,#66747a 1.5px 2.5px,#11191d 3px 4px,transparent 4.5px),
+    repeating-linear-gradient(0deg,transparent 0 21px,#aebbc0 22px,#253137 24px,#0b1115 27px),
+    linear-gradient(90deg,#090f13,#b3c0c4 5%,#39474d 12%,#202a2f 50%,#39474d 88%,#b3c0c4 95%,#090f13);
+  background-size:28px 28px,auto,auto;
+  border-color:#090e11;
+  box-shadow:0 2px 0 #05090b,0 4px 0 #c0cbce,0 6px 0 #1c252a,0 9px 0 #74848a,0 12px 0 #0c1216,0 16px 0 #3b484e,0 26px 34px #000d,inset 0 1px 0 #fff,inset 0 0 0 3px #080d10,inset 0 -7px 12px #000;
+}
+.creature-card.theme-idea-34{
+  background-color:#28190f;
+  background-image:
+    repeating-linear-gradient(4deg,#1b1009 0 3px,#7e5532 4px,#c08c56 5px,#3d2818 7px,#130b06 10px),
+    linear-gradient(90deg,#100904,#b17b47 5%,#5b3820 12%,#2b1a0f 50%,#5b3820 88%,#b17b47 95%,#100904);
+  border-color:#130b06;
+  box-shadow:0 2px 0 #090503,0 4px 0 #d0a06b,0 6px 0 #2b190e,0 9px 0 #8a5b32,0 12px 0 #160d07,0 16px 0 #56371f,0 26px 34px #000d,inset 0 1px 0 #f7d5a5aa,inset 0 0 0 3px #100904,inset 0 -7px 12px #000;
+}
+.creature-card.theme-idea-35{
+  background-color:#27202c;
+  background-image:
+    radial-gradient(ellipse at 50% 0%,#d6b4d9 0%,transparent 55%),
+    linear-gradient(90deg,#110d15,#a28aa7 5%,#4c3b54 12%,#2c2232 50%,#4c3b54 88%,#a28aa7 95%,#110d15);
+  border-color:#120e16;
+  box-shadow:0 2px 0 #09070c,0 4px 0 #c6a9c9,0 6px 0 #2a2030,0 9px 0 #826d8b,0 12px 0 #120d17,0 16px 0 #51415a,0 26px 34px #000d,inset 0 1px 0 #fff3ffb0,inset 0 0 0 3px #100b13,inset 0 -7px 12px #000;
+}
+.creature-card.theme-idea-36{
+  background-color:#1d2927;
+  background-image:
+    repeating-linear-gradient(0deg,transparent 0 7px,#b3c8b933 8px,#0b1110 10px,transparent 12px 17px),
+    repeating-linear-gradient(60deg,transparent 0 10px,#a7b9af2b 11px,#101816 13px,transparent 15px 22px),
+    linear-gradient(90deg,#080e0d,#9cae9f 5%,#34483e 12%,#1b2924 50%,#34483e 88%,#9cae9f 95%,#080e0d);
+  border-color:#0a100e;
+  box-shadow:0 2px 0 #050907,0 4px 0 #b5c8b7,0 6px 0 #1b2924,0 9px 0 #6d8576,0 12px 0 #0c1411,0 16px 0 #3b5145,0 26px 34px #000d,inset 0 1px 0 #f5fff5aa,inset 0 0 0 3px #080e0c,inset 0 -7px 12px #000;
+}
