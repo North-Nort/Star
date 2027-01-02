@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&family=Literata:wght@400;500;600;700&family=Old+Standard+TT:wght@400;700&family=Playfair+Display:wght@400;500;600;700&family=PT+Serif:wght@400;700&family=Vollkorn:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&family=Jura:wght@400;500;600;700&family=Kelly+Slab&family=Literata:wght@400;500;600;700&family=Neucha&family=Old+Standard+TT:wght@400;700&family=Pangolin&family=Playfair+Display:wght@400;500;600;700&family=PT+Serif:wght@400;700&family=Ruslan+Display&family=Underdog&family=Vollkorn:wght@400;500;600;700&display=swap');
 :root{color-scheme:dark;--gold:#e4ca8b;--muted:#9baac0}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 8%,#263955 0%,#101a2b 44%,#080e19 100%);color:#f3ecdc;font-family:Manrope,sans-serif}
@@ -2247,11 +2247,17 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 }
 
 
-/* Явные кириллические гарнитуры: отдельный шрифт для каждой из шести карт.
-   Применяются ко всему тексту карточки, чтобы исключить незаметный fallback. */
-.theme-idea-31,.theme-idea-31 *{font-family:"PT Serif",serif!important}
-.theme-idea-32,.theme-idea-32 *{font-family:"Literata",serif!important}
-.theme-idea-33,.theme-idea-33 *{font-family:"Alegreya",serif!important}
-.theme-idea-34,.theme-idea-34 *{font-family:"Old Standard TT",serif!important}
-.theme-idea-35,.theme-idea-35 *{font-family:"Vollkorn",serif!important}
-.theme-idea-36,.theme-idea-36 *{font-family:"Playfair Display",serif!important}
+/* Шесть контрастных типографических характеров. Все семейства имеют кириллические начертания. */
+/* 61 — Руслан: декоративная славянская вывеска для имени, спокойный наборный текст для эффекта. */
+.theme-idea-31 .creature-kind,.theme-idea-31 .creature-name,.theme-idea-31 .corner-stat strong{font-family:"Ruslan Display",serif!important}
+.theme-idea-31 .effect-panel p{font-family:"PT Serif",serif!important;font-weight:400}
+/* 62 — Келли: рубленая геометрическая антиква с тяжёлым, почти литерным рисунком. */
+.theme-idea-32 .creature-card,.theme-idea-32 .creature-card *{font-family:"Kelly Slab",serif!important}
+/* 63 — Пангoлин: живой рукописный почерк, включая заголовки и описание. */
+.theme-idea-33 .creature-card,.theme-idea-33 .creature-card *{font-family:"Pangolin",cursive!important}
+/* 64 — Старопечатный архив: контрастная историческая книжная типографика. */
+.theme-idea-34 .creature-card,.theme-idea-34 .creature-card *{font-family:"Old Standard TT",serif!important}
+/* 65 — Андердог: нарочито неровная рукописная гарнитура, не похожая на книжную антикву. */
+.theme-idea-35 .creature-card,.theme-idea-35 .creature-card *{font-family:"Underdog",cursive!important}
+/* 66 — Юра: строгая геометрическая гротескная типографика картографического атласа. */
+.theme-idea-36 .creature-card,.theme-idea-36 .creature-card *{font-family:"Jura",sans-serif!important}
