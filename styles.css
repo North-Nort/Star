@@ -4276,19 +4276,7 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
   filter:saturate(.72) brightness(.82) contrast(1.12);
 }
 
-/* Grain, pores and small irregularities break up the smooth CGI finish. */
-.creature-card.theme-idea-31:before,
-.creature-card.theme-idea-32:before,
-.creature-card.theme-idea-33:before,
-.creature-card.theme-idea-34:before,
-.creature-card.theme-idea-35:before,
-.creature-card.theme-idea-36:before{
-  background-image:
-    repeating-radial-gradient(ellipse at 17% 23%,#e2c49a0b 0 1px,#08060412 2px 4px,transparent 5px 9px),
-    repeating-linear-gradient(17deg,#09060418 0 1px,transparent 1px 6px),
-    var(--frame-matte-base, linear-gradient(90deg,#17100c,#493522 18%,#241910 50%,#493522 82%,#17100c)) !important;
-}
-
+/* Keep each material's own grain and color layers; only soften its sheen. */
 /* Paper face: dry uncoated fibers, uneven pulp and muted low-contrast patina. */
 .creature-card.theme-idea-31:after,
 .creature-card.theme-idea-32:after,
