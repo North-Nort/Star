@@ -51,3 +51,51 @@ h1{font:600 clamp(34px,5vw,56px)/1.1 "Roboto Slab",Georgia,serif;letter-spacing:
 @media(max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 13px}.page{padding-top:38px}.card{aspect-ratio:.66/1}.card-body{gap:6px;padding:4px}.name{font-size:18px}.effect{font-size:8px;padding:6px;min-height:48px}.stat{min-height:40px}.stat span{font-size:6px}.stat b{font-size:16px}.layout-2 .card-body,.layout-3 .card-body,.layout-5 .card-body,.layout-7 .card-body,.layout-9 .card-body{grid-template-columns:1fr .8fr}}
 @media(max-width:430px){.topbar{height:56px;padding:0 13px}.top-meta{font-size:7px}.page{padding:32px 10px 22px}.gallery{gap:18px 10px}.card{padding:7px;aspect-ratio:.64/1}.card-body{gap:5px;padding:3px}.name{font-size:15px;padding:6px 3px}.effect{font-size:7px;line-height:1.35;min-height:42px;padding:5px}.stats{gap:3px}.stat{min-height:35px;padding:3px 1px}.stat span{font-size:5px}.stat b{font-size:14px}.art-mark{font-size:54px}.footer{font-size:7px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+
+/* REVISION 06 — illustrated card composition; stats are sculpted ornaments, never a row or grid */
+.card{padding:10px;border-radius:13px 13px 17px 17px;background:
+ linear-gradient(135deg,#fff8e8 0%,transparent 13%),
+ linear-gradient(315deg,#40352a55,transparent 35%),
+ linear-gradient(120deg,#eee5d3 0%,var(--face) 38%,#9d9485 100%);
+ box-shadow:0 2px 0 #fff9e9,0 5px 0 #a79a83,0 8px 0 #3b332a,0 17px 23px #000a,0 31px 40px #0007,inset 0 1px 3px #fff,inset 0 -6px 10px #24201a99}
+.card:before{inset:5px;border:1px solid #665b4b;border-radius:9px 9px 13px 13px;box-shadow:inset 0 1px 2px #fff8,0 0 0 2px #e7dcc5aa}
+.card-body{position:relative;height:100%;display:flex;flex-direction:column;gap:8px;padding:5px 5px 7px}
+.name{position:relative;z-index:2;flex:0 0 auto;padding:9px 7px 10px;border:1px solid #8a785e;border-radius:5px 5px 12px 12px;background:linear-gradient(180deg,#f6edda,#c9b99b);box-shadow:0 3px 0 #716047,0 5px 8px #34271866,inset 0 1px 2px #fff;text-align:center;text-shadow:0 1px #fff8}
+.art{flex:1 1 auto;min-height:0;margin:1px 1px 0;border:4px solid var(--edge);border-radius:8px 8px 13px 13px;background:linear-gradient(145deg,#fff3,transparent 28%),radial-gradient(ellipse at 50% 42%,var(--artA),var(--artB) 78%);box-shadow:0 2px 0 #f7edda,0 5px 0 #625746,0 8px 10px #0009,inset 0 2px 3px #fff6,inset 0 -12px 20px #000b,inset 0 0 0 2px #d9c89d}
+.art:before{inset:9px;border:1px solid #e2d0a277;border-radius:5px 5px 10px 10px;box-shadow:inset 0 0 20px #0007}
+.art-frame{width:56%;border:2px solid #d9c99b66;box-shadow:0 0 0 8px #d9c99b12,0 0 0 17px #d9c99b09}
+.art-mark{font-size:clamp(70px,6vw,100px);filter:drop-shadow(0 5px 2px #000) drop-shadow(0 12px 10px #000b)}
+.effect{position:relative;z-index:2;flex:0 0 auto;min-height:55px;margin:0 3px;padding:9px 11px 10px 14px;border:1px solid #897656;border-radius:3px 10px 4px 10px;background:linear-gradient(145deg,#f1e7d1,#c9b895);box-shadow:0 3px 0 #766044,0 5px 8px #21180f66,inset 0 1px 2px #fff,inset 0 -3px 5px #88745166;color:#302b25;font-size:clamp(8px,.78vw,10px);line-height:1.45}
+.effect:before{content:"";position:absolute;left:5px;top:7px;bottom:7px;width:2px;background:#8e744d}
+.stats{position:absolute;z-index:4;inset:55px 0 65px;display:block;pointer-events:none}
+.stat{position:absolute;width:48px;height:51px;min-height:0;padding:3px 2px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1px;border:2px solid #e5d1a5;border-radius:48% 48% 43% 43% / 38% 38% 52% 52%;background:radial-gradient(circle at 33% 22%,#f6e8c8 0,#b6a17c 48%,#66543c 100%);color:#29251e;box-shadow:0 2px 0 #4b3825,0 5px 8px #000b,inset 0 2px 3px #fff,inset 0 -4px 7px #4b382b;text-align:center}
+.stat:after{content:"";position:absolute;inset:3px;border:1px solid #66543b88;border-radius:inherit;pointer-events:none}
+.stat span{font-size:6px;line-height:1.05;letter-spacing:.01em;color:#40382d;text-transform:uppercase}
+.stat b{font:700 20px/1 "Roboto Slab",Georgia,serif;color:#211d18;text-shadow:0 1px #fff9}
+.speed{border-top:2px solid #73909a}.cost{border-top:2px solid #b08a4f}.attack{border-top:2px solid #a65d50}.health{border-top:2px solid #6f8c68}
+/* Every card gets a distinct asymmetrical constellation of four stat medallions. */
+.layout-1 .speed{top:4%;left:3%}.layout-1 .cost{top:4%;right:3%}.layout-1 .attack{bottom:4%;left:3%}.layout-1 .health{bottom:4%;right:3%}
+.layout-2 .speed{top:8%;left:-3%}.layout-2 .cost{top:27%;right:-5%}.layout-2 .attack{bottom:22%;left:-4%}.layout-2 .health{bottom:2%;right:4%}
+.layout-3 .speed{top:2%;left:43%;transform:translateX(-50%)}.layout-3 .cost{top:29%;right:1%}.layout-3 .attack{bottom:24%;left:0}.layout-3 .health{bottom:0;left:48%;transform:translateX(-50%)}
+.layout-4 .speed{top:8%;right:2%}.layout-4 .cost{top:42%;left:-4%}.layout-4 .attack{bottom:3%;right:9%}.layout-4 .health{top:48%;right:-4%}
+.layout-5 .speed{top:1%;left:8%}.layout-5 .cost{top:39%;right:-4%}.layout-5 .attack{bottom:3%;left:13%}.layout-5 .health{top:21%;left:-5%}
+.layout-6 .speed{top:-2%;left:50%;transform:translateX(-50%)}.layout-6 .cost{top:35%;left:-4%}.layout-6 .attack{top:35%;right:-4%}.layout-6 .health{bottom:-2%;left:50%;transform:translateX(-50%)}
+.layout-7 .speed{top:3%;right:1%}.layout-7 .cost{top:33%;left:-5%}.layout-7 .attack{bottom:3%;right:1%}.layout-7 .health{top:48%;left:43%;transform:translateX(-50%)}
+.layout-8 .speed{top:6%;left:-3%}.layout-8 .cost{top:6%;right:-3%}.layout-8 .attack{bottom:0;left:23%}.layout-8 .health{bottom:0;right:12%}
+.layout-9 .speed{top:22%;left:-4%}.layout-9 .cost{top:1%;right:7%}.layout-9 .attack{bottom:3%;left:4%}.layout-9 .health{top:46%;right:-4%}
+.layout-10 .speed{top:0;left:18%}.layout-10 .cost{top:29%;right:-4%}.layout-10 .attack{bottom:0;right:17%}.layout-10 .health{top:43%;left:-4%}
+/* Material treatments and more deliberate silhouette details */
+.leather{background:linear-gradient(145deg,#795d48,#392920 54%,#201916);border-color:#c5a477;box-shadow:0 2px 0 #d7bb8b,0 5px 0 #5c3b28,0 8px 0 #1c1511,0 18px 24px #000b,inset 0 1px 3px #f7dcb0,inset 0 -6px 10px #120c09}
+.leather .name{background:linear-gradient(#6c503b,#34251e);color:#f1e1c5;border-color:#c09a68;text-shadow:0 2px 3px #000}.leather .effect{background:linear-gradient(145deg,#76573e,#39281f);color:#f0e2c9;border-color:#c09a68}.leather .effect:before{background:#d0ad76}
+.wood{background:repeating-linear-gradient(8deg,#c6a574 0 5px,#a98251 6px 9px,#d1b384 10px 14px);border-color:#e0c493}
+.stone{background:linear-gradient(145deg,#c4c4bc,#777b79 58%,#4a4d4d);border-color:#e0e0d5}.stone .name,.stone .effect{background:linear-gradient(#e3e1d9,#a8aaa5)}
+.manuscript{background:linear-gradient(145deg,#f3e6c6,#c4aa78 75%,#9d8050)}
+.bronze{background:linear-gradient(145deg,#a99b6c,#59533b 58%,#302c22);border-color:#d8bd7d}.bronze .name{background:linear-gradient(#716545,#3e3828);color:#f2e5c8}.bronze .effect{background:linear-gradient(#d4c49c,#9e8b60)}
+.tome{background:linear-gradient(145deg,#694d5b,#30232d 72%,#1b171d);border-color:#c4a17b}.tome .name{background:linear-gradient(#654958,#30212c);color:#f3e2cf}.tome .effect{background:linear-gradient(#e0cdb7,#a98d7c)}
+.wax{background:linear-gradient(145deg,#f0dfc3,#c7a98d 70%,#956c59);border-color:#a64d40}
+.relic{background:linear-gradient(145deg,#dedde6,#9294ad 60%,#555b7b);border-color:#d9d8e9}
+.bark{background:repeating-linear-gradient(95deg,#b8ae7e 0 4px,#93895d 5px 8px,#c5b98a 9px 13px);border-color:#d7ca9c}
+@media(max-width:1100px){.stat{width:44px;height:47px}.stats{inset:52px 0 62px}}
+@media(max-width:700px){.card{aspect-ratio:.66/1}.card-body{gap:6px}.stats{inset:51px 0 58px}.stat{width:40px;height:43px}.stat span{font-size:5px}.stat b{font-size:17px}.effect{font-size:8px;min-height:49px;padding:7px 8px 8px 11px}}
+@media(max-width:430px){.card{padding:7px;aspect-ratio:.64/1}.card-body{gap:5px;padding:3px}.name{font-size:15px;padding:7px 4px 8px}.stats{inset:48px 0 52px}.stat{width:34px;height:37px;border-width:1px}.stat span{font-size:4.5px}.stat b{font-size:15px}.effect{font-size:7px;min-height:43px;padding:6px 7px 6px 10px}.art-mark{font-size:54px}}
