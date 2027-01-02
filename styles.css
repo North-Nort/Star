@@ -2840,3 +2840,11 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
     inset 0 0 0 4px #fff3dc66,
     inset 0 -3px 7px #75553233;
 }
+
+
+/* 87 · Пятая рамка: камея перевёрнута — округлая арка направлена вниз. */
+.creature-card.theme-idea-35 .art-frame{
+  clip-path:inset(0 round 18px 18px 48% 48% / 14px 14px 42% 42%);
+  border:5px solid #d5bd91;
+  border-radius:18px 18px 48% 48% / 14px 14px 42% 42%;
+}
