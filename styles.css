@@ -4131,3 +4131,35 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .creature-card.theme-idea-34 > .art-frame{
   margin-top:0 !important;
 }
+
+
+/* Variant 04: place the creature type directly on the existing dark upper rim beside mana. */
+.creature-card.theme-idea-34 > .creature-kind-panel{
+  position:absolute !important;
+  top:-10px !important;
+  left:45px !important;
+  width:145px !important;
+  height:25px !important;
+  margin:0 !important;
+  padding:0 5px !important;
+  z-index:9 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:0 !important;
+  border:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+}
+.creature-card.theme-idea-34 > .creature-kind-panel .kind-rule{
+  display:none !important;
+}
+.creature-card.theme-idea-34 > .creature-kind-panel .creature-kind{
+  color:#e5c18a !important;
+  font-size:9px !important;
+  letter-spacing:.14em !important;
+  text-shadow:0 1px 2px #100a06,0 0 5px #100a06 !important;
+}
+.creature-card.theme-idea-34 > .art-frame{
+  margin-top:0 !important;
+}
