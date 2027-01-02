@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10172b">
   <title>Прототип карты существа</title>
-  <link rel="stylesheet" href="styles.css?v=design-six-1">
+  <link rel="stylesheet" href="styles.css?v=parchment-six-2">
 </head>
 <body>
   <main class="workspace">
@@ -82,12 +82,12 @@
     <script>
       (() => {
         const designs = [
-          { id: "midnight", name: "01 · Сумеречный", className: "theme-midnight" },
-          { id: "ember", name: "02 · Кузнечный", className: "theme-ember" },
-          { id: "jade", name: "03 · Изумрудный", className: "theme-jade" },
-          { id: "arcane", name: "04 · Арканум", className: "theme-arcane" },
-          { id: "parchment", name: "05 · Пергамент", className: "theme-parchment" },
-          { id: "obsidian", name: "06 · Обсидиан", className: "theme-obsidian" }
+          { id: "archive", name: "01 · Архивный лист", className: "theme-parchment-archive" },
+          { id: "cartographer", name: "02 · Атлас картографа", className: "theme-parchment-cartographer" },
+          { id: "alchemy", name: "03 · Алхимический фолиант", className: "theme-parchment-alchemy" },
+          { id: "herbarium", name: "04 · Королевский гербарий", className: "theme-parchment-herbarium" },
+          { id: "burnt", name: "05 · Обожжённая рукопись", className: "theme-parchment-burnt" },
+          { id: "sunatlas", name: "06 · Солнечный атлас", className: "theme-parchment-sunatlas" }
         ];
         const gallery = document.getElementById("designGallery");
         const template = document.getElementById("cardTemplate");
@@ -130,6 +130,7 @@
             item.classList.toggle("is-final", item.dataset.design === selected.id);
           });
           keep.hidden = true;
+          gallery.classList.add("single-design");
           showAll.hidden = false;
           status.textContent = "Оставлен дизайн: " + selected.name + ".";
         });
@@ -138,6 +139,7 @@
             item.hidden = false;
             item.classList.remove("is-final");
           });
+          gallery.classList.remove("single-design");
           keep.hidden = false;
           keep.disabled = !selected;
           showAll.hidden = true;
