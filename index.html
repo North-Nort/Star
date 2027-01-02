@@ -2,10 +2,10 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#17130f">
-<meta name="description" content="Десять визуальных направлений коллекционных карт для Star TCG.">
-<title>STAR — Атлас карт</title>
+<meta name="description" content="Десять самостоятельных материальных концепций карт для Star TCG.">
+<title>STAR — Атлас артефактов</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,147 +13,148 @@
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="#" aria-label="Star TCG"><span class="brand-mark">✳</span><span>STAR</span><small>TCG</small></a>
-  <div class="top-meta"><span>АРХИВ ДИЗАЙНА</span><i></i><span>КОЛЛЕКЦИЯ 001</span></div>
-  <a class="top-link" href="#collection">КАРТЫ <b>10</b> <span>↘</span></a>
+  <a class="brand" href="#" aria-label="Star TCG"><span class="brand-star">✳</span> STAR <small>TCG</small></a>
+  <div class="top-note">АРХИВ МАТЕРИАЛОВ <i></i> ВЫПУСК 01</div>
+  <a class="top-link" href="#collection">К КОЛЛЕКЦИИ <b>10</b> ↘</a>
 </header>
 <main>
-  <section class="intro">
-    <div class="eyebrow"><span></span> STAR / МИР СУЩЕСТВ <span></span></div>
-    <h1>Атлас <em>форм</em></h1>
-    <p class="intro-copy">Десять способов рассказать историю одним предметом.<br>Материалы, рельеф и характер — в каждой карте.</p>
-    <div class="intro-bottom"><span>10 КОНЦЕПЦИЙ</span><span>ВЕРТИКАЛЬНЫЙ ФОРМАТ</span><span>ЕДИНАЯ СИСТЕМА СТАТОВ</span></div>
+  <section class="hero">
+    <div class="eyebrow"><span></span> STAR / КОЛЛЕКЦИОННАЯ КАРТОЧНАЯ ИГРА <span></span></div>
+    <h1>Предметы <em>легенд</em></h1>
+    <p>Десять форм. Десять материалов. Одна система мира.<br>Каждая карта — вещь, которую хочется взять в руку.</p>
+    <div class="hero-meta"><span>01—10 / ЭСКИЗЫ</span><span>ВЕРТИКАЛЬНЫЙ ФОРМАТ</span><span>БЕЗ ПОДПИСЕЙ СТАТОВ</span></div>
   </section>
 
-  <section class="section-head" id="collection">
-    <div><span class="section-kicker">ПОЛЕВЫЕ ЗАПИСИ / 01—10</span><h2>Коллекция существ</h2></div>
-    <p>Десять разных композиций. Сравнивайте расположение статов, материалы и рамки.</p>
+  <section class="collection-head" id="collection">
+    <div><span class="overline">КАТАЛОГ / ПЕРВАЯ ГЛАВА</span><h2>Десять артефактов</h2></div>
+    <p>Разные края, глубина, фактуры и собственная композиция характеристик.</p>
   </section>
-  <section class="gallery-tools" aria-label="Фильтры коллекции">
-    <div class="filter-list" role="group" aria-label="Фильтр по материалу">
-      <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Все <span>10</span></button>
-      <button class="filter-chip" type="button" data-filter="organic" aria-pressed="false">Органика</button>
-      <button class="filter-chip" type="button" data-filter="mineral" aria-pressed="false">Минералы</button>
-      <button class="filter-chip" type="button" data-filter="crafted" aria-pressed="false">Металл и лак</button>
-      <button class="filter-chip" type="button" data-filter="elemental" aria-pressed="false">Стихии</button>
+
+  <section class="toolbar" aria-label="Управление коллекцией">
+    <div class="filters" role="group" aria-label="Фильтр">
+      <button class="filter active" data-filter="all" aria-pressed="true">Все <b>10</b></button>
+      <button class="filter" data-filter="paper" aria-pressed="false">Бумага</button>
+      <button class="filter" data-filter="natural" aria-pressed="false">Природные</button>
+      <button class="filter" data-filter="forged" aria-pressed="false">Кованые</button>
+      <button class="filter" data-filter="strange" aria-pressed="false">Иные</button>
     </div>
-    <label class="search-box"><span>⌕</span><input id="card-search" type="search" placeholder="Найти карту…" autocomplete="off"><kbd> / </kbd></label>
-    <p class="result-count" aria-live="polite">Показано <b id="visible-count">10</b> из 10</p>
+    <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Найти карту…" autocomplete="off"><kbd>/</kbd></label>
+    <div class="counter" aria-live="polite">ПОКАЗАНО <b id="count">10</b> / 10</div>
   </section>
 
-  <section class="card-grid" aria-label="Десять концепций карт">
-    <article class="card parchment">
-      <div class="card-inner">
-        <div class="card-top"><span>STAR BESTIARY</span><span>№ 001 <b>✧</b></span></div>
-        <div class="nameplate"><div><h3>Хранитель порога</h3><small>СТРАЖ · ЧЕЛОВЕК</small></div><span class="rarity">✦</span></div>
-        <div class="art art-guardian"><div class="art-sun"></div><div class="art-arch"></div><div class="figure guardian"><i></i></div><span class="art-word">VIGIL</span><span class="art-index">I</span></div>
-        <div class="rule"><span class="rule-label">ПАССИВНОЕ · ЗАЩИТА</span><p>Получает +1 к здоровью за каждого другого союзного Стража.</p></div>
-        <div class="stats"><div class="cost"><small>МАНА</small><b>3</b></div><div class="speed"><small>СКОРОСТЬ</small><b>2</b></div><div class="attack"><small>АТАКА</small><b>4</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>6</b></div></div>
-        <div class="card-foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>001 / 120</span></div>
+  <section class="gallery" aria-label="Десять прототипов карт">
+    <article class="card codex paper" data-material="paper">
+      <div class="card-shell">
+        <div class="topline"><span>LIBER NOCTIS</span><span>01 <i>✧</i></span></div>
+        <div class="titleband"><div><h3>Хранитель порога</h3><small>СТРАЖ · ЧЕЛОВЕК</small></div><b class="rarity">✦</b></div>
+        <div class="art guardian"><span class="art-caption">VIGIL / I</span><div class="sun"></div><div class="arch"></div><div class="person"></div></div>
+        <div class="effect"><span class="sigil">⌑</span><p>За каждого союзного Стража получает +1 к здоровью.</p></div>
+        <div class="numbers n1"><b class="mana">3</b><b class="speed">2</b><b class="attack">4</b><b class="health">6</b></div>
+        <div class="footline"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>001 / 120</span></div>
       </div>
     </article>
 
-    <article class="card leather">
-      <div class="card-inner">
-        <div class="card-top"><span>THE ASHEN ROAD</span><span>№ 002 <b>◆</b></span></div>
-        <div class="nameplate"><div><h3>Пепельный всадник</h3><small>НАЛЁТЧИК · ПРОКЛЯТЫЙ</small></div><span class="rarity">✦✦</span></div>
-        <div class="art art-rider"><div class="moon"></div><div class="rider-horse"></div><div class="rider-spear"></div><span class="art-word">ASH / RIDE</span><span class="art-index">II</span></div>
-        <div class="rule"><span class="rule-label">НАТИСК · ПОПАДАНИЕ</span><p>После атаки цель теряет 1 скорость до конца следующего хода.</p></div>
-        <div class="stats"><div class="cost"><small>МАНА</small><b>5</b></div><div class="speed"><small>СКОРОСТЬ</small><b>4</b></div><div class="attack"><small>АТАКА</small><b>5</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>4</b></div></div>
-        <div class="card-foot"><span>✧ ПЕПЕЛЬНЫЙ ПУТЬ ✧</span><span>002 / 120</span></div>
+    <article class="card hide leather natural" data-material="natural">
+      <div class="card-shell">
+        <div class="topline"><span>ASHEN ROAD</span><span>02 <i>◆</i></span></div>
+        <div class="titleband"><div><h3>Пепельный всадник</h3><small>НАЛЁТЧИК · ПРОКЛЯТЫЙ</small></div><b class="rarity">✦✦</b></div>
+        <div class="art rider"><span class="art-caption">ASH / RIDE</span><div class="moon"></div><div class="horse"></div><div class="riderbody"></div><div class="lance"></div></div>
+        <div class="effect"><span class="sigil">⚔</span><p>После атаки цель теряет 1 скорость до конца следующего хода.</p></div>
+        <div class="numbers n2"><b class="mana">5</b><b class="speed">4</b><b class="attack">5</b><b class="health">4</b></div>
+        <div class="footline"><span>✧ ПЕПЕЛЬНЫЙ ПУТЬ ✧</span><span>002 / 120</span></div>
       </div>
     </article>
 
-    <article class="card wood">
-      <div class="card-inner">
-        <div class="card-top"><span>ROOTS OF ELD</span><span>№ 003 <b>♧</b></span></div>
-        <div class="nameplate"><div><h3>Дубовый исполин</h3><small>ДРЕВНИЙ · СТРАЖ</small></div><span class="rarity">✦✦</span></div>
-        <div class="art art-titan"><div class="tree-crown"></div><div class="tree-body"></div><div class="tree-runes">ᛉ ᚷ ᛟ</div><span class="art-word">OLD ROOT</span><span class="art-index">III</span></div>
-        <div class="rule"><span class="rule-label">РОЩА · НАЧАЛО ХОДА</span><p>Лечит самого слабого союзника на 1 здоровье в начале вашего хода.</p></div>
-        <div class="stats"><div class="cost"><small>МАНА</small><b>4</b></div><div class="speed"><small>СКОРОСТЬ</small><b>1</b></div><div class="attack"><small>АТАКА</small><b>3</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>8</b></div></div>
-        <div class="card-foot"><span>✧ КОРНИ ЭЛЬДА ✧</span><span>003 / 120</span></div>
+    <article class="card timber natural" data-material="natural">
+      <div class="card-shell">
+        <div class="topline"><span>ROOTS OF ELD</span><span>03 <i>♧</i></span></div>
+        <div class="titleband"><div><h3>Дубовый исполин</h3><small>ДРЕВНИЙ · СТРАЖ</small></div><b class="rarity">✦✦</b></div>
+        <div class="art oak"><span class="art-caption">OLD ROOT</span><div class="canopy"></div><div class="trunk"></div><div class="runes">ᛉ ᚷ ᛟ</div></div>
+        <div class="effect"><span class="sigil">♧</span><p>В начале хода лечит самого слабого союзника на 1.</p></div>
+        <div class="numbers n3"><b class="mana">4</b><b class="speed">1</b><b class="attack">3</b><b class="health">8</b></div>
+        <div class="footline"><span>✧ КОРНИ ЭЛЬДА ✧</span><span>003 / 120</span></div>
       </div>
     </article>
 
-    <article class="card obsidian">
-      <div class="card-inner">
-        <div class="card-top"><span>THE DEEP</span><span>№ 004 <b>◈</b></span></div>
-        <div class="nameplate"><div><h3>Оракул бездны</h3><small>МИСТИК · ДУХ</small></div><span class="rarity">✦✦✦</span></div>
-        <div class="art art-oracle"><div class="void-ring"></div><div class="void-eye"></div><div class="void-rays"></div><span class="art-word">ABYSSAL</span><span class="art-index">IV</span></div>
-        <div class="rule"><span class="rule-label">ПРОРОЧЕСТВО · ВХОД</span><p>Посмотрите верхнюю карту колоды. Можете отправить её в сброс.</p></div>
-        <div class="stats"><div class="cost"><small>МАНА</small><b>4</b></div><div class="speed"><small>СКОРОСТЬ</small><b>2</b></div><div class="attack"><small>АТАКА</small><b>2</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>5</b></div></div>
-        <div class="card-foot"><span>✧ БЕЗДОННЫЙ ХОР ✧</span><span>004 / 120</span></div>
+    <article class="card obsidian strange" data-material="strange">
+      <div class="card-shell">
+        <div class="topline"><span>THE DEEP</span><span>04 <i>◈</i></span></div>
+        <div class="titleband"><div><h3>Оракул бездны</h3><small>МИСТИК · ДУХ</small></div><b class="rarity">✦✦✦</b></div>
+        <div class="art oracle"><span class="art-caption">ABYSSAL</span><div class="ring"></div><div class="eye"></div><div class="rays"></div></div>
+        <div class="effect"><span class="sigil">◉</span><p>Посмотрите верхнюю карту колоды. Можете отправить её в сброс.</p></div>
+        <div class="numbers n4"><b class="mana">4</b><b class="speed">2</b><b class="attack">2</b><b class="health">5</b></div>
+        <div class="footline"><span>✧ БЕЗДОННЫЙ ХОР ✧</span><span>004 / 120</span></div>
       </div>
     </article>
 
-    <article class="card brass">
-      <div class="card-inner">
-        <div class="card-top"><span>BRASS ARCHIVE</span><span>№ 005 <b>⚙</b></span></div>
-        <div class="nameplate"><div><h3>Медный голем</h3><small>КОНСТРУКТ · АРТЕФАКТ</small></div><span class="rarity">✦✦</span></div>
-        <div class="art art-golem"><div class="gear gear-a"></div><div class="gear gear-b"></div><div class="golem-body"><i></i></div><span class="art-word">MACHINA</span><span class="art-index">V</span></div>
-        <div class="rule"><span class="rule-label">МЕХАНИЗМ · ОДИН РАЗ</span><p>Первый полученный удар за раунд уменьшает урон на 2.</p></div>
-        <div class="stats"><div class="cost"><small>МАНА</small><b>6</b></div><div class="speed"><small>СКОРОСТЬ</small><b>1</b></div><div class="attack"><small>АТАКА</small><b>6</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>7</b></div></div>
-        <div class="card-foot"><span>✧ МЕДНЫЙ АРХИВ ✧</span><span>005 / 120</span></div>
+    <article class="card brass forged" data-material="forged">
+      <div class="card-shell">
+        <div class="topline"><span>BRASS ARCHIVE</span><span>05 <i>⚙</i></span></div>
+        <div class="titleband"><div><h3>Медный голем</h3><small>КОНСТРУКТ · АРТЕФАКТ</small></div><b class="rarity">✦✦</b></div>
+        <div class="art machine"><span class="art-caption">MACHINA</span><div class="gear g1"></div><div class="gear g2"></div><div class="golem"></div></div>
+        <div class="effect"><span class="sigil">⚙</span><p>Первый полученный удар за раунд уменьшает урон на 2.</p></div>
+        <div class="numbers n5"><b class="mana">6</b><b class="speed">1</b><b class="attack">6</b><b class="health">7</b></div>
+        <div class="footline"><span>✧ МЕДНЫЙ АРХИВ ✧</span><span>005 / 120</span></div>
       </div>
     </article>
 
-    <article class="card vellum">
-      <div class="card-inner">
-        <div class="card-top"><span>SKY CHRONICLES</span><span>№ 006 <b>☼</b></span></div>
-        <div class="nameplate"><div><h3>Солнечная жрица</h3><small>ЖРИЦА · СВЕТ</small></div><span class="rarity">✦✦✦</span></div>
-        <div class="art art-priestess"><div class="halo"></div><div class="priestess-shape"><i></i></div><div class="priestess-rays"></div><span class="art-word">SOLARIA</span><span class="art-index">VI</span></div>
-        <div class="rule"><span class="rule-label">БЛАГОСЛОВЕНИЕ · ВХОД</span><p>Восстанавливает 2 здоровья вашему герою и ближайшему союзнику.</p></div>
-        <div class="stats"><div class="cost"><small>МАНА</small><b>3</b></div><div class="speed"><small>СКОРОСТЬ</small><b>2</b></div><div class="attack"><small>АТАКА</small><b>2</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>4</b></div></div>
-        <div class="card-foot"><span>✧ НЕБЕСНЫЕ ХРОНИКИ ✧</span><span>006 / 120</span></div>
+    <article class="card vellum paper" data-material="paper">
+      <div class="card-shell">
+        <div class="topline"><span>SKY CHRONICLES</span><span>06 <i>☼</i></span></div>
+        <div class="titleband"><div><h3>Солнечная жрица</h3><small>ЖРИЦА · СВЕТ</small></div><b class="rarity">✦✦✦</b></div>
+        <div class="art priestess"><span class="art-caption">SOLARIA</span><div class="halo"></div><div class="sunfigure"></div><div class="sunrays"></div></div>
+        <div class="effect"><span class="sigil">☼</span><p>При появлении восстанавливает 2 здоровья герою и союзнику.</p></div>
+        <div class="numbers n6"><b class="mana">3</b><b class="speed">2</b><b class="attack">2</b><b class="health">4</b></div>
+        <div class="footline"><span>✧ НЕБЕСНЫЕ ХРОНИКИ ✧</span><span>006 / 120</span></div>
       </div>
     </article>
 
-    <article class="card slate">
-      <div class="card-inner">
-        <div class="card-top"><span>FROSTBOUND</span><span>№ 007 <b>❄</b></span></div>
-        <div class="nameplate"><div><h3>Ледяной ловчий</h3><small>ОХОТНИК · СЕВЕР</small></div><span class="rarity">✦✦</span></div>
-        <div class="art art-hunter"><div class="ice-moon"></div><div class="ice-mountains"></div><div class="hunter-shape"><i></i></div><span class="art-word">NORTH / 07</span><span class="art-index">VII</span></div>
-        <div class="rule"><span class="rule-label">ЗАСАДА · ПЕРВАЯ АТАКА</span><p>Наносит +2 урона существу, которое уже двигалось в этом ходу.</p></div>
-        <div class="stats"><div class="cost"><small>МАНА</small><b>4</b></div><div class="speed"><small>СКОРОСТЬ</small><b>3</b></div><div class="attack"><small>АТАКА</small><b>4</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>3</b></div></div>
-        <div class="card-foot"><span>✧ ЛЕДЯНОЙ РУБЕЖ ✧</span><span>007 / 120</span></div>
+    <article class="card slate strange" data-material="strange">
+      <div class="card-shell">
+        <div class="topline"><span>FROSTBOUND</span><span>07 <i>❄</i></span></div>
+        <div class="titleband"><div><h3>Ледяной ловчий</h3><small>ОХОТНИК · СЕВЕР</small></div><b class="rarity">✦✦</b></div>
+        <div class="art hunter"><span class="art-caption">NORTH / 07</span><div class="ice-moon"></div><div class="mountains"></div><div class="hunterbody"></div></div>
+        <div class="effect"><span class="sigil">❄</span><p>Наносит +2 урона существу, которое уже двигалось в этом ходу.</p></div>
+        <div class="numbers n7"><b class="mana">4</b><b class="speed">3</b><b class="attack">4</b><b class="health">3</b></div>
+        <div class="footline"><span>✧ ЛЕДЯНОЙ РУБЕЖ ✧</span><span>007 / 120</span></div>
       </div>
     </article>
 
-    <article class="card crimson">
-      <div class="card-inner">
-        <div class="card-top"><span>THE RED OATH</span><span>№ 008 <b>♜</b></span></div>
-        <div class="nameplate"><div><h3>Алый дуэлянт</h3><small>ВОИН · ДВОРЯНИН</small></div><span class="rarity">✦✦</span></div>
-        <div class="art art-duelist"><div class="red-disc"></div><div class="duelist-blade"></div><div class="duelist-shape"><i></i></div><span class="art-word">HONOR / BLOOD</span><span class="art-index">VIII</span></div>
-        <div class="rule"><span class="rule-label">ВЫЗОВ · АТАКА</span><p>Если атакует существо с большим здоровьем, получает +2 к атаке.</p></div>
-        <div class="stats"><div class="cost"><small>МАНА</small><b>3</b></div><div class="speed"><small>СКОРОСТЬ</small><b>3</b></div><div class="attack"><small>АТАКА</small><b>5</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>3</b></div></div>
-        <div class="card-foot"><span>✧ АЛАЯ КЛЯТВА ✧</span><span>008 / 120</span></div>
+    <article class="card crimson forged" data-material="forged">
+      <div class="card-shell">
+        <div class="topline"><span>THE RED OATH</span><span>08 <i>♜</i></span></div>
+        <div class="titleband"><div><h3>Алый дуэлянт</h3><small>ВОИН · ДВОРЯНИН</small></div><b class="rarity">✦✦</b></div>
+        <div class="art duelist"><span class="art-caption">HONOR / BLOOD</span><div class="redmoon"></div><div class="blade"></div><div class="duelistbody"></div></div>
+        <div class="effect"><span class="sigil">⚔</span><p>Если атакует существо с большим здоровьем, получает +2 к атаке.</p></div>
+        <div class="numbers n8"><b class="mana">3</b><b class="speed">3</b><b class="attack">5</b><b class="health">3</b></div>
+        <div class="footline"><span>✧ АЛАЯ КЛЯТВА ✧</span><span>008 / 120</span></div>
       </div>
     </article>
 
-    <article class="card sea">
-      <div class="card-inner">
-        <div class="card-top"><span>THE DROWNED KINGDOM</span><span>№ 009 <b>≈</b></span></div>
-        <div class="nameplate"><div><h3>Морская химера</h3><small>ЧУДОВИЩЕ · ГЛУБИНА</small></div><span class="rarity">✦✦✦</span></div>
-        <div class="art art-leviathan"><div class="sea-moon"></div><div class="sea-waves"></div><div class="leviathan"><i></i></div><span class="art-word">TIDEBORN</span><span class="art-index">IX</span></div>
-        <div class="rule"><span class="rule-label">ПРИЛИВ · ПЕРЕМЕЩЕНИЕ</span><p>После перемещения наносит 1 урон всем соседним вражеским существам.</p></div>
-        <div class="stats"><div class="cost"><small>МАНА</small><b>5</b></div><div class="speed"><small>СКОРОСТЬ</small><b>3</b></div><div class="attack"><small>АТАКА</small><b>4</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>6</b></div></div>
-        <div class="card-foot"><span>✧ УТОПЛЕННОЕ ЦАРСТВО ✧</span><span>009 / 120</span></div>
+    <article class="card sea strange" data-material="strange">
+      <div class="card-shell">
+        <div class="topline"><span>DROWNED KINGDOM</span><span>09 <i>≈</i></span></div>
+        <div class="titleband"><div><h3>Морская химера</h3><small>ЧУДОВИЩЕ · ГЛУБИНА</small></div><b class="rarity">✦✦✦</b></div>
+        <div class="art leviathan"><span class="art-caption">TIDEBORN</span><div class="sea-moon"></div><div class="waves"></div><div class="monster"></div></div>
+        <div class="effect"><span class="sigil">≈</span><p>После перемещения наносит 1 урон соседним вражеским существам.</p></div>
+        <div class="numbers n9"><b class="mana">5</b><b class="speed">3</b><b class="attack">4</b><b class="health">6</b></div>
+        <div class="footline"><span>✧ УТОПЛЕННОЕ ЦАРСТВО ✧</span><span>009 / 120</span></div>
       </div>
     </article>
 
-    <article class="card night">
-      <div class="card-inner">
-        <div class="card-top"><span>THE LAST CONSTELLATION</span><span>№ 010 <b>✷</b></span></div>
-        <div class="nameplate"><div><h3>Звёздный изгнанник</h3><small>АСТРАЛ · ИЗГНАННИК</small></div><span class="rarity">✦✦✦✦</span></div>
-        <div class="art art-exile"><div class="star-map"></div><div class="exile-orb"></div><div class="exile-shape"><i></i></div><span class="art-word">EXILE / 0X</span><span class="art-index">X</span></div>
-        <div class="rule"><span class="rule-label">РАЗЛОМ · СМЕРТЬ</span><p>При гибели возвращается в руку, если у вас осталось не менее 2 маны.</p></div>
-        <div class="stats"><div class="cost"><small>МАНА</small><b>7</b></div><div class="speed"><small>СКОРОСТЬ</small><b>4</b></div><div class="attack"><small>АТАКА</small><b>7</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>5</b></div></div>
-        <div class="card-foot"><span>✧ ПОСЛЕДНЕЕ СОЗВЕЗДИЕ ✧</span><span>010 / 120</span></div>
+    <article class="card astral strange" data-material="strange">
+      <div class="card-shell">
+        <div class="topline"><span>LAST CONSTELLATION</span><span>10 <i>✷</i></span></div>
+        <div class="titleband"><div><h3>Звёздный изгнанник</h3><small>АСТРАЛ · ИЗГНАННИК</small></div><b class="rarity">✦✦✦✦</b></div>
+        <div class="art exile"><span class="art-caption">EXILE / 0X</span><div class="starfield"></div><div class="orb"></div><div class="exileshape"></div></div>
+        <div class="effect"><span class="sigil">✷</span><p>При гибели возвращается в руку, если осталось не менее 2 маны.</p></div>
+        <div class="numbers n10"><b class="mana">7</b><b class="speed">4</b><b class="attack">7</b><b class="health">5</b></div>
+        <div class="footline"><span>✧ ПОСЛЕДНЕЕ СОЗВЕЗДИЕ ✧</span><span>010 / 120</span></div>
       </div>
     </article>
   </section>
-  <footer><span>STAR TCG · ARTIFACT STUDY</span><span>ФОРМА СЛЕДУЕТ ЗА ИСТОРИЕЙ <b>✧</b></span></footer>
+  <footer><span>STAR TCG · ARTIFACT STUDY</span><span>МАТЕРИАЛЬНОСТЬ — ЧАСТЬ ИГРОВОГО ЯЗЫКА <b>✧</b></span></footer>
 </main>
-  <script src="game.js" defer></script>
+<script src="game.js" defer></script>
 </body>
 </html>
