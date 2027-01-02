@@ -3,14 +3,22 @@
   const chips = [...document.querySelectorAll('[data-filter]')];
   const search = document.querySelector('#card-search');
   const count = document.querySelector('#visible-count');
+  const groups = {
+    organic: ['parchment','leather','wood','vellum'],
+    mineral: ['obsidian','slate'],
+    crafted: ['brass','crimson'],
+    elemental: ['sea','night']
+  };
   let activeFilter = 'all';
   const normalize = value => value.toLocaleLowerCase('ru').trim();
   function update() {
     const query = normalize(search?.value || '');
     let visible = 0;
     cards.forEach(card => {
-      const material = card.dataset.family || (card.classList.contains('parchment') || card.classList.contains('leather') || card.classList.contains('wood') || card.classList.contains('vellum') ? 'organic' : card.classList.contains('obsidian') || card.classList.contains('slate') ? 'mineral' : card.classList.contains('brass') || card.classList.contains('crimson') ? 'crafted' : 'elemental');
-      const show = (activeFilter === 'all' || material === activeFilter) && (!query || normalize(card.textContent).includes(query));
+      const material = Object.keys(groups).find(group => groups[group].some(name => card.classList.contains(name)));
+      const matchesFilter = activeFilter === 'all' || material === activeFilter;
+      const matchesSearch = !query || normalize(card.textContent).includes(query);
+      const show = matchesFilter && matchesSearch;
       card.hidden = !show;
       if (show) visible++;
     });
@@ -27,8 +35,15 @@
   }));
   search?.addEventListener('input', update);
   document.addEventListener('keydown', event => {
-    if (event.key === '/' && !['INPUT','TEXTAREA'].includes(document.activeElement?.tagName)) { event.preventDefault(); search?.focus(); }
-    if (event.key === 'Escape' && document.activeElement === search) { search.value = ''; search.blur(); update(); }
+    if (event.key === '/' && !['INPUT','TEXTAREA'].includes(document.activeElement?.tagName)) {
+      event.preventDefault();
+      search?.focus();
+    }
+    if (event.key === 'Escape' && document.activeElement === search) {
+      search.value = '';
+      search.blur();
+      update();
+    }
   });
   update();
 })();
