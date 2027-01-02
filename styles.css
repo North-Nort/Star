@@ -2294,3 +2294,34 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .theme-idea-36 .creature-name{font-size:19px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
 .theme-idea-36 .effect-panel p{font-size:11px;font-weight:500;line-height:1.55}
 .theme-idea-36 .corner-stat strong{font-family:"Jura",sans-serif!important;font-weight:700}
+
+
+/* FINAL TYPE SAFETY OVERRIDE — six Cyrillic sans-serif families, compact card-safe sizing */
+.theme-idea-31 .creature-card,.theme-idea-31 .creature-card *{font-family:"Russo One",sans-serif!important}
+.theme-idea-32 .creature-card,.theme-idea-32 .creature-card *{font-family:"Oswald",sans-serif!important}
+.theme-idea-33 .creature-card,.theme-idea-33 .creature-card *{font-family:"Neucha",sans-serif!important}
+.theme-idea-34 .creature-card,.theme-idea-34 .creature-card *{font-family:"Montserrat",sans-serif!important}
+.theme-idea-35 .creature-card,.theme-idea-35 .creature-card *{font-family:"Rubik Mono One",sans-serif!important}
+.theme-idea-36 .creature-card,.theme-idea-36 .creature-card *{font-family:"Jura",sans-serif!important}
+
+.theme-idea-31 .creature-name{font-size:15px;font-weight:400;line-height:1.1;letter-spacing:0}
+.theme-idea-32 .creature-name{font-size:15px;font-weight:600;line-height:1.1;letter-spacing:.035em}
+.theme-idea-33 .creature-name{font-size:17px;font-weight:400;line-height:1.05;letter-spacing:0}
+.theme-idea-34 .creature-name{font-size:14px;font-weight:700;line-height:1.1;letter-spacing:.055em;text-transform:uppercase}
+.theme-idea-35 .creature-name{font-size:12px;font-weight:400;line-height:1.15;letter-spacing:-.025em;text-transform:uppercase}
+.theme-idea-36 .creature-name{font-size:15px;font-weight:700;line-height:1.1;letter-spacing:.07em;text-transform:uppercase}
+
+.theme-idea-31 .creature-name,.theme-idea-32 .creature-name,.theme-idea-33 .creature-name,
+.theme-idea-34 .creature-name,.theme-idea-35 .creature-name,.theme-idea-36 .creature-name{
+  display:block;width:100%;max-width:100%;margin:0;padding:0 2px;white-space:normal;
+  overflow-wrap:anywhere;word-break:normal;text-align:center;
+}
+.theme-idea-31 .creature-name-panel,.theme-idea-32 .creature-name-panel,.theme-idea-33 .creature-name-panel,
+.theme-idea-34 .creature-name-panel,.theme-idea-35 .creature-name-panel,.theme-idea-36 .creature-name-panel{
+  min-width:0;min-height:43px;padding:5px 8px;overflow:hidden;
+}
+.theme-idea-31 .effect-panel p,.theme-idea-32 .effect-panel p,.theme-idea-33 .effect-panel p,
+.theme-idea-34 .effect-panel p,.theme-idea-35 .effect-panel p,.theme-idea-36 .effect-panel p{
+  margin:0 1px;padding:0;font-size:10px;font-weight:400;line-height:1.4;
+  overflow-wrap:anywhere;word-break:normal;
+}
