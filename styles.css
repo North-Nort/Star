@@ -2777,3 +2777,35 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
   box-shadow:inset 0 0 0 3px #261b12,inset 0 0 24px #100a06;
   filter:drop-shadow(0 3px 3px #24170f99);
 }
+
+
+/* 85 · Тонкая тёмная многослойная подложка: светлая лицевая часть почти во всю карту. */
+.creature-card.theme-idea-31,.creature-card.theme-idea-32,.creature-card.theme-idea-33,
+.creature-card.theme-idea-34,.creature-card.theme-idea-35,.creature-card.theme-idea-36{
+  background-color:#17100b;
+  border-radius:17px;
+  box-shadow:
+    0 1px 0 #090604,
+    0 3px 0 #382619,
+    0 5px 0 #100b07,
+    0 7px 0 #5a4029,
+    0 10px 0 #17100b,
+    0 17px 27px #0009;
+}
+/* Светлая крышка закрывает основную площадь. По периметру остаются узкие чередующиеся слои тёмной основы. */
+.creature-card.theme-idea-31:before,.creature-card.theme-idea-32:before,.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,.creature-card.theme-idea-35:before,.creature-card.theme-idea-36:before{
+  inset:8px;
+  border-radius:11px;
+  border:1px solid #c5a77a;
+  box-shadow:
+    0 0 0 1px #e4cda5,
+    0 0 0 2px #24170f,
+    0 0 0 3px #725234,
+    0 0 0 5px #17100b,
+    0 0 0 6px #49321f,
+    inset 0 1px 0 #fff,
+    inset 0 0 0 2px #fff3dc99,
+    inset 0 0 0 3px #9a795044,
+    inset 0 -3px 8px #70533322;
+}
