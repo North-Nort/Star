@@ -2858,91 +2858,84 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 }
 
 
-/* 89–94 · Шесть новых конструкций тёмной подложки.
-   Светлая лицевая пластина и её размеры остаются без изменений. */
+/* 95–100 · Шесть новых способов показать объём тёмной основы карты.
+   Светлая лицевая пластина, её размеры, арт и содержимое не меняются. */
 
-/* 01 · Тёмный орех — продольный рисунок древесных волокон и слоёный торец. */
+/* 01 · Ламинированный графит — частые тонкие пластины, читаемые на нижнем торце. */
 .creature-card.theme-idea-31{
-  border:1px solid #100b07;border-radius:15px;
-  background-color:#21150e;
+  border:1px solid #080a0c;border-radius:15px;
+  background-color:#15191c;
   background-image:
-    repeating-linear-gradient(3deg,transparent 0 3px,#c08a5522 4px,#08060466 5px,transparent 7px 12px),
-    repeating-linear-gradient(92deg,#08060455 0 1px,transparent 1px 17px),
-    radial-gradient(ellipse at 18% 8%,#b77d482b,transparent 48%),
-    linear-gradient(115deg,#54351f 0%,#28180f 48%,#100c09 100%);
-  box-shadow:0 2px 0 #090604,0 4px 0 #5a3920,0 6px 0 #130c08,0 9px 0 #815632,0 12px 0 #17100b,0 20px 30px #000b,
-    inset 0 1px 0 #e0b77a66,inset 0 0 0 2px #120b07,inset 0 0 0 3px #8c603c66,inset 0 -5px 9px #080503;
+    repeating-linear-gradient(180deg,#d9e0e512 0 1px,#050709 1px 3px,#313a40 3px 4px,#0b0f12 4px 7px),
+    linear-gradient(90deg,#080b0d,#58636a 2%,#1b2227 7%,#0c1115 18%,#293238 50%,#0c1115 82%,#59646b 98%,#080b0d);
+  box-shadow:0 1px 0 #030405,0 2px 0 #68737a,0 4px 0 #101519,0 6px 0 #48545b,0 8px 0 #080c0f,0 11px 0 #303a40,0 19px 30px #000c,
+    inset 0 1px 0 #f2f5f577,inset 0 0 0 2px #070a0d,inset 0 0 0 3px #89959b66,inset 0 -5px 10px #000;
 }
-.creature-card.theme-idea-31:before{border-radius:9px;}
+.creature-card.theme-idea-31:before{border-radius:9px;border-color:#aeb9bd;box-shadow:inset 0 1px 0 #fff8,inset 0 0 0 2px #d5dcdd55,inset 0 -4px 8px #0005}
 
-/* 02 · Чёрная сталь — холодный металл, узкие фаски и продольные фрезерованные канавки. */
+/* 02 · Бронзовый набор — тёмный металл с тёплыми узкими прослойками и фаской. */
 .creature-card.theme-idea-32{
-  border:1px solid #090d11;border-radius:13px;
-  background-color:#171e24;
+  border:1px solid #120d08;border-radius:17px;
+  background-color:#21160e;
   background-image:
-    repeating-linear-gradient(0deg,transparent 0 5px,#d8e0e51c 6px,#05080c99 7px,transparent 8px 13px),
-    linear-gradient(90deg,#080d12 0%,#68747b 3%,#202a31 8%,#0b1117 18%,#354149 50%,#0b1117 82%,#68747b 97%,#080d12 100%),
-    linear-gradient(145deg,#46525a,#11171d 58%,#070b10);
-  box-shadow:0 1px 0 #030609,0 3px 0 #53616a,0 5px 0 #090e13,0 8px 0 #303c44,0 11px 0 #080c11,0 19px 30px #000c,
-    inset 0 1px 0 #f0f5f766,inset 0 0 0 2px #080d12,inset 0 0 0 3px #87949b55,inset 0 -4px 10px #000;
+    repeating-linear-gradient(0deg,transparent 0 4px,#d4a66b30 5px,#080604 6px,transparent 7px 10px),
+    linear-gradient(90deg,#090705,#76502d 2%,#24170e 7%,#120d09 19%,#3b2818 50%,#120d09 82%,#76502d 98%,#090705),
+    linear-gradient(145deg,#49321f,#17100b 70%);
+  box-shadow:0 1px 0 #080503,0 3px 0 #9a6b3c,0 5px 0 #1a1009,0 7px 0 #684626,0 10px 0 #100a06,0 13px 0 #3e2a19,0 21px 31px #000c,
+    inset 0 1px 0 #f2cf9366,inset 0 0 0 2px #100904,inset 0 0 0 3px #a8784566,inset 0 -5px 10px #080503;
 }
-.creature-card.theme-idea-32:before{border-radius:8px;}
+.creature-card.theme-idea-32:before{border-radius:11px;border-color:#c49a68;box-shadow:inset 0 1px 0 #fff8,inset 0 0 0 2px #e1bd8b55,inset 0 -4px 8px #39231355}
 
-/* 03 · Вулканический камень — матовый базальт с редкими минеральными прожилками. */
+/* 03 · Базальтовый скол — грубая минеральная кромка с разными уровнями скола. */
 .creature-card.theme-idea-33{
-  border:1px solid #090909;border-radius:18px;
-  background-color:#191817;
+  border:1px solid #090909;border-radius:13px;
+  background-color:#171615;
   background-image:
-    repeating-linear-gradient(127deg,transparent 0 11px,#d2c4a31a 12px,#08070677 13px,transparent 14px 26px),
-    repeating-linear-gradient(37deg,#05050566 0 2px,transparent 2px 19px),
-    radial-gradient(ellipse at 74% 18%,#a79a842b,transparent 35%),
-    radial-gradient(ellipse at 20% 85%,#8d77622b,transparent 42%),
-    linear-gradient(145deg,#48433b 0%,#24221f 46%,#0d0d0c 100%);
-  box-shadow:0 2px 0 #050505,0 4px 0 #3c3933,0 6px 0 #11100f,0 9px 0 #5b5144,0 12px 0 #151413,0 20px 32px #000c,
-    inset 0 1px 0 #d9cdb555,inset 0 0 0 2px #0b0b0a,inset 0 0 0 3px #8b806d55,inset 0 -5px 12px #000;
+    repeating-linear-gradient(132deg,transparent 0 8px,#bdb3a21c 9px,#050505 10px,transparent 11px 19px),
+    repeating-linear-gradient(38deg,#05050588 0 2px,transparent 2px 15px),
+    linear-gradient(90deg,#080808,#625d54 2%,#25231f 8%,#11100f 20%,#393630 50%,#100f0e 83%,#5b554c 98%,#080808);
+  box-shadow:0 2px 0 #030303,0 4px 0 #71695d,0 6px 0 #11100f,0 9px 0 #474139,0 12px 0 #0b0b0a,0 20px 31px #000d,
+    inset 0 1px 0 #eee4d477,inset 0 0 0 2px #090909,inset 0 0 0 3px #8e857666,inset 0 -5px 12px #000;
 }
-.creature-card.theme-idea-33:before{border-radius:12px;}
+.creature-card.theme-idea-33:before{border-radius:8px;border-color:#a79d8b;box-shadow:inset 0 1px 0 #fff7,inset 0 0 0 2px #d2c8b355,inset 0 -4px 9px #0008}
 
-/* 04 · Слоёный сланец — тонкие горизонтальные каменные пласты с контрастным торцом. */
+/* 04 · Рифлёный антрацит — продольные рёбра, глубокие каналы и двойной уступ. */
 .creature-card.theme-idea-34{
-  border:1px solid #080b10;border-radius:12px;
-  background-color:#151c25;
+  border:1px solid #070a0d;border-radius:12px;
+  background-color:#121a20;
   background-image:
-    repeating-linear-gradient(0deg,transparent 0 3px,#aebdca28 4px,#05080eaa 5px,transparent 6px 10px),
-    repeating-linear-gradient(90deg,#05080c55 0 1px,transparent 1px 23px),
-    linear-gradient(90deg,#090e15,#45515d 4%,#1b2631 9%,#0d141d 50%,#36424e 92%,#090e15 100%),
-    linear-gradient(145deg,#34414e,#121a23 62%,#080d13);
-  box-shadow:0 2px 0 #05080c,0 4px 0 #667582,0 6px 0 #0b1118,0 9px 0 #35434f,0 12px 0 #0a1017,0 20px 31px #000c,
-    inset 0 1px 0 #e1e9ed66,inset 0 0 0 2px #080d13,inset 0 0 0 3px #8798a455,inset 0 -5px 11px #000;
+    repeating-linear-gradient(90deg,#05090d 0 3px,#52616b 4px,#1a252d 6px,#080e13 9px,#28343d 11px,#090e13 14px),
+    linear-gradient(180deg,#7d8990 0%,#1a242b 12%,#080e13 52%,#43515a 88%,#090e13 100%);
+  box-shadow:0 1px 0 #030609,0 3px 0 #75828a,0 5px 0 #0a1015,0 7px 0 #3c4a53,0 10px 0 #080d12,0 13px 0 #28343d,0 21px 32px #000d,
+    inset 0 1px 0 #f0f5f766,inset 0 0 0 2px #080d12,inset 0 0 0 3px #87959d66,inset 0 -5px 10px #000;
 }
-.creature-card.theme-idea-34:before{border-radius:7px;}
+.creature-card.theme-idea-34:before{border-radius:7px;border-color:#9caab1;box-shadow:inset 0 1px 0 #fff9,inset 0 0 0 2px #d5dfe255,inset 0 -4px 8px #0008}
 
-/* 05 · Морская кожа — тёмная зернистая обтяжка с мягким рельефом и кантом. */
+/* 05 · Чёрная кожа — зернистая обтяжка, натяжной кант и мягкая податливая кромка. */
 .creature-card.theme-idea-35{
-  border:1px solid #100b0b;border-radius:20px;
-  background-color:#211719;
+  border:1px solid #10090b;border-radius:20px;
+  background-color:#201316;
   background-image:
-    radial-gradient(ellipse at 30% 25%,#d7a7a012 0 1px,transparent 2px),
-    radial-gradient(ellipse at 70% 65%,#05030388 0 1px,transparent 3px),
-    repeating-linear-gradient(35deg,#e1b5a00a 0 1px,transparent 1px 5px),
-    linear-gradient(145deg,#503638 0%,#2b1d20 48%,#120d10 100%);
-  background-size:7px 7px,9px 9px,auto,auto;
-  box-shadow:0 2px 0 #090607,0 4px 0 #684449,0 6px 0 #160f12,0 9px 0 #39252a,0 12px 0 #120d0f,0 20px 31px #000c,
-    inset 0 1px 0 #f0c4b566,inset 0 0 0 2px #120b0d,inset 0 0 0 3px #a36c7055,inset 0 -5px 12px #080506;
+    radial-gradient(circle at 3px 3px,#d9aeb022 0 1px,transparent 1.7px),
+    radial-gradient(circle at 7px 7px,#03020399 0 1.2px,transparent 2px),
+    repeating-linear-gradient(35deg,#e5c1b00b 0 1px,transparent 1px 5px),
+    linear-gradient(90deg,#10090b,#67434a 2%,#2c1b20 8%,#171014 22%,#382329 50%,#160e12 82%,#654148 98%,#10090b);
+  background-size:8px 8px,11px 11px,auto,auto;
+  box-shadow:0 2px 0 #080506,0 4px 0 #855860,0 6px 0 #160e11,0 9px 0 #54343b,0 12px 0 #100a0d,0 20px 31px #000d,
+    inset 0 1px 0 #f5d0d077,inset 0 0 0 2px #10090c,inset 0 0 0 4px #9b687055,inset 0 -5px 12px #080506;
 }
-.creature-card.theme-idea-35:before{border-radius:14px;}
+.creature-card.theme-idea-35:before{border-radius:14px;border-color:#bb8589;box-shadow:inset 0 1px 0 #fff8,inset 0 0 0 2px #e1b9b455,inset 0 -4px 8px #08050699}
 
-/* 06 · Углеродное плетение — диагональная композитная сетка и холодные ребра. */
+/* 06 · Углеродный монокок — плетёный композит, ступенчатая кромка и глубокий нижний борт. */
 .creature-card.theme-idea-36{
-  border:1px solid #080b0e;border-radius:16px;
-  background-color:#11171c;
+  border:1px solid #070a0c;border-radius:16px;
+  background-color:#10171b;
   background-image:
-    repeating-linear-gradient(45deg,#c1d0d51c 0 2px,transparent 2px 7px),
-    repeating-linear-gradient(135deg,#020507bb 0 2px,transparent 2px 7px),
-    linear-gradient(90deg,#080d11,#3b474e 4%,#151e24 10%,#0b1116 50%,#354148 94%,#080d11),
-    linear-gradient(145deg,#303c43,#11191f 58%,#070b0f);
-  background-size:10px 10px,10px 10px,auto,auto;
-  box-shadow:0 2px 0 #030608,0 4px 0 #536169,0 6px 0 #080d11,0 9px 0 #29363e,0 12px 0 #090e12,0 20px 31px #000c,
-    inset 0 1px 0 #dce5e866,inset 0 0 0 2px #080d11,inset 0 0 0 3px #82929a55,inset 0 -5px 11px #000;
+    repeating-linear-gradient(45deg,#9baeb51c 0 2px,#10171b 2px 5px,#030608 5px 7px),
+    repeating-linear-gradient(135deg,#d4e0e40c 0 2px,transparent 2px 5px,#020405 5px 7px),
+    linear-gradient(90deg,#05090c,#52616a 2%,#182229 8%,#0a1116 20%,#29363e 50%,#0a1116 82%,#53616a 98%,#05090c);
+  background-size:12px 12px,12px 12px,auto;
+  box-shadow:0 1px 0 #020405,0 3px 0 #64747c,0 5px 0 #080d11,0 8px 0 #34434b,0 11px 0 #070c10,0 14px 0 #202c33,0 22px 33px #000e,
+    inset 0 1px 0 #e7f0f077,inset 0 0 0 2px #070c10,inset 0 0 0 3px #82939b66,inset 0 -5px 12px #000;
 }
-.creature-card.theme-idea-36:before{border-radius:10px;}
+.creature-card.theme-idea-36:before{border-radius:10px;border-color:#a8b7bc;box-shadow:inset 0 1px 0 #fff9,inset 0 0 0 2px #d9e3e455,inset 0 -4px 8px #0009}
