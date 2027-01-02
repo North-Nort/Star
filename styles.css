@@ -3938,3 +3938,180 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
     radial-gradient(ellipse at 88% 12%,#a17c4c16,transparent 28%),
     linear-gradient(137deg,#f0e4ca 0%,#e4d2b0 48%,#d0b990 100%) !important;
 }
+
+
+/* 73–78 · Six new dark, visibly laminated card backs. */
+.creature-card.theme-idea-31,
+.creature-card.theme-idea-32,
+.creature-card.theme-idea-33,
+.creature-card.theme-idea-34,
+.creature-card.theme-idea-35,
+.creature-card.theme-idea-36{
+  border-width:4px !important;
+  background-clip:border-box !important;
+  box-shadow:
+    0 0 0 2px #100d0b,
+    0 0 0 4px #66513d,
+    0 0 0 6px #211913,
+    0 0 0 8px #8b7356,
+    0 0 0 10px #17120f,
+    0 14px 22px #000e,
+    inset 0 1px 0 #fff4,
+    inset 0 0 0 2px #0b0908,
+    inset 0 0 0 5px #b19a7a55,
+    inset 0 -7px 13px #000d !important;
+}
+.creature-card.theme-idea-31:before,
+.creature-card.theme-idea-32:before,
+.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,
+.creature-card.theme-idea-35:before,
+.creature-card.theme-idea-36:before{
+  content:"" !important;
+  position:absolute !important;
+  inset:-10px !important;
+  z-index:-1 !important;
+  border-width:5px !important;
+  border-style:ridge !important;
+  border-radius:19px !important;
+  box-shadow:
+    0 1px 0 #d6c09a,
+    0 3px 0 #100c09,
+    0 5px 0 #5c4733,
+    0 7px 0 #100c09,
+    0 10px 13px #000b,
+    inset 0 1px 0 #fff4,
+    inset 0 -5px 8px #000b !important;
+}
+.creature-card.theme-idea-31:after,
+.creature-card.theme-idea-32:after,
+.creature-card.theme-idea-33:after,
+.creature-card.theme-idea-34:after,
+.creature-card.theme-idea-35:after,
+.creature-card.theme-idea-36:after{
+  inset:13px !important;
+  border-width:5px !important;
+  border-style:double !important;
+  border-radius:7px !important;
+  box-shadow:
+    0 0 0 2px #110d0a,
+    0 0 0 4px #a18a69,
+    0 3px 7px #000c,
+    inset 0 1px 0 #fff9,
+    inset 0 0 0 2px #fff5,
+    inset 0 -8px 12px #6a4c2c44 !important;
+  background-color:#e2d0ad !important;
+  background-image:
+    radial-gradient(ellipse at 11% 18%,#8a683c26 0 1px,transparent 3px),
+    radial-gradient(ellipse at 28% 73%,#a17a4820 0 1.5px,transparent 4px),
+    radial-gradient(ellipse at 58% 31%,#fff9e744 0 2px,transparent 6px),
+    radial-gradient(ellipse at 81% 84%,#75532e24 0 1px,transparent 4px),
+    radial-gradient(ellipse at 48% 52%,#fff9e533,transparent 42%),
+    linear-gradient(140deg,#f0e4cb,#e3d1af 54%,#cdb68f) !important;
+}
+
+/* 31 — basalt and black iron: alternating mineral plates with a cold steel lip. */
+.creature-card.theme-idea-31{
+  border-color:#9b9b91 !important;
+  background-color:#222526 !important;
+  background-image:
+    radial-gradient(ellipse at 18% 14%,#aab0aa44,transparent 24%),
+    radial-gradient(ellipse at 77% 72%,#050708dd,transparent 33%),
+    linear-gradient(164deg,transparent 0 22%,#aeb1a522 22.5% 23.5%,transparent 24% 48%,#080b0d88 49% 54%,transparent 55%),
+    linear-gradient(112deg,#111516,#535957 8%,#252a2b 18%,#101415 36%,#444a49 52%,#171c1d 70%,#59605e 89%,#111516) !important;
+}
+.creature-card.theme-idea-31:before{
+  border-color:#737b79 !important;
+  background:
+    linear-gradient(90deg,#080b0c,#69716f 8%,#202627 18%,#090d0e 37%,#49514f 52%,#151a1b 72%,#626a67 91%,#080b0c),
+    radial-gradient(ellipse at 50% 50%,#8f9a9622,transparent 62%) !important;
+}
+.creature-card.theme-idea-31:after{border-color:#80684c !important}
+
+/* 32 — midnight slate: broken geological seams and offset dark stone laminations. */
+.creature-card.theme-idea-32{
+  border-color:#6f7778 !important;
+  background-color:#1d2529 !important;
+  background-image:
+    radial-gradient(ellipse at 23% 22%,#aeb9b72c,transparent 26%),
+    radial-gradient(ellipse at 82% 79%,#030708dd,transparent 34%),
+    linear-gradient(151deg,transparent 0 29%,#b3bfbd22 29.4% 30.4%,#0b1012 31% 34%,transparent 35% 64%,#c4ceca18 64.5% 65.5%,#070b0d 66% 69%,transparent 70%),
+    linear-gradient(100deg,#090e11,#465052 9%,#1b2428 22%,#303a3d 39%,#0d1418 58%,#414a4b 77%,#111719 94%) !important;
+}
+.creature-card.theme-idea-32:before{
+  border-color:#596366 !important;
+  background:
+    linear-gradient(152deg,#0b1013,#505b5d 13%,#1b2428 26%,#0c1215 43%,#485254 61%,#11181b 79%,#596365 92%,#0b1013) !important;
+}
+.creature-card.theme-idea-32:after{border-color:#806f58 !important}
+
+/* 33 — charred oak: dark timber core, staggered end-grain layers and bronze pins. */
+.creature-card.theme-idea-33{
+  border-color:#75563b !important;
+  background-color:#24170f !important;
+  background-image:
+    radial-gradient(ellipse at 17% 26%,#b27a4933 0 2%,transparent 15%),
+    radial-gradient(ellipse at 82% 69%,#080604dd 0 3%,transparent 20%),
+    radial-gradient(ellipse at 49% 48%,#9b683a22,transparent 36%),
+    linear-gradient(90deg,#100b08,#5d3b24 8%,#1c120c 18%,#382315 32%,#100b08 48%,#4d301d 66%,#1a100a 82%,#70482a 94%,#100b08) !important;
+}
+.creature-card.theme-idea-33:before{
+  border-color:#906842 !important;
+  background:
+    radial-gradient(ellipse at 20% 30%,#b8875555,transparent 25%),
+    radial-gradient(ellipse at 80% 75%,#090604bb,transparent 30%),
+    linear-gradient(90deg,#110b07,#805433 12%,#29190f 25%,#5c3a22 42%,#170f09 58%,#76502f 76%,#24160d 90%,#100a06) !important;
+}
+.creature-card.theme-idea-33:after{border-color:#80603d !important}
+
+/* 34 — blackened bronze: overlapping metal leaves, oxidised seams and warm cut edges. */
+.creature-card.theme-idea-34{
+  border-color:#94714a !important;
+  background-color:#211b16 !important;
+  background-image:
+    radial-gradient(ellipse at 18% 18%,#d0a46a33,transparent 24%),
+    radial-gradient(ellipse at 83% 80%,#050606dd,transparent 35%),
+    linear-gradient(135deg,transparent 0 26%,#b18a5528 26.5% 28%,#100d0a 29% 33%,transparent 34% 63%,#c39a5c22 63.5% 65%,#090807 66% 69%,transparent 70%),
+    linear-gradient(100deg,#090908,#655039 8%,#24201a 20%,#55412a 36%,#171512 51%,#80613a 69%,#211b15 84%,#9a774b 95%,#0a0908) !important;
+}
+.creature-card.theme-idea-34:before{
+  border-color:#b18b57 !important;
+  background:
+    linear-gradient(90deg,#0c0a08,#9b774b 9%,#29221a 20%,#5c472e 37%,#15120e 53%,#967247 72%,#211a13 88%,#090807) !important;
+}
+.creature-card.theme-idea-34:after{border-color:#94764d !important}
+
+/* 35 — oxblood hide over a black board: padded leather, dark welt and inset seams. */
+.creature-card.theme-idea-35{
+  border-color:#88504b !important;
+  background-color:#261316 !important;
+  background-image:
+    radial-gradient(ellipse at 22% 18%,#d28b7855,transparent 28%),
+    radial-gradient(ellipse at 80% 76%,#080607dd,transparent 34%),
+    repeating-radial-gradient(ellipse at 42% 46%,#e0a18b12 0 2px,#16090d22 4px 8px,transparent 10px 16px),
+    linear-gradient(100deg,#0b0709,#713c3b 9%,#2d171c 20%,#54272d 37%,#1b1014 55%,#67353a 73%,#211015 88%,#8d514a 96%,#0b0709) !important;
+}
+.creature-card.theme-idea-35:before{
+  border-color:#a7635b !important;
+  background:
+    radial-gradient(ellipse at 25% 25%,#d28e7b44,transparent 32%),
+    radial-gradient(ellipse at 78% 72%,#090609bb,transparent 35%),
+    linear-gradient(100deg,#10090c,#8b514a 13%,#32191e 29%,#67343a 48%,#1b1015 66%,#783d41 83%,#10090c) !important;
+}
+.creature-card.theme-idea-35:after{border-color:#8e5b4b !important}
+
+/* 36 — layered black bookboard: compressed paper strata, exposed glue and cloth binding. */
+.creature-card.theme-idea-36{
+  border-color:#8b7559 !important;
+  background-color:#211d18 !important;
+  background-image:
+    radial-gradient(ellipse at 16% 20%,#d2b18433,transparent 24%),
+    radial-gradient(ellipse at 83% 76%,#050505dd,transparent 34%),
+    linear-gradient(90deg,#090807,#92744f 7%,#29231b 14%,#b18b5c 19%,#1b1712 25%,#70573a 33%,#100e0b 41%,#99764b 49%,#211c16 57%,#806343 68%,#100e0b 78%,#a4875e 91%,#090807) !important;
+}
+.creature-card.theme-idea-36:before{
+  border-color:#b49a73 !important;
+  background:
+    linear-gradient(90deg,#0b0907,#9a7b53 10%,#282219 18%,#b08a5b 27%,#1d1812 38%,#806343 49%,#211b14 61%,#a18359 75%,#211a13 87%,#0a0806) !important;
+}
+.creature-card.theme-idea-36:after{border-color:#927a59 !important}
