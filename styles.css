@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&family=Alegreya+SC:wght@500;600;700&family=Cinzel:wght@500;600;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IM+Fell+English+SC&family=Manrope:wght@400;500;600;700;800&family=Marcellus&family=Spectral:wght@400;500;600;700&family=Uncial+Antiqua&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&family=Literata:wght@400;500;600;700&family=Old+Standard+TT:wght@400;700&family=Playfair+Display:wght@400;500;600;700&family=PT+Serif:wght@400;700&family=Vollkorn:wght@400;500;600;700&display=swap');
 :root{color-scheme:dark;--gold:#e4ca8b;--muted:#9baac0}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 8%,#263955 0%,#101a2b 44%,#080e19 100%);color:#f3ecdc;font-family:Manrope,sans-serif}
@@ -2245,3 +2245,13 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 .theme-idea-34 .corner-stat strong,.theme-idea-35 .corner-stat strong,.theme-idea-36 .corner-stat strong{
   display:block;position:static;font-size:21px;line-height:1;
 }
+
+
+/* Явные кириллические гарнитуры: отдельный шрифт для каждой из шести карт.
+   Применяются ко всему тексту карточки, чтобы исключить незаметный fallback. */
+.theme-idea-31,.theme-idea-31 *{font-family:"PT Serif",serif!important}
+.theme-idea-32,.theme-idea-32 *{font-family:"Literata",serif!important}
+.theme-idea-33,.theme-idea-33 *{font-family:"Alegreya",serif!important}
+.theme-idea-34,.theme-idea-34 *{font-family:"Old Standard TT",serif!important}
+.theme-idea-35,.theme-idea-35 *{font-family:"Vollkorn",serif!important}
+.theme-idea-36,.theme-idea-36 *{font-family:"Playfair Display",serif!important}
