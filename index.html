@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#17140f">
-<meta name="description" content="Десять концепций материальных карт для коллекционной карточной игры Star.">
+<meta name="theme-color" content="#17130f">
+<meta name="description" content="Десять визуальных направлений коллекционных карт для Star TCG.">
 <title>STAR — Атлас карт</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,191 +12,136 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="nav">
-  <a class="logo" href="#" aria-label="STAR — главная"><span>✳</span> STAR <small>TCG</small></a>
-  <div class="nav-note">CARD DESIGN STUDY <b>01—10</b></div>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Star TCG"><span class="brand-mark">✳</span><span>STAR</span><small>TCG</small></a>
+  <div class="top-meta"><span>АРХИВ ДИЗАЙНА</span><i></i><span>КОЛЛЕКЦИЯ 001</span></div>
+  <a class="top-link" href="#collection">КАРТЫ <b>10</b> <span>↘</span></a>
 </header>
 <main>
-  <section class="hero">
-    <div class="overline"><i></i> КОЛЛЕКЦИОННАЯ КАРТОЧНАЯ ИГРА <i></i></div>
-    <h1>Атлас <em>существ</em></h1>
-    <p>Десять материальных направлений. Одна система характеристик. Разный характер каждой карты.</p>
-    <div class="hero-meta"><span>10 ПРОТОТИПОВ</span><span>4 ХАРАКТЕРИСТИКИ</span><span>ВЕРТИКАЛЬНЫЙ ФОРМАТ</span></div>
+  <section class="intro">
+    <div class="eyebrow"><span></span> STAR / МИР СУЩЕСТВ <span></span></div>
+    <h1>Атлас <em>форм</em></h1>
+    <p class="intro-copy">Десять способов рассказать историю одним предметом.<br>Материалы, рельеф и характер — в каждой карте.</p>
+    <div class="intro-bottom"><span>10 КОНЦЕПЦИЙ</span><span>ВЕРТИКАЛЬНЫЙ ФОРМАТ</span><span>ЕДИНАЯ СИСТЕМА СТАТОВ</span></div>
   </section>
-  <section class="collection" aria-label="Десять прототипов карт">
-    
-    <article class="card paper scheme-1" aria-label="Прототип 01: Хранитель порога">
-      <div class="card-face">
-        <div class="serial"><span>STAR / BESTIARY</span><b>01 <i>✧</i></b></div>
-        <div class="title-plate"><h2>Хранитель порога</h2><span>СТРАЖ</span></div>
-        <div class="art stone">
-          <div class="art-frame"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-glyph">♜</div><div class="art-figure"></div>
-          <span class="art-caption">ПРИЗЫВ</span>
-        </div>
-        <div class="effect-panel"><span>ЭФФЕКТ СУЩЕСТВА</span><p>Получает +1 к здоровью за каждого другого союзного Стража.</p></div>
-        <div class="stat cost"><small>✦</small><b>3</b><label>ЦЕНА</label></div>
-        <div class="stat speed"><small>➶</small><b>2</b><label>СКОРОСТЬ</label></div>
-        <div class="stat attack"><small>⚔</small><b>4</b><label>АТАКА</label></div>
-        <div class="stat health"><small>♥</small><b>6</b><label>ЗДОРОВЬЕ</label></div>
-        <div class="foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>№ 01</span></div>
+
+  <section class="section-head" id="collection">
+    <div><span class="section-kicker">ПОЛЕВЫЕ ЗАПИСИ / 01—10</span><h2>Коллекция существ</h2></div>
+    <p>Наведите на карту, чтобы рассмотреть объём и детали.</p>
+  </section>
+
+  <section class="card-grid" aria-label="Десять концепций карт">
+    <article class="card parchment">
+      <div class="card-inner">
+        <div class="card-top"><span>STAR BESTIARY</span><span>№ 001 <b>✧</b></span></div>
+        <div class="nameplate"><div><h3>Хранитель порога</h3><small>СТРАЖ · ЧЕЛОВЕК</small></div><span class="rarity">✦</span></div>
+        <div class="art art-guardian"><div class="art-sun"></div><div class="art-arch"></div><div class="figure guardian"><i></i></div><span class="art-word">VIGIL</span><span class="art-index">I</span></div>
+        <div class="rule"><span class="rule-label">ПАССИВНОЕ · ЗАЩИТА</span><p>Получает +1 к здоровью за каждого другого союзного Стража.</p></div>
+        <div class="stats"><div class="cost"><small>МАНА</small><b>3</b></div><div class="speed"><small>СКОРОСТЬ</small><b>2</b></div><div class="attack"><small>АТАКА</small><b>4</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>6</b></div></div>
+        <div class="card-foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>001 / 120</span></div>
       </div>
     </article>
-    <article class="card leather scheme-2" aria-label="Прототип 02: Пепельный всадник">
-      <div class="card-face">
-        <div class="serial"><span>STAR / BESTIARY</span><b>02 <i>✧</i></b></div>
-        <div class="title-plate"><h2>Пепельный всадник</h2><span>НАЕЗДНИК</span></div>
-        <div class="art ember">
-          <div class="art-frame"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-glyph">♞</div><div class="art-figure"></div>
-          <span class="art-caption">НАТИСК</span>
-        </div>
-        <div class="effect-panel"><span>ЭФФЕКТ СУЩЕСТВА</span><p>После атаки цель теряет 1 скорость до конца раунда.</p></div>
-        <div class="stat cost"><small>✦</small><b>5</b><label>ЦЕНА</label></div>
-        <div class="stat speed"><small>➶</small><b>4</b><label>СКОРОСТЬ</label></div>
-        <div class="stat attack"><small>⚔</small><b>5</b><label>АТАКА</label></div>
-        <div class="stat health"><small>♥</small><b>4</b><label>ЗДОРОВЬЕ</label></div>
-        <div class="foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>№ 02</span></div>
+
+    <article class="card leather">
+      <div class="card-inner">
+        <div class="card-top"><span>THE ASHEN ROAD</span><span>№ 002 <b>◆</b></span></div>
+        <div class="nameplate"><div><h3>Пепельный всадник</h3><small>НАЛЁТЧИК · ПРОКЛЯТЫЙ</small></div><span class="rarity">✦✦</span></div>
+        <div class="art art-rider"><div class="moon"></div><div class="rider-horse"></div><div class="rider-spear"></div><span class="art-word">ASH / RIDE</span><span class="art-index">II</span></div>
+        <div class="rule"><span class="rule-label">НАТИСК · ПОПАДАНИЕ</span><p>После атаки цель теряет 1 скорость до конца следующего хода.</p></div>
+        <div class="stats"><div class="cost"><small>МАНА</small><b>5</b></div><div class="speed"><small>СКОРОСТЬ</small><b>4</b></div><div class="attack"><small>АТАКА</small><b>5</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>4</b></div></div>
+        <div class="card-foot"><span>✧ ПЕПЕЛЬНЫЙ ПУТЬ ✧</span><span>002 / 120</span></div>
       </div>
     </article>
-    <article class="card wood scheme-3" aria-label="Прототип 03: Дубовый исполин">
-      <div class="card-face">
-        <div class="serial"><span>STAR / BESTIARY</span><b>03 <i>✧</i></b></div>
-        <div class="title-plate"><h2>Дубовый исполин</h2><span>ДРЕВНИЙ</span></div>
-        <div class="art forest">
-          <div class="art-frame"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-glyph">♧</div><div class="art-figure"></div>
-          <span class="art-caption">РОЩА</span>
-        </div>
-        <div class="effect-panel"><span>ЭФФЕКТ СУЩЕСТВА</span><p>В начале вашего хода лечит самого слабого союзника на 1.</p></div>
-        <div class="stat cost"><small>✦</small><b>4</b><label>ЦЕНА</label></div>
-        <div class="stat speed"><small>➶</small><b>1</b><label>СКОРОСТЬ</label></div>
-        <div class="stat attack"><small>⚔</small><b>3</b><label>АТАКА</label></div>
-        <div class="stat health"><small>♥</small><b>8</b><label>ЗДОРОВЬЕ</label></div>
-        <div class="foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>№ 03</span></div>
+
+    <article class="card wood">
+      <div class="card-inner">
+        <div class="card-top"><span>ROOTS OF ELD</span><span>№ 003 <b>♧</b></span></div>
+        <div class="nameplate"><div><h3>Дубовый исполин</h3><small>ДРЕВНИЙ · СТРАЖ</small></div><span class="rarity">✦✦</span></div>
+        <div class="art art-titan"><div class="tree-crown"></div><div class="tree-body"></div><div class="tree-runes">ᛉ ᚷ ᛟ</div><span class="art-word">OLD ROOT</span><span class="art-index">III</span></div>
+        <div class="rule"><span class="rule-label">РОЩА · НАЧАЛО ХОДА</span><p>Лечит самого слабого союзника на 1 здоровье в начале вашего хода.</p></div>
+        <div class="stats"><div class="cost"><small>МАНА</small><b>4</b></div><div class="speed"><small>СКОРОСТЬ</small><b>1</b></div><div class="attack"><small>АТАКА</small><b>3</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>8</b></div></div>
+        <div class="card-foot"><span>✧ КОРНИ ЭЛЬДА ✧</span><span>003 / 120</span></div>
       </div>
     </article>
-    <article class="card slate scheme-4" aria-label="Прототип 04: Оракул бездны">
-      <div class="card-face">
-        <div class="serial"><span>STAR / BESTIARY</span><b>04 <i>✧</i></b></div>
-        <div class="title-plate"><h2>Оракул бездны</h2><span>МИСТИК</span></div>
-        <div class="art abyss">
-          <div class="art-frame"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-glyph">◈</div><div class="art-figure"></div>
-          <span class="art-caption">ПРОРОЧЕСТВО</span>
-        </div>
-        <div class="effect-panel"><span>ЭФФЕКТ СУЩЕСТВА</span><p>Посмотрите три верхние карты колоды. Одну оставьте сверху.</p></div>
-        <div class="stat cost"><small>✦</small><b>4</b><label>ЦЕНА</label></div>
-        <div class="stat speed"><small>➶</small><b>3</b><label>СКОРОСТЬ</label></div>
-        <div class="stat attack"><small>⚔</small><b>2</b><label>АТАКА</label></div>
-        <div class="stat health"><small>♥</small><b>5</b><label>ЗДОРОВЬЕ</label></div>
-        <div class="foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>№ 04</span></div>
+
+    <article class="card obsidian">
+      <div class="card-inner">
+        <div class="card-top"><span>THE DEEP</span><span>№ 004 <b>◈</b></span></div>
+        <div class="nameplate"><div><h3>Оракул бездны</h3><small>МИСТИК · ДУХ</small></div><span class="rarity">✦✦✦</span></div>
+        <div class="art art-oracle"><div class="void-ring"></div><div class="void-eye"></div><div class="void-rays"></div><span class="art-word">ABYSSAL</span><span class="art-index">IV</span></div>
+        <div class="rule"><span class="rule-label">ПРОРОЧЕСТВО · ВХОД</span><p>Посмотрите верхнюю карту колоды. Можете отправить её в сброс.</p></div>
+        <div class="stats"><div class="cost"><small>МАНА</small><b>4</b></div><div class="speed"><small>СКОРОСТЬ</small><b>2</b></div><div class="attack"><small>АТАКА</small><b>2</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>5</b></div></div>
+        <div class="card-foot"><span>✧ БЕЗДОННЫЙ ХОР ✧</span><span>004 / 120</span></div>
       </div>
     </article>
-    <article class="card vellum scheme-5" aria-label="Прототип 05: Солнечный летописец">
-      <div class="card-face">
-        <div class="serial"><span>STAR / BESTIARY</span><b>05 <i>✧</i></b></div>
-        <div class="title-plate"><h2>Солнечный летописец</h2><span>ЧАРОДЕЙ</span></div>
-        <div class="art sun">
-          <div class="art-frame"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-glyph">☼</div><div class="art-figure"></div>
-          <span class="art-caption">СОЛНЕЧНЫЙ ЗНАК</span>
-        </div>
-        <div class="effect-panel"><span>ЭФФЕКТ СУЩЕСТВА</span><p>Когда вы разыгрываете заклинание, наносит 1 урон случайному врагу.</p></div>
-        <div class="stat cost"><small>✦</small><b>3</b><label>ЦЕНА</label></div>
-        <div class="stat speed"><small>➶</small><b>3</b><label>СКОРОСТЬ</label></div>
-        <div class="stat attack"><small>⚔</small><b>3</b><label>АТАКА</label></div>
-        <div class="stat health"><small>♥</small><b>3</b><label>ЗДОРОВЬЕ</label></div>
-        <div class="foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>№ 05</span></div>
+
+    <article class="card brass">
+      <div class="card-inner">
+        <div class="card-top"><span>BRASS ARCHIVE</span><span>№ 005 <b>⚙</b></span></div>
+        <div class="nameplate"><div><h3>Медный голем</h3><small>КОНСТРУКТ · АРТЕФАКТ</small></div><span class="rarity">✦✦</span></div>
+        <div class="art art-golem"><div class="gear gear-a"></div><div class="gear gear-b"></div><div class="golem-body"><i></i></div><span class="art-word">MACHINA</span><span class="art-index">V</span></div>
+        <div class="rule"><span class="rule-label">МЕХАНИЗМ · ОДИН РАЗ</span><p>Первый полученный удар за раунд уменьшает урон на 2.</p></div>
+        <div class="stats"><div class="cost"><small>МАНА</small><b>6</b></div><div class="speed"><small>СКОРОСТЬ</small><b>1</b></div><div class="attack"><small>АТАКА</small><b>6</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>7</b></div></div>
+        <div class="card-foot"><span>✧ МЕДНЫЙ АРХИВ ✧</span><span>005 / 120</span></div>
       </div>
     </article>
-    <article class="card bronze scheme-6" aria-label="Прототип 06: Медный колосс">
-      <div class="card-face">
-        <div class="serial"><span>STAR / BESTIARY</span><b>06 <i>✧</i></b></div>
-        <div class="title-plate"><h2>Медный колосс</h2><span>КОНСТРУКТ</span></div>
-        <div class="art forge">
-          <div class="art-frame"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-glyph">⚒</div><div class="art-figure"></div>
-          <span class="art-caption">МЕХАНИЗМ</span>
-        </div>
-        <div class="effect-panel"><span>ЭФФЕКТ СУЩЕСТВА</span><p>Первый полученный за ход урон уменьшается на 2.</p></div>
-        <div class="stat cost"><small>✦</small><b>6</b><label>ЦЕНА</label></div>
-        <div class="stat speed"><small>➶</small><b>1</b><label>СКОРОСТЬ</label></div>
-        <div class="stat attack"><small>⚔</small><b>6</b><label>АТАКА</label></div>
-        <div class="stat health"><small>♥</small><b>7</b><label>ЗДОРОВЬЕ</label></div>
-        <div class="foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>№ 06</span></div>
+
+    <article class="card vellum">
+      <div class="card-inner">
+        <div class="card-top"><span>SKY CHRONICLES</span><span>№ 006 <b>☼</b></span></div>
+        <div class="nameplate"><div><h3>Солнечная жрица</h3><small>ЖРИЦА · СВЕТ</small></div><span class="rarity">✦✦✦</span></div>
+        <div class="art art-priestess"><div class="halo"></div><div class="priestess-shape"><i></i></div><div class="priestess-rays"></div><span class="art-word">SOLARIA</span><span class="art-index">VI</span></div>
+        <div class="rule"><span class="rule-label">БЛАГОСЛОВЕНИЕ · ВХОД</span><p>Восстанавливает 2 здоровья вашему герою и ближайшему союзнику.</p></div>
+        <div class="stats"><div class="cost"><small>МАНА</small><b>3</b></div><div class="speed"><small>СКОРОСТЬ</small><b>2</b></div><div class="attack"><small>АТАКА</small><b>2</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>4</b></div></div>
+        <div class="card-foot"><span>✧ НЕБЕСНЫЕ ХРОНИКИ ✧</span><span>006 / 120</span></div>
       </div>
     </article>
-    <article class="card velvet scheme-7" aria-label="Прототип 07: Угольный дух">
-      <div class="card-face">
-        <div class="serial"><span>STAR / BESTIARY</span><b>07 <i>✧</i></b></div>
-        <div class="title-plate"><h2>Угольный дух</h2><span>ДУХ</span></div>
-        <div class="art flame">
-          <div class="art-frame"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-glyph">✹</div><div class="art-figure"></div>
-          <span class="art-caption">ПОСЛЕДНИЙ ЖАР</span>
-        </div>
-        <div class="effect-panel"><span>ЭФФЕКТ СУЩЕСТВА</span><p>После гибели наносит 2 урона существу, которое его уничтожило.</p></div>
-        <div class="stat cost"><small>✦</small><b>2</b><label>ЦЕНА</label></div>
-        <div class="stat speed"><small>➶</small><b>5</b><label>СКОРОСТЬ</label></div>
-        <div class="stat attack"><small>⚔</small><b>3</b><label>АТАКА</label></div>
-        <div class="stat health"><small>♥</small><b>2</b><label>ЗДОРОВЬЕ</label></div>
-        <div class="foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>№ 07</span></div>
+
+    <article class="card slate">
+      <div class="card-inner">
+        <div class="card-top"><span>FROSTBOUND</span><span>№ 007 <b>❄</b></span></div>
+        <div class="nameplate"><div><h3>Ледяной ловчий</h3><small>ОХОТНИК · СЕВЕР</small></div><span class="rarity">✦✦</span></div>
+        <div class="art art-hunter"><div class="ice-moon"></div><div class="ice-mountains"></div><div class="hunter-shape"><i></i></div><span class="art-word">NORTH / 07</span><span class="art-index">VII</span></div>
+        <div class="rule"><span class="rule-label">ЗАСАДА · ПЕРВАЯ АТАКА</span><p>Наносит +2 урона существу, которое уже двигалось в этом ходу.</p></div>
+        <div class="stats"><div class="cost"><small>МАНА</small><b>4</b></div><div class="speed"><small>СКОРОСТЬ</small><b>3</b></div><div class="attack"><small>АТАКА</small><b>4</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>3</b></div></div>
+        <div class="card-foot"><span>✧ ЛЕДЯНОЙ РУБЕЖ ✧</span><span>007 / 120</span></div>
       </div>
     </article>
-    <article class="card wax scheme-8" aria-label="Прототип 08: Свидетель клятвы">
-      <div class="card-face">
-        <div class="serial"><span>STAR / BESTIARY</span><b>08 <i>✧</i></b></div>
-        <div class="title-plate"><h2>Свидетель клятвы</h2><span>ЖРЕЦ</span></div>
-        <div class="art seal">
-          <div class="art-frame"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-glyph">❧</div><div class="art-figure"></div>
-          <span class="art-caption">КРОВАВАЯ КЛЯТВА</span>
-        </div>
-        <div class="effect-panel"><span>ЭФФЕКТ СУЩЕСТВА</span><p>Потратьте 1 здоровье: это существо получает +2 к атаке до конца раунда.</p></div>
-        <div class="stat cost"><small>✦</small><b>2</b><label>ЦЕНА</label></div>
-        <div class="stat speed"><small>➶</small><b>2</b><label>СКОРОСТЬ</label></div>
-        <div class="stat attack"><small>⚔</small><b>2</b><label>АТАКА</label></div>
-        <div class="stat health"><small>♥</small><b>4</b><label>ЗДОРОВЬЕ</label></div>
-        <div class="foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>№ 08</span></div>
+
+    <article class="card crimson">
+      <div class="card-inner">
+        <div class="card-top"><span>THE RED OATH</span><span>№ 008 <b>♜</b></span></div>
+        <div class="nameplate"><div><h3>Алый дуэлянт</h3><small>ВОИН · ДВОРЯНИН</small></div><span class="rarity">✦✦</span></div>
+        <div class="art art-duelist"><div class="red-disc"></div><div class="duelist-blade"></div><div class="duelist-shape"><i></i></div><span class="art-word">HONOR / BLOOD</span><span class="art-index">VIII</span></div>
+        <div class="rule"><span class="rule-label">ВЫЗОВ · АТАКА</span><p>Если атакует существо с большим здоровьем, получает +2 к атаке.</p></div>
+        <div class="stats"><div class="cost"><small>МАНА</small><b>3</b></div><div class="speed"><small>СКОРОСТЬ</small><b>3</b></div><div class="attack"><small>АТАКА</small><b>5</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>3</b></div></div>
+        <div class="card-foot"><span>✧ АЛАЯ КЛЯТВА ✧</span><span>008 / 120</span></div>
       </div>
     </article>
-    <article class="card crystal scheme-9" aria-label="Прототип 09: Осколок кометы">
-      <div class="card-face">
-        <div class="serial"><span>STAR / BESTIARY</span><b>09 <i>✧</i></b></div>
-        <div class="title-plate"><h2>Осколок кометы</h2><span>АСТРАЛ</span></div>
-        <div class="art cosmos">
-          <div class="art-frame"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-glyph">☄</div><div class="art-figure"></div>
-          <span class="art-caption">ПАДАЮЩАЯ ЗВЕЗДА</span>
-        </div>
-        <div class="effect-panel"><span>ЭФФЕКТ СУЩЕСТВА</span><p>Пробивает защиту и наносит 1 урон соседней цели.</p></div>
-        <div class="stat cost"><small>✦</small><b>5</b><label>ЦЕНА</label></div>
-        <div class="stat speed"><small>➶</small><b>4</b><label>СКОРОСТЬ</label></div>
-        <div class="stat attack"><small>⚔</small><b>4</b><label>АТАКА</label></div>
-        <div class="stat health"><small>♥</small><b>3</b><label>ЗДОРОВЬЕ</label></div>
-        <div class="foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>№ 09</span></div>
+
+    <article class="card sea">
+      <div class="card-inner">
+        <div class="card-top"><span>THE DROWNED KINGDOM</span><span>№ 009 <b>≈</b></span></div>
+        <div class="nameplate"><div><h3>Морской химера</h3><small>ЧУДОВИЩЕ · ГЛУБИНА</small></div><span class="rarity">✦✦✦</span></div>
+        <div class="art art-leviathan"><div class="sea-moon"></div><div class="sea-waves"></div><div class="leviathan"><i></i></div><span class="art-word">TIDEBORN</span><span class="art-index">IX</span></div>
+        <div class="rule"><span class="rule-label">ПРИЛИВ · ПЕРЕМЕЩЕНИЕ</span><p>После перемещения наносит 1 урон всем соседним вражеским существам.</p></div>
+        <div class="stats"><div class="cost"><small>МАНА</small><b>5</b></div><div class="speed"><small>СКОРОСТЬ</small><b>3</b></div><div class="attack"><small>АТАКА</small><b>4</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>6</b></div></div>
+        <div class="card-foot"><span>✧ УТОПЛЕННОЕ ЦАРСТВО ✧</span><span>009 / 120</span></div>
       </div>
     </article>
-    <article class="card bark scheme-10" aria-label="Прототип 10: Лесной первородный">
-      <div class="card-face">
-        <div class="serial"><span>STAR / BESTIARY</span><b>10 <i>✧</i></b></div>
-        <div class="title-plate"><h2>Лесной первородный</h2><span>ЗВЕРЬ</span></div>
-        <div class="art wild">
-          <div class="art-frame"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="art-glyph">𖤓</div><div class="art-figure"></div>
-          <span class="art-caption">ПРАДРЕВНИЙ</span>
-        </div>
-        <div class="effect-panel"><span>ЭФФЕКТ СУЩЕСТВА</span><p>Получает +1 к атаке за каждое другое ваше существо типа «Зверь».</p></div>
-        <div class="stat cost"><small>✦</small><b>5</b><label>ЦЕНА</label></div>
-        <div class="stat speed"><small>➶</small><b>3</b><label>СКОРОСТЬ</label></div>
-        <div class="stat attack"><small>⚔</small><b>5</b><label>АТАКА</label></div>
-        <div class="stat health"><small>♥</small><b>5</b><label>ЗДОРОВЬЕ</label></div>
-        <div class="foot"><span>✧ ЛЕТОПИСЬ ЗВЁЗД ✧</span><span>№ 10</span></div>
+
+    <article class="card night">
+      <div class="card-inner">
+        <div class="card-top"><span>THE LAST CONSTELLATION</span><span>№ 010 <b>✷</b></span></div>
+        <div class="nameplate"><div><h3>Звёздный изгнанник</h3><small>АСТРАЛ · ИЗГНАННИК</small></div><span class="rarity">✦✦✦✦</span></div>
+        <div class="art art-exile"><div class="star-map"></div><div class="exile-orb"></div><div class="exile-shape"><i></i></div><span class="art-word">EXILE / 0X</span><span class="art-index">X</span></div>
+        <div class="rule"><span class="rule-label">РАЗЛОМ · СМЕРТЬ</span><p>При гибели возвращается в руку, если у вас осталось не менее 2 маны.</p></div>
+        <div class="stats"><div class="cost"><small>МАНА</small><b>7</b></div><div class="speed"><small>СКОРОСТЬ</small><b>4</b></div><div class="attack"><small>АТАКА</small><b>7</b></div><div class="health"><small>ЗДОРОВЬЕ</small><b>5</b></div></div>
+        <div class="card-foot"><span>✧ ПОСЛЕДНЕЕ СОЗВЕЗДИЕ ✧</span><span>010 / 120</span></div>
       </div>
     </article>
   </section>
+  <footer><span>STAR TCG · ARTIFACT STUDY</span><span>ФОРМА СЛЕДУЕТ ЗА ИСТОРИЕЙ <b>✧</b></span></footer>
 </main>
-<footer><span>STAR — HEART OF THE UNIVERSE</span><span>DESIGN EXPLORATION · 2027</span></footer>
 </body>
 </html>
