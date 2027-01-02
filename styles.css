@@ -3026,3 +3026,211 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
  border:5px solid #d5bd91;
  border-radius:18px 18px 48% 48% / 14px 14px 42% 42%;
 }
+
+
+/* 107–112 · Пергаментная лицевая пластина поверх шести разных тёмных сердечников.
+   Тёмный материал остаётся открытым узким торцом; светлая крышка занимает почти всю лицевую площадь. */
+.creature-card.theme-idea-31,
+.creature-card.theme-idea-32,
+.creature-card.theme-idea-33,
+.creature-card.theme-idea-34,
+.creature-card.theme-idea-35,
+.creature-card.theme-idea-36{
+  position:relative;
+  isolation:isolate;
+  overflow:visible;
+  padding:17px 17px 16px;
+  color:#493724;
+}
+
+/* Общая конструкция светлой пергаментной крышки. */
+.creature-card.theme-idea-31:after,
+.creature-card.theme-idea-32:after,
+.creature-card.theme-idea-33:after,
+.creature-card.theme-idea-34:after,
+.creature-card.theme-idea-35:after,
+.creature-card.theme-idea-36:after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:8px;
+  pointer-events:none;
+  background-color:#e7d7b5;
+  background-image:
+    radial-gradient(ellipse at 17% 8%,#fff9e8d9 0,transparent 42%),
+    radial-gradient(ellipse at 88% 91%,#98744820 0,transparent 38%),
+    repeating-linear-gradient(3deg,#6d52330c 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(93deg,#6d523309 0 1px,transparent 1px 7px),
+    linear-gradient(145deg,#f0e4c9 0%,#e2d0aa 55%,#d0b98e 100%);
+  box-shadow:
+    inset 0 1px 0 #fffdf3,
+    inset 0 0 0 1px #fff7e2,
+    inset 0 0 0 2px #b99a6c,
+    inset 0 0 0 3px #f6e8c9,
+    inset 0 -4px 9px #70502b33,
+    0 1px 2px #0008;
+}
+.creature-card.theme-idea-31:before,
+.creature-card.theme-idea-32:before,
+.creature-card.theme-idea-33:before,
+.creature-card.theme-idea-34:before,
+.creature-card.theme-idea-35:before,
+.creature-card.theme-idea-36:before{
+  z-index:0;
+  inset:5px;
+  pointer-events:none;
+  border:1px solid #d2b98e88;
+  border-radius:10px;
+  box-shadow:inset 0 1px 0 #fff9,inset 0 0 0 1px #17100b55;
+}
+
+/* Пергаментные поля: не тёмные панели, а отдельные светлые бумажные вставки. */
+.creature-card.theme-idea-31 .creature-kind-panel,
+.creature-card.theme-idea-32 .creature-kind-panel,
+.creature-card.theme-idea-33 .creature-kind-panel,
+.creature-card.theme-idea-34 .creature-kind-panel,
+.creature-card.theme-idea-35 .creature-kind-panel,
+.creature-card.theme-idea-36 .creature-kind-panel{
+  position:relative;
+  z-index:1;
+  border:1px solid #9c7b50;
+  border-radius:3px;
+  background:linear-gradient(90deg,#cdb387,#f1e5c9 20%,#f1e5c9 80%,#cdb387);
+  box-shadow:inset 0 0 0 2px #fff8e6aa,inset 0 -2px 4px #71512b22;
+}
+.creature-card.theme-idea-31 .creature-kind,
+.creature-card.theme-idea-32 .creature-kind,
+.creature-card.theme-idea-33 .creature-kind,
+.creature-card.theme-idea-34 .creature-kind,
+.creature-card.theme-idea-35 .creature-kind,
+.creature-card.theme-idea-36 .creature-kind{color:#55412c;text-shadow:none}
+.creature-card.theme-idea-31 .kind-rule,
+.creature-card.theme-idea-32 .kind-rule,
+.creature-card.theme-idea-33 .kind-rule,
+.creature-card.theme-idea-34 .kind-rule,
+.creature-card.theme-idea-35 .kind-rule,
+.creature-card.theme-idea-36 .kind-rule{background:#9b7950}
+
+.creature-card.theme-idea-31 .creature-name-panel,
+.creature-card.theme-idea-32 .creature-name-panel,
+.creature-card.theme-idea-33 .creature-name-panel,
+.creature-card.theme-idea-34 .creature-name-panel,
+.creature-card.theme-idea-35 .creature-name-panel,
+.creature-card.theme-idea-36 .creature-name-panel{
+  border:1px solid #9b7950;
+  border-radius:3px;
+  background:linear-gradient(180deg,#f3e8cf,#dfc99f);
+  box-shadow:inset 0 0 0 2px #fff9e9,inset 0 -3px 5px #72532b22,0 2px 3px #5a40231c;
+}
+.creature-card.theme-idea-31 .creature-name,
+.creature-card.theme-idea-32 .creature-name,
+.creature-card.theme-idea-33 .creature-name,
+.creature-card.theme-idea-34 .creature-name,
+.creature-card.theme-idea-35 .creature-name,
+.creature-card.theme-idea-36 .creature-name{
+  color:#493522;
+  font-family:Neucha,sans-serif;
+  text-shadow:0 1px 0 #fff7e6;
+}
+.creature-card.theme-idea-31 .effect-panel,
+.creature-card.theme-idea-32 .effect-panel,
+.creature-card.theme-idea-33 .effect-panel,
+.creature-card.theme-idea-34 .effect-panel,
+.creature-card.theme-idea-35 .effect-panel,
+.creature-card.theme-idea-36 .effect-panel{
+  border:1px solid #a4875c;
+  border-left:3px double #8b6a43;
+  border-radius:3px;
+  background:
+    repeating-linear-gradient(180deg,transparent 0 20px,#8d714b18 20px 21px),
+    linear-gradient(145deg,#f0e4c8,#ddc69b);
+  box-shadow:inset 0 0 0 2px #fff8e6,inset 0 0 13px #785b351c,0 2px 4px #5b40231c;
+}
+.creature-card.theme-idea-31 .effect-panel p,
+.creature-card.theme-idea-32 .effect-panel p,
+.creature-card.theme-idea-33 .effect-panel p,
+.creature-card.theme-idea-34 .effect-panel p,
+.creature-card.theme-idea-35 .effect-panel p,
+.creature-card.theme-idea-36 .effect-panel p{color:#4d3926}
+.creature-card.theme-idea-31 .effect-heading,
+.creature-card.theme-idea-32 .effect-heading,
+.creature-card.theme-idea-33 .effect-heading,
+.creature-card.theme-idea-34 .effect-heading,
+.creature-card.theme-idea-35 .effect-heading,
+.creature-card.theme-idea-36 .effect-heading{color:#765633}
+.creature-card.theme-idea-31 .effect-heading span,
+.creature-card.theme-idea-32 .effect-heading span,
+.creature-card.theme-idea-33 .effect-heading span,
+.creature-card.theme-idea-34 .effect-heading span,
+.creature-card.theme-idea-35 .effect-heading span,
+.creature-card.theme-idea-36 .effect-heading span{background:linear-gradient(90deg,transparent,#9b7950)}
+
+/* 01 · Обсидиан — стеклянная кромка, тонкие световые прослойки и острый фасет. */
+.creature-card.theme-idea-31{
+  border:1px solid #080b10;border-radius:15px;
+  background-color:#090d13;
+  background-image:linear-gradient(110deg,#070a0e 0 5%,#53616d 6%,#151d27 9%,#080c12 19%,#28333e 50%,#080c12 82%,#667580 96%,#080b10);
+  box-shadow:0 1px 0 #020407,0 3px 0 #87949d,0 5px 0 #090d13,0 7px 0 #3b4854,0 10px 0 #080b10,0 13px 0 #202b36,0 22px 30px #000d,inset 0 1px 0 #f3fbff99,inset 0 -5px 12px #000;
+}
+.creature-card.theme-idea-31:after{border-radius:8px;background-image:radial-gradient(ellipse at 18% 8%,#fffdf0e8,transparent 42%),linear-gradient(135deg,#f3e8cf,#e5d4b1 55%,#d4bd91)}
+.creature-card.theme-idea-31:before{border-radius:9px;border-color:#aebfca;box-shadow:inset 0 1px 0 #fff,0 0 0 1px #06090e}
+
+/* 02 · Сланец — слоистые минеральные срезы, заметнее по бокам и нижнему краю. */
+.creature-card.theme-idea-32{
+  border:1px solid #0b0d0e;border-radius:11px;
+  background-color:#171918;
+  background-image:repeating-linear-gradient(174deg,#a7a59a22 0 1px,#090b0b 2px 4px,#353936 5px 6px,#101211 7px 10px),linear-gradient(90deg,#080a0a,#77796f 5%,#202321 12%,#111413 50%,#202321 88%,#77796f 95%,#080a0a);
+  box-shadow:0 2px 0 #050606,0 4px 0 #9b9b8d,0 6px 0 #101211,0 9px 0 #62645c,0 12px 0 #0b0d0d,0 16px 0 #383b36,0 23px 32px #000d,inset 0 1px 0 #f4f1e6aa,inset 0 -6px 12px #000;
+}
+.creature-card.theme-idea-32:after{inset:8px;border-radius:5px;background-image:radial-gradient(ellipse at 20% 10%,#fff9e6d9,transparent 44%),repeating-linear-gradient(2deg,#705b3b0d 0 1px,transparent 1px 5px),linear-gradient(145deg,#efe2c5,#ddc89f 58%,#cbb58a)}
+.creature-card.theme-idea-32:before{inset:6px;border-radius:6px;border:1px solid #a9a99b}
+
+/* 03 · Кованая сталь — тёмные боковые рёбра, заклёпки и толстый металлический сердечник. */
+.creature-card.theme-idea-33{
+  border:1px solid #080c0f;border-radius:13px;
+  background-color:#11181d;
+  background-image:radial-gradient(circle at 10px 10px,#c5d0d455 0 2px,#070b0e 2.7px 4px,transparent 4.5px),repeating-linear-gradient(0deg,transparent 0 24px,#05090c 25px,#85939b88 26px,#19242a 28px),linear-gradient(90deg,#05090c,#9aa6a9 4%,#263238 10%,#0b1217 23%,#29363d 50%,#0b1217 77%,#263238 90%,#9aa6a9 96%,#05090c);
+  background-size:32px 32px,auto,auto;
+  box-shadow:0 1px 0 #030608,0 3px 0 #aeb9bc,0 5px 0 #0a1014,0 8px 0 #5b6970,0 11px 0 #080d11,0 15px 0 #303c42,0 23px 33px #000e,inset 0 1px 0 #f5fbff99,inset 0 -6px 12px #000;
+}
+.creature-card.theme-idea-33:after{inset:8px;border-radius:7px;background-image:radial-gradient(ellipse at 18% 8%,#fff9e8dd,transparent 42%),repeating-linear-gradient(90deg,#785d3b0a 0 1px,transparent 1px 8px),linear-gradient(145deg,#f1e5cb,#dfcba6 58%,#d0b98e)}
+.creature-card.theme-idea-33:before{inset:5px;border-radius:9px;border:2px solid #9daab0;box-shadow:inset 0 1px 0 #fff,0 0 0 1px #080d11}
+
+/* 04 · Чёрный дуб — волокнистый торец, тёплые прослойки и деревянные торцевые полосы. */
+.creature-card.theme-idea-34{
+  border:1px solid #0d0805;border-radius:15px;
+  background-color:#1a100a;
+  background-image:repeating-linear-gradient(3deg,transparent 0 3px,#d2a16b35 4px,#090503 5px,transparent 6px 9px),linear-gradient(90deg,#080503,#986a40 4%,#2d1d12 10%,#100a06 22%,#392719 50%,#100a06 78%,#2d1d12 90%,#986a40 96%,#080503);
+  box-shadow:0 2px 0 #050302,0 4px 0 #bd8954,0 6px 0 #130c07,0 9px 0 #765032,0 12px 0 #0c0704,0 16px 0 #47301d,0 23px 32px #000d,inset 0 1px 0 #f4d6a599,inset 0 -6px 12px #000;
+}
+.creature-card.theme-idea-34:after{inset:8px;border-radius:9px;background-image:radial-gradient(ellipse at 15% 9%,#fff9e8dc,transparent 43%),repeating-linear-gradient(2deg,#73533112 0 1px,transparent 1px 6px),linear-gradient(145deg,#f0e2c3,#dfc89d 55%,#cdb487)}
+.creature-card.theme-idea-34:before{inset:6px;border-radius:10px;border:1px solid #b18a5d;box-shadow:inset 0 1px 0 #fff,0 0 0 1px #100904}
+
+/* 05 · Тёмная керамика — толстый глазурованный обод и округлая ступенчатая кромка. */
+.creature-card.theme-idea-35{
+  border:1px solid #08060b;border-radius:21px;
+  background-color:#17111c;
+  background-image:radial-gradient(ellipse at 50% 0%,#c3a5d344,transparent 58%),linear-gradient(90deg,#08060b,#8a7392 4%,#33253b 10%,#120d17 22%,#392b43 50%,#120d17 78%,#33253b 90%,#8a7392 96%,#08060b);
+  box-shadow:0 2px 0 #040307,0 4px 0 #b49abd,0 6px 0 #120d17,0 9px 0 #745d7f,0 12px 0 #0c0910,0 17px 0 #44344d,0 25px 34px #000e,inset 0 1px 0 #fff0ff99,inset 0 -7px 13px #000;
+}
+.creature-card.theme-idea-35:after{inset:8px;border-radius:15px;background-image:radial-gradient(ellipse at 50% 5%,#fffbeddd,transparent 48%),repeating-linear-gradient(180deg,#80643f09 0 1px,transparent 1px 6px),linear-gradient(145deg,#f2e7d0,#e1d0b0 55%,#d1bd98)}
+.creature-card.theme-idea-35:before{inset:5px;border-radius:17px;border:2px solid #b49abd;box-shadow:inset 0 1px 0 #fff,0 0 0 1px #100a14}
+
+/* 06 · Сотовый композит — видимый ячеистый срез, чередующиеся слои и прямой торец. */
+.creature-card.theme-idea-36{
+  border:1px solid #070c0d;border-radius:14px;
+  background-color:#10191a;
+  background-image:repeating-linear-gradient(0deg,transparent 0 8px,#b6c8c322 9px,#030708 10px 12px,transparent 13px 17px),repeating-linear-gradient(60deg,transparent 0 8px,#b6c8c31b 9px,#030708 10px 12px,transparent 13px 17px),linear-gradient(90deg,#040809,#72827d 4%,#243330 10%,#0a1211 22%,#293936 50%,#0a1211 78%,#243330 90%,#72827d 96%,#040809);
+  box-shadow:0 1px 0 #020506,0 3px 0 #92a49d,0 5px 0 #080e0e,0 8px 0 #53645d,0 11px 0 #070c0c,0 15px 0 #2c3b36,0 23px 34px #000e,inset 0 1px 0 #f2fff799,inset 0 -6px 12px #000;
+}
+.creature-card.theme-idea-36:after{inset:8px;border-radius:8px;background-image:radial-gradient(ellipse at 18% 8%,#fff9e8dd,transparent 42%),repeating-linear-gradient(90deg,#765e3b0b 0 1px,transparent 1px 7px),linear-gradient(145deg,#f0e4ca,#dfcba7 58%,#cdb88f)}
+.creature-card.theme-idea-36:before{inset:5px;border-radius:10px;border:1px solid #aabbb4;box-shadow:inset 0 1px 0 #fff,0 0 0 1px #080e0e}
+
+/* Артовое окно сохраняет согласованную форму и отдельную светлую окантовку. */
+.creature-card.theme-idea-31 .art-frame,.creature-card.theme-idea-32 .art-frame,
+.creature-card.theme-idea-33 .art-frame,.creature-card.theme-idea-34 .art-frame,
+.creature-card.theme-idea-35 .art-frame,.creature-card.theme-idea-36 .art-frame{
+  clip-path:inset(0 round 18px 18px 48% 48% / 14px 14px 42% 42%);
+  border:5px solid #d5bd91;
+  border-radius:18px 18px 48% 48% / 14px 14px 42% 42%;
+}
