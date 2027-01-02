@@ -5,27 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10172b">
   <title>Прототип карты существа</title>
-  <link rel="stylesheet" href="styles.css?v=hearthstone-wood-124">
+  <link rel="stylesheet" href="styles.css?v=restore-walnut-125">
 </head>
 <body>
   <main class="workspace">
     <header class="workspace-header">
       <p class="eyebrow">СЕРДЦЕ МИРОЗДАНИЯ · РЕДАКТОР КАРТ</p>
       <h1>Карта существа</h1>
-      <p class="intro">6 новых вариантов пергаментной лицевой пластины на более сложных тёмных многослойных основах. Матч пока отключён.</p>
+      <p class="intro">Возвращён вариант с ореховой деревянной основой и утопленной пергаментной вставкой. Матч пока отключён.</p>
     </header>
 
     <section class="design-picker" aria-label="Выбор дизайна карты">
       <div class="picker-heading">
-        <p class="eyebrow">МАСТЕРСКАЯ КАРТ · 6 НОВЫХ ЗАДНИКОВ</p>
-        <h2>Выбери оформление карты</h2>
-        <p>Светлый пергамент поверх шести новых тёмных сердечников: базальт и железо, сланец, обожжённый дуб, чернёная бронза, кожа на чёрной основе и многослойный переплётный картон.</p>
+        <p class="eyebrow">МАСТЕРСКАЯ КАРТ · ВЫБРАННЫЙ ДИЗАЙН</p>
+        <h2>Вариант 04 · Резной орех</h2>
+        <p>Тёплая древесная основа с выраженным волокном, многослойным торцом и отдельной пергаментной пластиной.</p>
       </div>
       <div class="design-gallery" id="designGallery"></div>
       <div class="picker-actions">
         <p id="selectionStatus" aria-live="polite">Нажми на карту, чтобы выбрать её.</p>
         <button id="keepDesign" type="button" disabled>Оставить этот дизайн</button>
-        <button id="showAllDesigns" type="button" hidden>Сравнить все 6 вариантов</button>
+        <button id="showAllDesigns" type="button" hidden>Показать выбранную карту</button>
       </div>
       <template id="cardTemplate"><article class="creature-card">
         <div class="creature-kind-panel">
@@ -82,12 +82,7 @@
     <script>
       (() => {
         const designs = [
-  { id: "idea-31", name: "01 · Базальт и железо", className: "theme-idea-31" },
-  { id: "idea-32", name: "02 · Ночной сланец", className: "theme-idea-32" },
-  { id: "idea-33", name: "03 · Обожжённый дуб", className: "theme-idea-33" },
-  { id: "idea-34", name: "04 · Чернёная бронза", className: "theme-idea-34" },
-  { id: "idea-35", name: "05 · Кожа и чёрный картон", className: "theme-idea-35" },
-  { id: "idea-36", name: "06 · Слоёный переплёт", className: "theme-idea-36" }
+  { id: "idea-34", name: "04 · Резной орех", className: "theme-idea-34" }
 ];
         const gallery = document.getElementById("designGallery");
         const template = document.getElementById("cardTemplate");
