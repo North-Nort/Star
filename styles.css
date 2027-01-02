@@ -401,3 +401,261 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
 
 /* Единые мелкие оптические поправки для миниатюр, без вмешательства в жетоны статов */
 .design-option h3{white-space:normal;line-height:1.35;height:34px}
+
+
+/* Новая серия: разные композиции, а не только смена палитры.
+   Слои фактуры оставлены в свободных зонах, текстовые поверхности спокойнее. */
+
+/* 01 — Гравёрная мастерская: тёмная доска, врезанные латунные кромки, бумажные таблички */
+.theme-layout-engraver{
+  display:grid;grid-template-rows:27px 184px 43px 1fr;gap:8px;
+  padding:18px 17px 17px;
+  border:1px solid #8e8067;border-radius:8px;
+  background-color:#393832;
+  background-image:
+    radial-gradient(ellipse at 18% 20%,#b5a17b1c 0,transparent 30%),
+    repeating-linear-gradient(12deg,#f3e5c208 0 1px,transparent 1px 3px),
+    repeating-linear-gradient(92deg,#00000030 0 1px,transparent 1px 5px),
+    linear-gradient(135deg,#514d43,#292b2b 55%,#191e20);
+  box-shadow:0 24px 70px #000b,inset 0 1px 0 #fff4,inset 0 0 0 3px #171a1a,inset 0 0 0 5px #9a8158,inset 0 -5px 13px #000b;
+}
+.theme-layout-engraver:before{inset:9px;border:1px solid #c0a77766;border-radius:4px;z-index:0}
+.theme-layout-engraver .creature-kind-panel{
+  grid-row:1;margin:0 25px;height:auto;border:0;border-bottom:1px solid #c1a36b;
+  background:linear-gradient(90deg,transparent,#191e20 20%,#191e20 80%,transparent);
+}
+.theme-layout-engraver .kind-rule{background:#b89a64}
+.theme-layout-engraver .creature-kind{color:#d8c49b;font:600 9px Cinzel,serif;letter-spacing:.24em}
+.theme-layout-engraver .art-frame{
+  grid-row:2;height:auto;border:5px ridge #8b7854;border-radius:1px;
+  background:
+    repeating-linear-gradient(45deg,#d4bd8c0b 0 1px,transparent 1px 7px),
+    radial-gradient(circle at 50% 45%,#655b4a,#292b2a 68%,#141819);
+  box-shadow:inset 0 0 0 2px #1b2020,inset 0 0 35px #090d0d,0 3px 7px #0008;
+}
+.theme-layout-engraver .art-ring{border-color:#d6bd8b88}
+.theme-layout-engraver .ring-back{border-color:#8c9a8b99}
+.theme-layout-engraver .art-caption{color:#e0c995}
+.theme-layout-engraver .creature-name-panel{
+  grid-row:3;min-height:0;margin:0;border:1px solid #a68d62;border-radius:1px;
+  background:linear-gradient(180deg,#e1d3b3,#bca982);
+  box-shadow:inset 0 0 0 2px #f4e8ca,0 2px 4px #0008;
+}
+.theme-layout-engraver .creature-name{color:#292821;font:700 19px "Cormorant Garamond",serif;letter-spacing:.025em}
+.theme-layout-engraver .effect-panel{
+  grid-row:4;min-height:0;margin:0;padding:12px 14px;border:1px solid #766b54;border-top:3px double #9c875e;border-radius:1px;
+  background:repeating-linear-gradient(180deg,transparent 0 22px,#766b5420 22px 23px),linear-gradient(145deg,#d6c9aa,#c4b38d);
+  box-shadow:inset 0 0 0 2px #eee2c4,inset 0 0 18px #63533a33;
+}
+.theme-layout-engraver .effect-panel p{margin:0;color:#39352b;font:600 12px/1.65 "Cormorant Garamond",serif}
+
+/* 02 — Полевой дневник: свободная грубая бумага, крупное изображение, название наезжает на иллюстрацию */
+.theme-layout-fieldnotes{
+  display:grid;grid-template-rows:25px 210px 48px 1fr;gap:0;
+  padding:19px 17px 17px;border:1px solid #7d725e;border-radius:4px;
+  background-color:#c5b99d;
+  background-image:
+    radial-gradient(ellipse at 10% 12%,#f8efd9 0,transparent 35%),
+    radial-gradient(ellipse at 92% 84%,#514a3c30 0,transparent 42%),
+    repeating-linear-gradient(4deg,#554a3915 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(94deg,#fff9e333 0 1px,transparent 1px 8px),
+    linear-gradient(145deg,#ded3b8,#b5a88c);
+  box-shadow:0 24px 70px #000b,inset 0 0 0 3px #ece0c2,inset 0 0 0 5px #766b58,inset 0 -5px 12px #40382b66;
+}
+.theme-layout-fieldnotes:before{inset:10px;border:1px dashed #71634c99;border-radius:1px;z-index:0}
+.theme-layout-fieldnotes .creature-kind-panel{
+  grid-row:1;height:auto;margin:0 0 8px;border:0;border-left:3px solid #8b513d;border-bottom:1px solid #87765a;
+  justify-content:flex-start;padding-left:9px;background:transparent;
+}
+.theme-layout-fieldnotes .kind-rule{display:none}
+.theme-layout-fieldnotes .creature-kind{color:#534b3c;font:700 9px "Cormorant Garamond",serif;letter-spacing:.22em}
+.theme-layout-fieldnotes .art-frame{
+  grid-row:2;height:auto;margin:0 -4px;border:1px solid #51483a;border-radius:0;
+  background:
+    radial-gradient(ellipse at 50% 50%,#9e7c56 0 24%,transparent 25%),
+    repeating-linear-gradient(135deg,#d9c8a408 0 2px,transparent 2px 8px),
+    radial-gradient(circle at 50% 45%,#615c4c,#343c37 68%,#252a27);
+  box-shadow:inset 0 0 0 5px #c9b894,inset 0 0 0 6px #514838,inset 0 0 38px #171a16;
+}
+.theme-layout-fieldnotes .art-stars{opacity:.28}
+.theme-layout-fieldnotes .art-caption{bottom:12px;color:#e5d5b3}
+.theme-layout-fieldnotes .creature-name-panel{
+  grid-row:3;position:relative;z-index:2;min-height:0;margin:-17px 8px 0;padding:5px 8px;
+  border:1px solid #564b3a;border-radius:0 0 9px 9px;
+  background:linear-gradient(180deg,#eee4cb,#c9b994);
+  box-shadow:0 4px 7px #241c14aa,inset 0 0 0 2px #fff8e4;
+}
+.theme-layout-fieldnotes .creature-name{color:#332d24;font:700 20px "Cormorant Garamond",serif}
+.theme-layout-fieldnotes .effect-panel{
+  grid-row:4;min-height:0;margin:8px 0 0;padding:11px 14px 9px 18px;
+  border:0;border-left:2px solid #9a5e48;border-top:1px solid #87775b;border-bottom:1px solid #87775b;border-radius:0;
+  background:repeating-linear-gradient(180deg,transparent 0 21px,#66594322 21px 22px),linear-gradient(145deg,#e7ddc5,#d2c4a4);
+  box-shadow:inset 0 0 16px #65543a22;
+}
+.theme-layout-fieldnotes .effect-panel p{margin:0;color:#494133;font:500 12px/1.65 "Cormorant Garamond",serif}
+
+/* 03 — Реестр существ: узкая вертикальная титульная колонка, изображение слева, запись внизу */
+.theme-layout-ledger{
+  display:grid;grid-template-columns:minmax(0,1fr) 63px;grid-template-rows:25px 194px 1fr;gap:8px;
+  padding:18px 17px 17px;border:1px solid #7e786b;border-radius:3px;
+  background-color:#b9b8ad;
+  background-image:
+    repeating-linear-gradient(0deg,#30332d0b 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(90deg,#ffffff33 0 1px,transparent 1px 7px),
+    linear-gradient(145deg,#deddd1,#a9aaa0 65%,#85877f);
+  box-shadow:0 24px 70px #000b,inset 0 0 0 3px #f1e8d0,inset 0 0 0 5px #5e625b,inset 0 0 0 7px #c1b895,inset 0 -5px 12px #33362f66;
+}
+.theme-layout-ledger:before{inset:10px;border:1px solid #5b625b99;border-radius:1px;z-index:0}
+.theme-layout-ledger .creature-kind-panel{
+  grid-column:1/3;grid-row:1;height:auto;margin:0 35px;border:1px solid #686d60;border-radius:1px;
+  background:linear-gradient(90deg,#d7d4c2,#eeead7 50%,#d7d4c2);
+}
+.theme-layout-ledger .kind-rule{background:#777968}
+.theme-layout-ledger .creature-kind{color:#41483f;font:700 9px "Cormorant Garamond",serif;letter-spacing:.2em}
+.theme-layout-ledger .art-frame{
+  grid-column:1;grid-row:2;height:auto;width:100%;border:4px double #5c655e;border-radius:1px;
+  background:repeating-linear-gradient(45deg,#d7d4c20b 0 1px,transparent 1px 7px),radial-gradient(circle at 50% 44%,#777c68,#3f4943 68%,#242d2a);
+  box-shadow:inset 0 0 0 2px #d4cfb8,inset 0 0 30px #18201d;
+}
+.theme-layout-ledger .art-ring{border-color:#d3c9a0aa}
+.theme-layout-ledger .art-caption{font-size:6px;color:#e6dcc0}
+.theme-layout-ledger .creature-name-panel{
+  grid-column:2;grid-row:2;min-height:0;margin:0;padding:7px 3px;border:1px solid #737668;border-radius:1px;
+  background:linear-gradient(90deg,#d0cbb6,#e8e2cc);
+  box-shadow:inset 0 0 0 2px #f6f0dc,2px 2px 4px #34372d33;
+  writing-mode:vertical-rl;transform:none;
+}
+.theme-layout-ledger .creature-name{color:#3f463e;font:700 17px "Cormorant Garamond",serif;letter-spacing:.04em}
+.theme-layout-ledger .effect-panel{
+  grid-column:1/3;grid-row:3;min-height:0;margin:0;padding:13px 15px;border:1px solid #77796d;border-radius:1px;
+  background:repeating-linear-gradient(180deg,transparent 0 21px,#6d716522 21px 22px),linear-gradient(145deg,#eeead9,#d4d0bd);
+  box-shadow:inset 0 0 0 2px #faf5e3,inset 0 0 16px #66685b22;
+}
+.theme-layout-ledger .effect-panel p{margin:0;color:#41463e;font:500 12px/1.65 "Cormorant Garamond",serif}
+
+/* 04 — Музейный образец: подпись над горизонтальным окном-экспонатом */
+.theme-layout-specimen{
+  display:grid;grid-template-rows:25px 42px 156px 1fr;gap:8px;
+  padding:18px 17px 17px;border:1px solid #8c7654;border-radius:2px;
+  background-color:#d6c8a7;
+  background-image:
+    radial-gradient(ellipse at 50% 40%,#fff5dc88,transparent 54%),
+    repeating-linear-gradient(0deg,#57442a0d 0 1px,transparent 1px 5px),
+    linear-gradient(145deg,#e9dfc6,#c6b894 70%,#a99978);
+  box-shadow:0 24px 70px #000b,inset 0 0 0 3px #f2e7cb,inset 0 0 0 5px #776347,inset 0 0 0 7px #d6c39b,inset 0 -5px 12px #51432d55;
+}
+.theme-layout-specimen:before{inset:11px;border:1px solid #8e7958aa;border-radius:0;z-index:0}
+.theme-layout-specimen .creature-kind-panel{
+  grid-row:1;height:auto;margin:0 45px;border:0;border-bottom:1px solid #8e7855;
+  background:transparent;
+}
+.theme-layout-specimen .kind-rule{background:#a38b61}
+.theme-layout-specimen .creature-kind{color:#6b5638;font:700 9px Marcellus,serif;letter-spacing:.22em}
+.theme-layout-specimen .creature-name-panel{
+  grid-row:2;min-height:0;margin:0 14px;border:1px solid #85704f;border-radius:0;
+  background:linear-gradient(90deg,#bca77d,#eee3c5 22%,#eee3c5 78%,#bca77d);
+  box-shadow:inset 0 0 0 2px #f8efd8;
+}
+.theme-layout-specimen .creature-name{color:#3c3528;font:700 18px "Cormorant Garamond",serif;letter-spacing:.02em}
+.theme-layout-specimen .art-frame{
+  grid-row:3;height:auto;margin:0 0;border:7px solid #403c34;border-radius:0;
+  background:
+    repeating-linear-gradient(45deg,#d8c49a0b 0 1px,transparent 1px 8px),
+    radial-gradient(circle at 50% 46%,#82705a,#44483f 66%,#262d29);
+  box-shadow:inset 0 0 0 2px #c8b58c,inset 0 0 0 4px #272a26,inset 0 0 28px #171a16,0 3px 5px #3a3023aa;
+}
+.theme-layout-specimen .art-ring{border-color:#e4d1a2aa}
+.theme-layout-specimen .art-caption{color:#e8d8b8}
+.theme-layout-specimen .effect-panel{
+  grid-row:4;min-height:0;margin:0 5px;padding:12px 14px;border:1px solid #a28b62;border-top:3px double #806b49;border-radius:0;
+  background:repeating-linear-gradient(180deg,transparent 0 22px,#8a795622 22px 23px),linear-gradient(145deg,#f0e7d2,#d9cbaa);
+  box-shadow:inset 0 0 0 2px #fff9e8;
+}
+.theme-layout-specimen .effect-panel p{margin:0;color:#4a4132;font:500 12px/1.65 "Cormorant Garamond",serif}
+
+/* 05 — Старинный свиток: центральная полоса, подвесные боковые валики, рваная бумага */
+.theme-layout-scroll{
+  display:grid;grid-template-rows:28px 177px 44px 1fr;gap:8px;
+  padding:18px 24px 17px;border:1px solid #59402d;border-radius:20px 5px 20px 5px;
+  background-color:#b48a5c;
+  background-image:
+    radial-gradient(ellipse at 0% 50%,#30201577 0,transparent 17%),
+    radial-gradient(ellipse at 100% 50%,#30201577 0,transparent 17%),
+    repeating-linear-gradient(87deg,#fff0cf13 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(7deg,#573b2218 0 1px,transparent 1px 5px),
+    linear-gradient(90deg,#7e5c3d,#d7bd8e 14%,#e5d0a6 50%,#d0b384 86%,#79583b);
+  box-shadow:0 24px 70px #000b,inset 0 0 0 3px #5b3e29,inset 0 0 0 5px #d0ad76,inset 0 -5px 14px #3e291b88;
+}
+.theme-layout-scroll:before{inset:10px 15px;border:1px solid #7a5738aa;border-radius:12px 2px 12px 2px;z-index:0}
+.theme-layout-scroll .creature-kind-panel{
+  grid-row:1;height:auto;margin:0 15px;border:0;border-bottom:1px solid #89633f;
+  background:transparent;
+}
+.theme-layout-scroll .kind-rule{background:#88603b}
+.theme-layout-scroll .creature-kind{color:#5d4029;font:700 9px "Cormorant Garamond",serif;letter-spacing:.24em}
+.theme-layout-scroll .art-frame{
+  grid-row:2;height:auto;border:2px solid #765338;border-radius:48% 48% 4px 4px / 18% 18% 4px 4px;
+  background:radial-gradient(circle at 50% 45%,#9c7854,#4d4536 66%,#282a25);
+  box-shadow:inset 0 0 0 3px #d9c194,inset 0 0 32px #21170f;
+}
+.theme-layout-scroll .art-caption{color:#f0d7a9}
+.theme-layout-scroll .creature-name-panel{
+  grid-row:3;min-height:0;margin:0 -9px;border:1px solid #6d4d32;border-radius:50px;
+  background:linear-gradient(180deg,#e8d4a9,#c4a477);
+  box-shadow:0 3px 5px #39241566,inset 0 0 0 2px #f4e3bf;
+}
+.theme-layout-scroll .creature-name{color:#4b3322;font:700 18px "Cormorant Garamond",serif}
+.theme-layout-scroll .effect-panel{
+  grid-row:4;min-height:0;margin:0 -4px;padding:11px 13px;border:1px solid #94734d;border-radius:2px;
+  background:repeating-linear-gradient(180deg,transparent 0 21px,#7b5b3c24 21px 22px),linear-gradient(145deg,#e9d8b5,#cfb58a);
+  box-shadow:inset 0 0 0 2px #f2e4c8,inset 0 0 16px #63472933;
+}
+.theme-layout-scroll .effect-panel p{margin:0;color:#523b28;font:500 12px/1.65 "Cormorant Garamond",serif}
+
+/* 06 — Чёрный мрамор: антрацитовая порода, серый сланец, медные метки и костяная бумага */
+.theme-layout-charcoal{
+  display:grid;grid-template-rows:25px 190px 44px 1fr;gap:8px;
+  padding:18px 17px 17px;border:1px solid #82766a;border-radius:11px;
+  background-color:#282a2b;
+  background-image:
+    radial-gradient(ellipse at 16% 12%,#d5c7b01c,transparent 30%),
+    repeating-linear-gradient(128deg,transparent 0 17px,#c3b9a00c 18px,#c3b9a00c 19px,transparent 20px 39px),
+    repeating-linear-gradient(35deg,#00000020 0 2px,transparent 2px 8px),
+    linear-gradient(145deg,#444341,#242627 54%,#15191b);
+  box-shadow:0 24px 70px #000c,inset 0 1px 0 #fff3,inset 0 0 0 3px #111516,inset 0 0 0 5px #a17b59,inset 0 0 0 7px #393b39,inset 0 -5px 14px #000b;
+}
+.theme-layout-charcoal:before{inset:10px;border:1px solid #bd987066;border-radius:5px;z-index:0}
+.theme-layout-charcoal .creature-kind-panel{
+  grid-row:1;height:auto;margin:0 30px;border:1px solid #987454;border-radius:1px;
+  background:linear-gradient(90deg,#343331,#4c4034 50%,#343331);
+  box-shadow:inset 0 0 0 2px #272522;
+}
+.theme-layout-charcoal .kind-rule{background:#c19a70}
+.theme-layout-charcoal .creature-kind{color:#e0c29b;font:600 9px Cinzel,serif;letter-spacing:.22em}
+.theme-layout-charcoal .art-frame{
+  grid-row:2;height:auto;border:5px solid #8d6a4e;border-radius:2px;
+  background:
+    repeating-linear-gradient(135deg,#d9c7aa0b 0 1px,transparent 1px 7px),
+    radial-gradient(circle at 50% 45%,#817362,#41413c 65%,#202426);
+  box-shadow:inset 0 0 0 2px #252726,inset 0 0 34px #101313,0 2px 5px #0009;
+}
+.theme-layout-charcoal .art-ring{border-color:#d1ad80aa}
+.theme-layout-charcoal .ring-back{border-color:#a8a39899}
+.theme-layout-charcoal .art-caption{color:#e0c8a7}
+.theme-layout-charcoal .creature-name-panel{
+  grid-row:3;min-height:0;margin:0;border:1px solid #8e6e52;border-radius:1px;
+  background:linear-gradient(180deg,#d7c6a7,#b8a78c);
+  box-shadow:inset 0 0 0 2px #eee0c5,0 2px 4px #0007;
+}
+.theme-layout-charcoal .creature-name{color:#302e2a;font:700 19px "Cormorant Garamond",serif;letter-spacing:.025em}
+.theme-layout-charcoal .effect-panel{
+  grid-row:4;min-height:0;margin:0;padding:12px 14px;border:1px solid #77736a;border-left:4px solid #98704e;border-radius:1px;
+  background:repeating-linear-gradient(180deg,transparent 0 22px,#77736a20 22px 23px),linear-gradient(145deg,#c8c4b8,#aaa99f);
+  box-shadow:inset 0 0 0 2px #e1ddd1,inset 0 0 17px #34363222;
+}
+.theme-layout-charcoal .effect-panel p{margin:0;color:#343431;font:600 12px/1.65 "Cormorant Garamond",serif}
+
+/* При выбранной карте сохраняем её исходную геометрию, а миниатюры масштабируем */
+.design-preview .creature-card{transform:translateX(-50%) scale(var(--preview-scale,.53));}
+.design-option.is-final .design-preview .creature-card{transform:translateX(-50%) scale(var(--final-scale,1));}
+@media(max-width:390px){.design-option.is-final .design-preview .creature-card{--final-scale:.84}}
