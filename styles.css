@@ -2325,3 +2325,25 @@ h1{margin:0;font-size:clamp(32px,5vw,48px);font-weight:600}
   margin:0 1px;padding:0;font-size:10px;font-weight:400;line-height:1.4;
   overflow-wrap:anywhere;word-break:normal;
 }
+
+
+/* MATCH THEME CLASS ON THE CARD ITSELF — enforce actual sans-serif fonts */
+.creature-card.theme-idea-31,.creature-card.theme-idea-31 *{font-family:"Russo One",sans-serif!important}
+.creature-card.theme-idea-32,.creature-card.theme-idea-32 *{font-family:"Oswald",sans-serif!important}
+.creature-card.theme-idea-33,.creature-card.theme-idea-33 *{font-family:"Neucha",sans-serif!important}
+.creature-card.theme-idea-34,.creature-card.theme-idea-34 *{font-family:"Montserrat",sans-serif!important}
+.creature-card.theme-idea-35,.creature-card.theme-idea-35 *{font-family:"Rubik Mono One",sans-serif!important}
+.creature-card.theme-idea-36,.creature-card.theme-idea-36 *{font-family:"Jura",sans-serif!important}
+
+.creature-card.theme-idea-31 .creature-name{font-size:15px;font-weight:400;line-height:1.1;letter-spacing:0}
+.creature-card.theme-idea-32 .creature-name{font-size:15px;font-weight:600;line-height:1.1;letter-spacing:.035em}
+.creature-card.theme-idea-33 .creature-name{font-size:17px;font-weight:400;line-height:1.05;letter-spacing:0}
+.creature-card.theme-idea-34 .creature-name{font-size:14px;font-weight:700;line-height:1.1;letter-spacing:.055em;text-transform:uppercase}
+.creature-card.theme-idea-35 .creature-name{font-size:12px;font-weight:400;line-height:1.15;letter-spacing:-.025em;text-transform:uppercase}
+.creature-card.theme-idea-36 .creature-name{font-size:15px;font-weight:700;line-height:1.1;letter-spacing:.07em;text-transform:uppercase}
+
+.creature-card.theme-idea-31 .effect-panel p,.creature-card.theme-idea-32 .effect-panel p,
+.creature-card.theme-idea-33 .effect-panel p,.creature-card.theme-idea-34 .effect-panel p,
+.creature-card.theme-idea-35 .effect-panel p,.creature-card.theme-idea-36 .effect-panel p{
+  font-size:10px;font-weight:400;line-height:1.4;margin:0 1px;padding:0;
+}
