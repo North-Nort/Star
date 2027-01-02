@@ -37,3 +37,121 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;ba
 @media(max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.page{padding-top:45px}.specimen{aspect-ratio:.68/1}.card-info h2{font-size:20px}.effect p{font-size:8px}.kind{font-size:6px}}
 @media(max-width:430px){.topbar{height:58px;padding:0 14px}.top-meta{font-size:6px;letter-spacing:.08em}.page{padding:36px 12px 24px}.gallery{gap:22px 12px}.specimen{padding:7px 7px 10px}.card-art{flex-basis:51%}.card-info{padding:2px 3px 0}.card-info h2{font-size:18px}.subtitle{font-size:9px}.stats{gap:3px}.stat{height:30px}.stat b{font-size:15px}.stat small{font-size:5px}.material{font-size:5px}.effect{padding:5px 0}.effect p{font-size:7px}.kind{font-size:5px}.edition{font-size:8px}.art-figure{font-size:55px}.footer{font-size:6px;letter-spacing:.08em;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* REVISION 03 — tactile depth, softer silhouettes, separated stat hierarchy */
+.specimen{
+  clip-path:none!important;
+  aspect-ratio:.69/1;
+  padding:10px 10px 13px;
+  border-radius:22px 22px 18px 18px!important;
+  border:1px solid #f2dfb5!important;
+  transform-style:preserve-3d;
+  box-shadow:
+    0 22px 34px #0009,
+    0 8px 0 #382719,
+    0 10px 0 #17110c,
+    inset 0 2px 3px #fff9d9,
+    inset 0 0 0 3px var(--edge),
+    inset 0 -7px 12px #30201488!important;
+  transition:transform .28s ease,box-shadow .28s ease,filter .28s ease;
+}
+.specimen:before{
+  inset:6px!important;
+  border:1px solid #fff1c477!important;
+  border-radius:17px 17px 14px 14px!important;
+  clip-path:none!important;
+  box-shadow:inset 0 1px 4px #fff5;
+}
+.specimen:hover{
+  transform:translateY(-8px) rotateX(1deg);
+  box-shadow:0 30px 42px #000b,0 9px 0 #382719,0 11px 0 #17110c,inset 0 2px 3px #fff9d9,inset 0 0 0 3px var(--edge)!important;
+}
+.specimen:after{
+  opacity:.18;
+  border-radius:inherit;
+  pointer-events:none;
+}
+/* Former sharp cut-outs become rounded, material-specific profiles. */
+.torn{border-radius:25px 18px 24px 17px!important}
+.crest{padding-top:25px;border-radius:48% 48% 20px 20px/13% 13% 20px 20px!important}
+.crest:after{top:-9px;width:25px;height:25px;border-radius:9px;transform:translateX(-50%) rotate(45deg)}
+.bracket{border-radius:28px 17px 28px 17px!important}
+.bracket:after{left:-3px;width:10px;border-radius:8px}
+.arch{padding-top:22px;border-radius:48% 48% 22px 22px/16% 16% 22px 22px!important}
+.crown{clip-path:none!important;border-radius:24px 24px 18px 18px!important}
+.crown:before{clip-path:none!important}
+.gear{outline:1px solid #b28d50;outline-offset:3px;border-radius:24px!important}
+.gear:after{top:-16px;font-size:30px}
+.notch{clip-path:none!important;border-radius:22px 22px 30px 30px!important}
+.notch:before{clip-path:none!important}
+.seal{border-radius:24px 24px 34px 34px!important}
+.seal:after{top:-10px;right:13px;width:36px;height:36px}
+.shard{clip-path:none!important;border-radius:35% 35% 24px 24px/9% 9% 24px 24px!important}
+.shard:before{clip-path:none!important}
+.antler{border-radius:42% 42% 22px 22px/14% 14% 22px 22px!important}
+.antler:after{top:-18px;font-size:45px}
+/* Inner art sits in a recessed, raised bezel. */
+.card-art{
+  flex-basis:52%;
+  margin:1px 1px 10px;
+  border:3px solid var(--edge);
+  border-radius:15px!important;
+  box-shadow:
+    0 4px 7px #28190f88,
+    inset 0 0 0 2px #e8d2a277,
+    inset 0 0 0 5px #17110b88,
+    inset 0 0 30px #080706;
+}
+.card-art:before{inset:8px;border-radius:9px}
+.art-orbit{width:64%;box-shadow:0 0 0 8px #d4b77a18,0 0 0 17px #d4b77a0d}
+.art-figure{font-size:clamp(58px,5.2vw,88px);text-shadow:0 7px 10px #000,0 0 25px #e9c77a88}
+.top-badge{
+  position:absolute;z-index:3;top:9px;
+  width:43px;height:43px;border-radius:50%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  color:#f8ebcf;border:2px solid #e7d19d;
+  box-shadow:0 3px 6px #000b,inset 0 1px 2px #fff7,inset 0 -3px 5px #0005;
+  text-shadow:0 1px 2px #0008;
+}
+.top-badge.speed{left:9px;background:radial-gradient(circle at 35% 25%,#829ba0,#29444c 72%)}
+.top-badge.cost{right:9px;background:radial-gradient(circle at 35% 25%,#c49c55,#725020 72%)}
+.top-badge small{font:700 6px Manrope,sans-serif;letter-spacing:.08em;opacity:.85}
+.top-badge b{font:700 19px/.95 "Cormorant Garamond",serif}
+.art-no{top:15px;left:50%;transform:translateX(-50%);font-size:12px;opacity:.82}
+.card-info h2{font-size:clamp(19px,1.8vw,25px);margin:9px 0 4px}
+.subtitle{font-size:11px;margin-bottom:9px}
+.effect{padding:8px 0 9px;margin:7px 0 10px}
+.effect p{font-size:9px;line-height:1.55}
+.card-foot{gap:8px}
+.material{font-size:7px;letter-spacing:.12em}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stat{
+  height:42px;border-radius:11px;
+  flex-direction:row;gap:7px;
+  justify-content:center;
+  box-shadow:0 3px 5px #34231388,inset 0 1px 2px #fff6,inset 0 -3px 5px #0004;
+}
+.stat small{font-size:7px;letter-spacing:.08em}
+.stat b{font-size:22px}
+.stat.attack{background:linear-gradient(145deg,#a85b49,#59271f)}
+.stat.health{background:linear-gradient(145deg,#688b5c,#2e4b30)}
+@media(max-width:700px){
+ .specimen{aspect-ratio:.69/1}
+ .top-badge{width:38px;height:38px}
+ .top-badge b{font-size:17px}
+ .stats{gap:6px}
+ .stat{height:37px}
+ .stat b{font-size:19px}
+}
+@media(max-width:430px){
+ .specimen{padding:8px 8px 11px}
+ .top-badge{width:34px;height:34px;top:8px}
+ .top-badge b{font-size:16px}
+ .top-badge small{font-size:5px}
+ .card-art{flex-basis:50%}
+ .stats{gap:5px}
+ .stat{height:34px;gap:5px;border-radius:9px}
+ .stat b{font-size:17px}
+ .stat small{font-size:6px}
+ .effect p{font-size:7px}
+}
